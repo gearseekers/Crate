@@ -1,0 +1,885 @@
+#0
+Kontor
+Internet, comms
+Demoer
+Udvikling
+Diskværktøjer
+Dokumenter
+Drivere
+Spil
+Grafik
+Blade
+Diverse
+Musikmoduler
+Musikprogrammer
+Billeder
+Tekst
+Værktøjer
+Om Crate
+Mørk visning
+Vis billeder
+Giv besked om opdateringer
+Gem min opsætning...
+Gendan en opsætning...
+Meld et problem...
+Installer Crate...
+Afslut
+Indsæt
+Åbn
+Lås eller lås op
+Gå en version tilbage
+Reparer
+Hvad det kræver
+Fortryd sidste ændring
+Fjern rester...
+Opdater listen
+Opgrader alt
+Find mine programmer
+Kontroller installerede filer
+Pakkekilder
+Søg på GitHub
+Foreslå denne pakke...
+Skuffe til programmer...
+Skuffe til hentede filer...
+Rediger
+Pakker
+Adresse
+Navn
+Nøgle
+Hvad skete der?
+Hvad gjorde du lige før?
+Din e-mailadresse
+#50
+http://example.org/packages, eller et GitHub-projekt: github.com/ejer/navn
+Kun bogstaver, tal og -. Et GitHub-projekt behøver intet navn.
+Indsæt den, som ejeren giver ud. Findes der ingen, så lad feltet være tomt.
+På et hvilket som helst sprog. Linjen følger med, mens du skriver.
+Jo mere præcist, jo bedre kan vi selv prøve det.
+Kun hvis du vil have et svar. Du kan lade det være tomt.
+Der er en nyere version:
+Opdaterede:
+Nyere end pakken:
+Versionen kan ikke afgøres:
+Lyd
+Datatypes
+Emulering
+Inddata
+Biblioteker
+Netværk
+System
+(j/N)
+Andet
+beskadiget
+i et nyere format, end Crate kender
+opskrift
+Sorterer Aminets liste
+sorterer %u%%
+aminet: dagens liste er her allerede.
+for lidt plads på Crates disk (9 MB under arbejdet, 5 MB bagefter).
+listen kunne ikke hentes: %s.
+den gamle liste er i brug af et andet program.
+stoppet.
+listen blev beskadiget undervejs, eller disken er fuld. Den gamle beholdes.
+%u filer i %u skuffer.
+(Hentet uden at kontrollere certifikatet: %s.)
+det kræver AmigaOS %u.%u
+det kræver AmigaOS %u.%u.%u eller nyere
+det kræver AmigaOS %u.%u eller nyere
+det er til et andet system (%s)
+Aminets liste er ikke hentet endnu%s
+. Skriv: crate aminet get
+Aminet har ingen fil, der hedder %s.
+Aminet kunne ikke nås: %s.
+Aminets liste er ikke hentet endnu (2 MB at hente, 5 MB på disken). Skriv: crate aminet get
+Aminet: %u filer i %u skuffer.\n\n  crate aminet <ord>             søg\n  crate aminet new               hvad der er kommet den sidste måned\n  crate info aminet:<sti>        læs dens readme\n  crate install aminet:<sti>     installer\n  crate aminet get               hent listen igen
+Stoppet.
+%s%u fundet. For at installere en: crate install aminet:<sti>
+dens id er ikke gyldigt
+den kræver for mange andre pakker
+en af dens afhængigheder kan ikke læses
+dens post er beskadiget
+den har ingen adresse at hente fra
+den har ingen kontrolsum, så det hentede kunne man ikke stole på
+#100
+det kræver en %s eller bedre, og denne Amiga har en %d
+det kræver en %s
+det kræver AmigaOS %s eller nyere
+den kan kun installeres af programmet Amiga Imager på en pc eller Mac
+det kræver en funktion, som denne version af Crate ikke har (%s)
+indeksfilen kunne ikke oprettes
+kataloget er beskadiget
+kataloget er i et nyere format, end Crate kender
+disken er fuld eller skrivebeskyttet
+kataloget kunne ikke hentes: %s.
+signaturen kunne ikke hentes: %s.
+kataloget kunne ikke læses tilbage fra disken.
+kontrollerer signaturen...
+AFVIST: signaturen passer ikke til denne kildes nøgle. Kataloget er beskadiget,\n  forfalsket eller signeret med en anden nøgle. Det gamle beholdes.
+AFVIST: dette katalog (%u) er ældre end det, du har (%u).
+%u pakker%s.
+, signaturen er i orden
+%s. Det gamle beholdes.
+kataloget kunne ikke gemmes.
+indekset kunne ikke gemmes.
+, usigneret, men hentet sikkert fra det rigtige sted
+(USIGNERET: ingen står inde for denne liste)
+disken er fuld
+Dette diskaftryk kan ikke åbnes (%s), så det beholdes, som det er.
+Denne diskette starter af sig selv og har ingen filer at kopiere. Aftrykket beholdes, som det er.
+det er en diskette, der starter af sig selv, uden filer at kopiere
+%s... (Nyheder viser resten)
+%s... (crate news %s viser resten)
+Denne er fra Aminet. Nyhederne står i dens readme, hvis forfatteren har skrevet dem%s%s.
+Der er ingen pakke, der hedder %s.
+%s %s (du har %s)
+Kilden siger ikke, hvad der er nyt i denne version.
+Angiv ON eller OFF.
+S:User-Startup kunne ikke ændres.
+Når Amigaen starter, højst én gang om dagen, leder Crate efter nyere versioner af det, du har installeret. Der vises kun en besked, hvis der er nogen.
+Crate leder ikke af sig selv efter nyere versioner.
+og %d til
+Alt er opdateret.
+Nyere versioner: %d\n%s
+Der er en nyere version til dig:
+Der er %d nyere versioner til dig:
+Vis|Ikke nu
+Angiv navnet på en fil at gemme i.
+Der er allerede en fil, der hedder %s.
+Erstatte den?
+Intet blev gemt.
+%s kan ikke skrives.
+Det kunne ikke gemmes. Er disken fuld?
+Din opsætning er gemt i %s. Pakker: %d, kilder: %d.
+Programmer, du selv har installeret, er ikke med: %d. Lad Crate passe dem først, så kommer de også med.
+#150
+Den indeholder listen, ikke programmerne eller deres indstillinger. De hentes igen, når du gendanner.
+, pakken er
+pakken er
+også uden nummer
+(Aminet)
+Der blev ikke fundet noget, som dine kilder eller Aminet også har.
+Programmer, du selv har installeret: %u. Med en nyere version: %u.
+crate adopt <navn>     lad Crate passe det og opdatere det\n  crate ignore <navn>    det er noget andet: vis det ikke mere
+De står under Installeret. Vælg et der for at lade Crate passe det eller opdatere det. Intet er ændret.
+Gennemgår dine diske: %u filer indtil nu
+Der er ingen pakkeliste endnu, så der er intet at sammenligne dine programmer med.%s
+Klik først på Opdater listen.
+Skriv: crate update
+%s er ikke en skuffe eller disk på denne Amiga.
+Leder efter programmer, du selv har installeret, på
+Stoppet. Det, der var fundet før, er som det var.
+%u filer i %u skuffer gennemgået.
+Der kan ikke skrives på Crates disk.
+Sammenligner %u programmer mere med Aminets liste...
+Sammenligner med Aminets liste
+Spørger Aminet om %s
+%u mere ligner filer på Aminet, men %s.
+det er nok for denne gang
+der kunne ikke spørges om dem. Prøv igen, når Amigaen er på nettet
+Med Aminets liste kunne Crate genkende flere%s.
+: hent den på fanen Aminet, og led så igen
+Det fundne kunne ikke gemmes.
+%s springes over fra nu af.
+Crate har ikke fundet noget, der hedder %s.
+adressen er for lang
+svaret kunne ikke læses tilbage fra disken
+ikke spurgt, af samme grund.
+GitHub sendte et svar uden mening.
+der er intet offentligt projekt %s på GitHub.
+%s har ikke udgivet nogen filer.
+ingen af de udgivne filer ser ud til at passe til denne Amiga%s%s%s.\n  Den nyeste version har: %s
+med "
+" i navnet
+%s på GitHub.
+der kan ikke skrives på disken.
+disken er fuld.
+%s %s, som %s.
+Navnet siger ikke, at det er til Amiga.
+Det har også %s
+.\nFor at følge en anden skal du sætte # og et ord fra dens navn efter adressen:\n  github.com/%s#ord
+GitHub besvarer højst 60 spørgsmål i timen. Prøv igen senere.
+GitHub kunne ikke spørges: %s.
+GitHub er et sikkert sted (https), og det kræver AmiSSL%s.
+, som kræver en 68020 eller bedre
+. Skriv: crate setup
+#200
+GitHub er et sikkert sted (https). Det kræver AmiSSL, så det kommer først.
+GitHub tillader ti søgninger i minuttet. Vent lidt, og prøv igen.
+GitHub kan ikke søge efter det. Prøv andre ord.
+GitHub har ikke sådan et Amiga-projekt.
+%u fundet%s. Tallet siger, hvor mange der kan lide det; * er et, du følger.\nFor at følge et: crate github <ejer/navn>
+, de bedste først
+Angiv et projekts adresse, for eksempel github.com/ejer/navn.\nHar det flere programmer, så tilføj et ord fra den rigtige fils navn:\n  crate github github.com/ejer/navn ord\nFor at lede efter et: crate github search <ord>
+Det har du allerede. Det hedder %s.
+Der er ikke plads til flere end %u kilder.
+Det blev ikke tilføjet.
+Listen kunne ikke gemmes.
+Noget andet hedder allerede %s, så dette hedder %s.
+Tilføjet. Du finder det under Alle, i kategorien GitHub.
+Tilføjet. For at installere det: crate install %s
+Alt
+Nyt på hylden
+Stjerner
+Størrelse
+Version
+Hentes
+Hvad det er
+Skuffe
+Kategori
+Skriv, hvad du leder efter, og tryk på Return.
+Prøv færre ord, eller andre.
+Skriver du intet, vises de mest kendte AmigaOS-projekter.
+Der er ingen pakkekilder.
+Standardkilder sætter dem, der følger med Crate, tilbage.
+Aminet er det store arkiv med Amiga-filer: over 86.000.
+For at bladre og søge i det gemmer Crate en kopi af listen.
+Det er 2 MB at hente, og det fylder 5 MB på disken.
+Søger...
+Intet i %s passer til det, du skrev.
+Der er %u resultat et andet sted på Aminet.
+Der er %u resultater andre steder på Aminet.
+Intet på Aminet passer til det, du skrev.
+Tryk på Esc for at slette det.
+Der er ingen pakkeliste endnu.
+Klik på Opdater listen for at hente den.
+Intet passer til det, du skrev.
+Der er %u resultat i en anden kategori.
+Der er %u resultater i andre kategorier.
+Ingen opdateringer i %s.
+Intet installeret i %s.
+Alt, hvad du har installeret, er opdateret.
+Der er ikke installeret noget endnu.
+Find mine programmer leder efter det, du selv har installeret.
+%u pakkekilde.
+%u kilder. Har to af dem samme pakke, gælder den, der står højest på listen.
+%u projekter; her er de første %u. En stjerne: nogen på GitHub kan lide det.
+#250
+%u projekter. En stjerne: nogen på GitHub kan lide det.
+%u fundet indtil nu...
+%u fil passer.
+%u filer passer.
+%u filer kom den sidste måned. Skriv for at søge i alle %u.
+%u filer i denne skuffe. Skriv for at søge i hele Aminet.
+Denne liste er %u dage gammel. Opdater listen henter dagens.
+%u pakke
+%u pakker
+Ikke hentet endnu
+Et GitHub-projekt. Crate følger dets nyeste version, kun via https.
+Signeret: listen kontrolleres hver gang med ejerens nøgle.
+Usigneret. Den hentes kun via https, og stedets certifikat kontrolleres.
+Usigneret: intet beviser, at pakkerne er ægte.
+%s stjerne
+%s stjerner
+Ejeren siger ikke, hvad det er.
+Dette følger du. Det står under Alle, i kategorien GitHub.
+Følger du det, ser Crate efter, om det har noget til denne Amiga.
+Lagt op for over 19 år siden.
+Lagt op i den sidste uge.
+Lagt op i denne uge.
+Lagt op for %u uger siden.
+Lagt op for %u måneder siden.
+Lagt op for %u år siden.
+Du har en ældre version af denne fil.
+Installeret.
+%u pakke passer.
+%u pakker passer.
+Et flueben: Crate passer det. En prik: installeret af dig selv.
+En firkant: Crate passer det. En prik: installeret af dig selv.
+Vælg et for at se, hvad det er, eller opgrader alt på én gang.
+%u af %u pakker. Skriv for at søge, eller vælg en på listen.
+%u pakker til denne Amiga. Skriv for at søge, eller vælg en på listen.
+Du har et eksemplar i %s%s. Det siger ikke, hvilken version det er.
+Du har det allerede: %s, i %s
+Du har %s, i %s. Nummeret er af en anden slags end pakkens.
+Dit er nyere: %s, i %s
+Du har %s, i %s
+Aminet har en nyere version.
+Du har %s. Version %s er klar.
+Låst, som det er. Aminet har en nyere version.
+Låst ved %s. Der er en nyere version.
+Låst ved %s, så opgraderinger springer det over.
+Installeret, fordi en anden pakke kræver det.
+Installeret i %s.
+Du har det allerede, installeret i hånden: version %s.
+Du har det allerede, installeret i hånden.
+Kilder
+Alle
+#300
+Tilføj
+Standardkilder
+Flyt op
+Fjern
+Følg
+Tilbage til kilder
+Hent listen
+Opgrader
+Lad Crate passe det
+Ikke denne
+Installer
+Readme
+Nyheder
+Fortryd
+Søg
+Find mine programmer
+Fortsæt
+Skift skuffe...
+Annuller
+Stop
+Luk
+Næste billede
+Næste
+Færdig
+Skriv for at søge
+Søg
+Installeret
+Opdateringer
+Denne pakke er ikke længere i dine kilder.
+Henter %s, %u%%
+Som Amigaen
+Sprog
+Gem
+Gendan
+Brug denne skuffe
+%s kan ikke bruges. Vælg en skuffe på en af dine diske.
+Færdig, men ikke alt lykkedes
+Færdig
+Henter billedet
+Intet billede
+%s (%d af %d)%s%s
+Meld et problem
+Tilføj en pakkekilde
+Tilføj et GitHub-projekt
+Hvad %s kræver
+Passes ikke af Crate endnu
+Du installerede selv %s. Lad Crate passe det først, så virker dette også.
+Intet er valgt
+Vælg noget, du har installeret, og prøv igen.
+Åbn %s
+#350
+Lås %s op
+Lås %s
+Gå en version tilbage med %s
+Fjern rester
+Reparer %s
+Installer Crate
+Henter Aminets liste
+Readme til %s
+Find programmer, du selv har installeret
+Det kunne ikke gemmes
+Søger på GitHub
+Nyt i %s
+Nyere versioner
+Foreslå en pakke
+Vælg en fil på fanen Aminet, eller et projekt under Søg på GitHub, og vælg så dette igen.\nVi ser på det og laver, hvis det kan lade sig gøre, en pakke, der installerer sig selv.
+Gem opsætningen som
+Hvilken opsætning?
+Gem min opsætning
+Gendan en opsætning
+Følg %s
+Opgrader %s
+Lad Crate passe %s
+Installer %s
+Hvor skal programmer ligge?
+Hvor skal musik, billeder og dokumenter ligge?
+Skuffe til programmer
+Skuffe til hentede filer
+Gendan standardkilderne
+Fjern %s
+Henter de nyeste pakkelister
+En pakkehåndtering til AmigaOS 3.x.\nAf Nicholas Cole / Gear Seekers\n \nProgrammer installeres i %s.\n%u pakker på listen, %u mere kan ikke køre på denne Amiga.\n%u filer fra Aminet på listen.\nAlt, hvad Crate gør her, kan også gøres i en Shell.
+Vinduet kunne ikke åbnes.
+Starter
+Noget kræver din opmærksomhed
+%s kunne ikke slettes (er den i brug?).
+%s kunne ikke lægges tilbage. Der er en kopi: %s
+Tilbagegangen blev afbrudt. Den gøres nu færdig...
+Et installationsprogram blev afbrudt. Alt lægges tilbage, som det var...
+Ikke alt kunne lægges tilbage. Løs problemet ovenfor, og kør crate igen.
+Færdig.
+%s er ændret siden da. Det lægges alligevel tilbage, som det var.
+Ikke alt kunne lægges tilbage.
+Dette kræver Installer, og det er ikke på denne Amiga. Det hører til i C: eller SYS:Utilities og findes på Aminet: util/misc/Installer-43_3
+For lidt plads til at pakke ud (%u KB kræves, %u KB fri).
+Pakker ud...
+Pakker ud
+%s kunne ikke pakkes ud (beskadiget arkiv eller fuld disk).
+Crate kan ikke skrive i sin egen skuffe.
+Installationsprogrammet har sit eget vindue. Crate noterer, hvad det ændrer.
+Installationsprogrammet kunne ikke startes.
+#400
+Disken er fuld, så der kunne ikke gemmes en kopi af det, der skulle ændres.
+Installationsprogrammet stoppede, før det var færdigt (%d).
+Installationsprogrammet er færdigt. Det lagde %u nye filer på disken og ændrede eller erstattede %u.\n  Hvis du stoppede det halvvejs, kan Crate lægge alt tilbage, som det var.
+Behold
+Læg alt tilbage
+Beholde det, det gjorde?
+Lægger alt tilbage, som det var...
+Ikke alt kunne lægges tilbage. Crate prøver igen, næste gang det starter.
+Noterer, hvad det gjorde...
+Det erstattede %s, som hører til %s. Fjerner du dette, kommer den tilbage.
+Det ændrede intet, så der er intet at notere.
+Disken er fuld. Lægger alt tilbage, som det var...
+%s er installeret. Nye filer: %u, ændrede: %u.
+Det tilføjede linjer til S:User-Startup. Genstart Amigaen for at bruge dem.
+%s er en fil, men der skal være en skuffe.
+Skuffen %s kunne ikke oprettes.
+En erstattet fil er stadig i brug. Crate sletter den senere (%s).
+(%s kunne ikke slettes; det kan gøres i hånden.)
+%s kunne ikke lægges tilbage; originalen er %s
+Kopien af %s kunne ikke lægges væk; den ligger stadig som %s
+Oplysningerne om det installerede kunne ikke gemmes.
+Filen %s kan ikke læses, så en afbrudt installation kan ikke repareres.
+Sidste gang blev det afbrudt. %s
+Gør det færdigt...
+Ikke alt kunne repareres, så der gøres ikke mere nu.\nLøs problemet ovenfor, og kør crate igen.
+%u af %u filer
+Kontrollerer %s
+Disken er fuld.
+Lægger filerne på plads
+Fjerner
+%s kunne ikke erstattes (i brug eller beskyttet?).
+%s kunne ikke lægges på plads.
+Kommandoerne (%s) kunne ikke forberedes.
+Den hentede fil kan ikke åbnes.
+%s kan ikke pakkes ud: %s.
+%s har sit eget installationsprogram (%s). Det lægger alt på plads, for eksempel\n  skrifttyper, drivere og startlinjer, og kan stille spørgsmål. Crate noterer alt,\n  hvad det ændrer, så Fortryd og Fjern kan lægge det hele tilbage.\n  Uden det kommer filerne blot i en skuffe.
+Kør installationsprogrammet
+Pak kun ud
+Køre installationsprogrammet?
+%s blev ikke installeret; alt er som før.
+Ladt, som det er: %s%s.
+%s kan ikke installeres: %s.
+For lidt plads på %s (%u KB kræves, %u KB fri).
+Den egne kontrol for %s sagde nej, så intet blev installeret.
+Der kunne ikke gemmes en kopi af denne version, så intet er ændret.
+Stien %s kan ikke bruges på denne Amiga.
+S:User-Startup kunne ikke forberedes.
+%s er en skuffe, men pakken har en fil med det navn.
+%s kan ikke læses.
+%s hører til %s og bliver ikke overskrevet.
+#450
+%s bliver, som det er: det hører til %s.
+Din nyere %s beholdes (%s; pakken har %s).
+Du havde ændret %s; dit eksemplar er backup/%s i Crates skuffe.
+Der er intet at installere i denne pakke.
+%s bliver: du havde ændret den.
+%s kunne ikke gendannes.
+Kommandoerne efter installationen meldte et problem; filerne er på plads.
+%s%s%s er installeret (%u fil%s).
+%s%s%s er installeret (%u filer%s).
+, erstattede filer gemt
+Du finder det i %s%s.
+%s og %d mere kom i systemet, undtagen hvor du allerede havde nyere.
+%s kom i systemet, medmindre du allerede havde en nyere.
+Afslut Crate, og start det igen for at bruge den nye version.
+Bemærk: %s
+Crate kan ikke passe %s: %s.
+Sammenligner med pakken...
+Kontrollerer filerne
+Arkivet er beskadiget.
+Ingen af filerne er fra pakken, så der er intet at passe.
+Det kunne ikke gemmes.
+Crate passer nu %s. Filer, der er pakkens: %u.
+Filer, der er anderledes, som ikoner eller indstillinger: %u. De bliver, som de er.
+Filer fra pakken, der mangler her: %u. De udelades.
+Intet på disken er ændret.
+%s er ikke installeret.
+Kommandoerne til fjernelse meldte et problem; der fortsættes alligevel.
+%s bliver: den er ændret, siden den blev installeret.
+Filen, den erstattede, er backup/%s i Crates skuffe.
+Originalen til %s kunne ikke lægges tilbage.
+%s er fjernet%s.
+, undtagen filerne ovenfor
+%s blev ikke fjernet; alt er som før.
+Crate taler nu %s. Det kan:
+For at vælge: crate language <navn>. AUTO følger Amigaens indstilling.
+Næste gang følger Crate sproget i Locale-indstillingerne.
+Crate kender ikke et sprog, der hedder %s.
+Indstillingen kunne ikke gemmes.
+Næste gang taler Crate %s.
+arkivet kan ikke læses
+filen er tom
+filen er for kort
+det er ikke et LHA-arkiv
+hovedet til en fil er afkortet
+arkivet er beskadiget mellem to filer
+den type hoved understøttes ikke
+det bruger komprimering %c%c%c, som ikke understøttes
+et hoved har forkert kontrolsum
+hovedet til en fil er beskadiget
+det indeholder links, som ikke understøttes
+#500
+det indeholder filer på over 4 GB
+navnet på en fil er for langt
+arkivet er afkortet
+det indeholder et usikkert filnavn (%s)
+det indeholder over 20000 filer
+den slags .zip understøttes ikke
+arkivet er beskadiget
+det er beskyttet med en adgangskode
+det bruger komprimering %u, som ikke understøttes
+arkivet er tomt
+det kan ikke læses
+det er ikke en DMS-fil
+filen er beskadiget
+det er ikke en Amiga-diskette
+filen er afkortet
+sporene er ikke i rækkefølge
+stoppet
+der er ingen diskette i den
+Der er ingen kilder. For at tilføje en: crate repo add
+Der er ingen pakkeliste endnu. Skriv: crate update
+(ikke til denne Amiga)
+(* = installeret)
+%u mere kan ikke køre på denne Amiga; tilføj ALL for at se dem.
+Der er ingen pakke, der hedder %s. Prøv: crate search %s
+Aminets liste er ikke hentet endnu. Skriv: crate aminet get
+Dens readme kunne ikke hentes: %s.
+%s %s  (%s, fra %s)
+Kategori   %s\n  Hentes     %s, %s
+ingen
+Kræver
+Går ikke sammen med
+Installeret %s, %u fil%s%s
+Installeret %s, %u filer%s%s
+ja
+, i
+Installeret i hånden%s%s
+, version
+Det kan ikke installeres: %s.
+%s kræver for mange andre pakker.
+%s kan ikke være ved siden af %s. Fjern det først.
+%s kræver %s %s eller nyere, og du holder det låst ved %s. For at låse det op: crate release %s
+%s kræver %s: du har allerede %s%s%s, som bliver, som det er.
+%s kræver %s %s eller nyere, og dit (%s) er %s.\nOpgrader det selv, eller lad Crate erstatte det: crate install %s FORCE
+%s kræver %s, som ingen af dine kilder har.
+%s kræver %s %s eller nyere, men der er kun %s.
+(kræves af %s)
+%s er på et sikkert sted (https), og det kræver AmiSSL%s.
+. Det er på Aminet, i util/libs
+%s er på et sikkert sted (https). Det kræver AmiSSL, så det kommer først.
+%s køres:
+#550
+%s kunne ikke hentes: %s.
+Hentet fra Aminets eget sted (certifikatet er kontrolleret).
+AFVIST: filen fra %s er ikke den fra kataloget (forkert kontrolsum).
+%s kunne ikke hentes.
+%s er på %s, og den disk er her ikke. Intet er ændret.
+%s er ikke en skuffe, der kan bruges.
+%s har %u,%u GB fri
+%s har %u MB fri
+%s har %u KB fri
+Disse følger med:
+Uden dem starter det måske ikke. For at tilføje dem senere skal du vælge det under Installeret og så Hvad det kræver i menuen Pakker.
+Uden dem starter det måske ikke. For at tilføje dem senere: crate needs <pakke>
+Intet at gøre.
+%s er allerede installeret i %s. For at flytte det skal du fjerne det og installere det igen.
+%s er allerede installeret. For at flytte det skal du fjerne det og installere det igen.
+Geninstaller
+(fra %s)
+(dit er %s)
+(dit siger ikke, hvilken version det er)
+%s at hente, fra %s. Noget andet her kræver det
+%s at hente, fra %s
+Kommer, hvor dit er: %s\n    Det, der erstattes, gemmes, og Fortryd lægger det tilbage.\n    Dine ikoner og indstillinger røres ikke.
+Kommer i %s
+Kommer i SYS:Programs. Dets kommandoer venter det der.
+Kommer i systemets skuffer
+%s har også en pakke af det (%s), som kan installere sig selv.
+Forfatteren siger, at det kræver: %s
+Alle kan lægge op på Aminet, og intet der er signeret. Installer kun det, du stoler på.
+Fra %s, via https med kontrolleret certifikat.\n    Indholdet bestemmer forfatteren. Installer kun det, du stoler på.
+USIGNERET kilde: intet beviser, at dette er, hvad forfatteren udgav.
+Usigneret kilde: kun dens sikre adresse (https) står inde for den.
+Det tilføjer linjer til S:User-Startup.
+Nyt i denne version:
+Før installationen
+Efter installationen
+Ved fjernelse
+TO gælder ikke her: placeringen kan ikke vælges.
+%u pakke, %s at hente.%s%s%s
+%u pakker, %s at hente.%s%s%s
+Kun en forhåndsvisning; intet er ændret.
+For at vælge en anden skuffe: crate install <pakke> TO <skuffe>
+Fortsætte?
+Hvor skal det ligge?
+Intet er ændret.
+Stoppet. Det, der allerede er installeret, bliver.
+Sprunget over, fordi noget, det kræver, ikke kunne installeres.
+Der stoppes her. Det, der blev installeret før, bliver.
+%s er allerede installeret. (FORCE geninstallerer det.)
+%s %s er allerede installeret. (FORCE geninstallerer det.)
+Du har allerede %s%s%s, installeret i hånden (%s).\nAt installere oven i det kan blande to versioner, så intet er ændret.
+#600
+Du har allerede %s%s%s, installeret i hånden (%s).\nAt installere oven i det kan blande to versioner. Tilføj FORCE, hvis du alligevel vil.
+Du har allerede %s%s%s, installeret i hånden:\n  %s\n%s
+Vælg det under Installeret for at opdatere det.
+For at opdatere det: crate adopt <navn>. For et ekstra eksemplar skal du tilføje FORCE.
+%s er låst ved den version, du har. For at låse det op: crate release %s
+Programmer, du selv har installeret, som også har en nyere version: %u. De opdateres et ad gangen%s.
+: crate adopt <navn>
+Intet kunne opgraderes.
+Alt er opdateret, undtagen det, du holder låst.
+%s er ikke en opsætning, som Crate har gemt.
+En kilde i filen er ikke gyldig (%s), så den udelades.
+intet rigtigt navn
+Der er ikke plads til flere kilder, så %s udelades.
+Denne opsætning har %d pakke.
+Denne opsætning har %d pakker.
+Kilder, du ikke har endnu: %d
+signeret
+et GitHub-projekt
+USIGNERET: intet beviser, at pakkerne er ægte
+usigneret, certifikatet kontrolleres
+Tilføj kun kilder, du stoler på.
+Listen over kilder kunne ikke gemmes.
+%s er her allerede, installeret i hånden (%s).
+%s er ikke længere i sin kilde, eller den kan ikke nås.
+Er her allerede: %d.
+Der er ikke mere at installere.
+%d kunne ikke hentes tilbage.
+Din opsætning er tilbage.
+Ikke alt lykkedes. Gendan den samme fil en gang til for at få resten.
+%s er allerede installeret af Crate.
+Crate har ikke fundet noget %s, som du selv har installeret.%s
+For at lede efter programmer: crate find
+Du har %s %s, og pakken er %s. De numre kan ikke sammenlignes, så Crate ved ikke, hvad der er nyest. Intet er ændret.\n%s
+uden nummer
+For alligevel at sætte pakkens i stedet skal du tilføje FORCE.
+Dit %s er nyere end pakken: du har %s, og pakken er %s. Intet er ændret.
+%s %s\n    Dit er %s\n    Det er pakkens version. For at passe det henter Crate\n    pakken (%s) og sammenligner filerne. Derefter siger det\n    til, når der er en nyere. Dine filer ændres ikke.
+Alle kan lægge op på Aminet, og intet der er signeret. Stol kun på det, du kender.
+Det vises ikke mere.
+Dit siger, at det er samme version, men det er ikke samme fil. Det kan være lavet til en anden processor eller være ændret.\n  Crate kan sætte pakkens i stedet.
+Tilføj FORCE for at gøre det. Intet er ændret.
+Der er ingen rester.
+Disse kom med noget andet, og intet, Crate har installeret, kræver dem mere:
+Intet, Crate har installeret, kræver længere:
+%s %s (%u fil)
+%s %s (%u filer)
+Et program, du selv har installeret, bruger dem måske stadig.
+De bliver. For at fjerne dem: crate tidy
+Fjerne disse også?
+De bliver.
+#650
+%s er ikke installeret, og der er ingen fil med det navn.
+Alt, hvad det nævner, er her.
+Crate kan ikke fjerne sig selv. Fjern det, det har installeret, og slet så dets skuffe.
+%s kræves af %s. Fjern det først.
+%s kræves af %s. Fjern det først, eller tilføj FORCE.
+Fjern %s %s (%u fil)
+Fjern %s %s (%u filer)
+Filerne, du havde før Crate, kommer tilbage.
+Du installerede det selv. Det fjernes alligevel helt. For at beholde det, men uden Crate: crate forget
+Først køres:
+-> nyere version
+(kræves af andre)
+(låst)
+%s findes ikke.
+Ingen pakke her har installeret %s.
+%s: %u af %u filer
+%s: %s mangler
+%s: ændret: %s
+%u problem fundet.
+%u problemer fundet.
+Alle filer er, som de blev installeret.
+Slettede filer: %u.
+Fortryd og at gå en version tilbage begynder forfra.
+%s er ikke en skuffe på denne Amiga.
+Programmer installeres i %s\n(Medmindre du vælger en anden skuffe, eller deres kommandoer venter dem i SYS:Programs.)
+Musik, billeder og dokumenter fra Aminet kommer i %s
+GitHub-projekt
+USIGNERET
+usigneret, certifikatet er kontrolleret
+ikke hentet endnu
+Der er ingen kilder.
+Der er ikke plads til flere end %u kilder.
+Navnet skal have 1 til 20 tegn.
+Brug kun bogstaver, tal og - i navnet.
+Navnet er optaget: aminet: er altid Aminet selv.
+Du har allerede en kilde, der hedder %s.
+Adressen skal begynde med http:// eller https://
+Nøglen er ikke gyldig. Den skal have 44 tegn og ende med =
+Uden en nøgle kan Crate ikke vide, om pakkerne fra denne kilde er blevet\nforfalsket undervejs. Det går på dit eget netværk, men er en risiko andre steder.
+Uden en nøgle stoler Crate på stedets certifikat, kun via https.\nDet kræver AmiSSL med dets certifikater og et ur, der går rigtigt.
+Tilføje den alligevel?
+%s er tilføjet, som den sidste. Skriv crate update for at hente dens pakker.
+%s er tilføjet.
+Dens pakker kunne ikke hentes. Er adressen forkert, så fjern den under Kilder, og tilføj den igen.
+Dem har du allerede.
+Der er ikke plads til en kilde mere.
+Der er ingen kilde, der hedder %s.
+Fjern %s og dens pakkeliste.\nDet, du har installeret derfra, bliver, men uden opdateringer.
+Fjerne den?
+%s er fjernet. Pakkerne derfra er stadig installeret.
+#700
+Crate arbejder allerede, i sit vindue eller i en anden Shell. Prøv igen, når det er færdigt.
+Crate kan ikke oprette %s. Er disken skrivebeskyttet eller fuld?
+Vinduet kunne ikke startes.
+Ser på %s
+%s bruger disse, og de mangler på denne Amiga:
+%-22s %s, men det kan klare sig uden
+%-22s ingen af dine kilder har det
+%-22s fra %s
+%-22s (installeret, men uden denne fil)
+%s nævner %s, som ingen kilde har. Starter det ikke, kan det være derfor.
+For at søge på Aminet: crate aminet <navn>
+%s er installeret, men %s er stadig ikke der, hvor programmer leder. Dokumentationen siger måske mere.
+%s holdt op med at svare
+forbindelsen til %s blev afbrudt
+mislykkedes
+stedet gik over til en ubeskyttet adresse (http)
+det er ikke en webadresse
+adressen indeholder tegn, der ikke er tilladt
+adressen er ikke gyldig
+%s blev ikke fundet (virker netværket?)
+der kunne ikke åbnes en netværksforbindelse
+%s svarede ikke
+%s sendte et svar uden mening
+%s sendte en forkert omdirigering
+%s har ikke den fil (404)
+%s svarede med fejl %u
+%s sendte filen i en form, som Crate ikke kan læse
+filen på %s har den forkerte størrelse
+filen kunne ikke oprettes på disken
+hentningen blev afbrudt
+for mange omdirigeringer
+intet netværk: start først dit TCP/IP-program
+%s kan ikke hentes tilbage: %s.
+%s kan ikke hentes tilbage: filen blev ikke gemt, og Aminet har kun den nyeste.
+%s kan ikke hentes tilbage: det var på %s, og den disk er her ikke.
+Læg %s tilbage
+Der er intet at fortryde.
+%s er ændret siden da, så dette kan ikke længere fortrydes.
+Hold op med at passe %s. Det bliver, hvor det er, som det er
+Crate kan ikke fjerne sig selv.
+Lægge den %s, du havde før Crate, tilbage
+Fjerne %s, som ikke var her før
+Gå tilbage til %s %s
+Vende tilbage til %s %s
+%s kan ikke hentes tilbage: den version blev ikke gemt her, og kilden har den ikke mere.
+Hente %s %s tilbage
+Det bliver ved den version, til du låser det op.
+Fortrudt.
+Ikke alt kunne fortrydes.
+Fortrudt. Fortryd en gang til, hvis du ombestemmer dig.
+#750
+Crate kan ikke glemme sig selv.
+Hold op med at passe %s. Filerne bliver, hvor de er.
+%u af filerne erstattede andre. Kopierne bliver i Crates skuffe backup, men Crate lægger dem ikke mere tilbage.
+%s er nu overladt til sig selv.
+Gå tilbage til %s, som det var før installationsprogrammet
+Der er ingen tidligere version af %s. Crate gemmer en, når det opgraderer noget.
+Gå tilbage til den %s, du havde før
+Føre %s fra %s til %s
+%s er allerede låst.
+%s er ikke låst.
+%s bliver ved den version, du har, og opgraderinger springer det over.
+%s opgraderes igen sammen med resten.
+Alle filer er, som de blev installeret. Der er intet at reparere.
+Filer, der skal lægges tilbage: %u. Har du selv ændret en af dem, gemmes dit eksemplar først.
+%s kan ikke repareres: version %s blev ikke gemt her, og kilden har den ikke mere. At opgradere det, eller geninstallere det med FORCE, gør det samme.
+%s er en Shell-kommando. Skriv: %s
+%s har ikke selv noget at åbne; andre programmer bruger det.
+Dette ville åbne %s
+Workbench kunne ikke åbne det. Du finder det her: %s
+Billedet kunne ikke hentes: %s.
+Det er ikke det rigtige billede, så det vises ikke.
+Billedet kunne ikke gemmes.
+Billedet er beskadiget.
+%s: billeder,
+ikke hentet: %s.
+ikke dem, listen lover, så de udelades.
+%u KB miniaturer.
+kunne ikke gemmes.
+Billeder er slået fra. Der hentes ingen, og miniaturerne er slettet.
+Billeder er slået til. Miniaturerne hentes med pakkelisterne.
+Der er ingen billeder af %s.
+Du kan se dem i vinduet.
+Billeder er slået til. De findes til %u pakker.
+Billeder er slået fra.
+opskriften vil skrive i %s, og det tillader opskriftens version ikke
+opskriften har et usikkert mål (%s)
+det installeres i %s, som denne Amiga ikke har
+opskriften har en for lang sti (%s)
+opskriften er %s
+opskriften har et usikkert navn (%s)
+%s er ikke i arkivet
+det vil ændre %s, og kun S:User-Startup må ændres
+Beskrivelsen nævner startkommandoer, der ikke er i arkivet.\n  Måske skal der en linje i S:User-Startup i hånden; se dokumentationen.
+opskriften har et trin, som Crate ikke kender (%s)
+%s har et for langt navn
+Det har sit eget installationsprogram, "%s", som ikke er kørt. Mangler der noget,\n  så geninstaller det med det: crate install <package> FORCE INSTALLER
+%s har en for lang sti
+arkivet har ikke længere %s, som dit kommer fra
+pakken lægger ikke et program i %s, så det er ikke det samme
+arkivet har ingen fil, der hedder %s, på det sted, og ingen magen til din. Det kan være et andet program
+#800
+intet i arkivet passer til dets %s
+Det kan ikke afgøres, hvor Crate er installeret.
+Navnet på en fil er for langt.
+Det er ikke en e-mailadresse: %s
+Det kunne ikke sendes: %s.
+Stedet tog ikke imod det. Prøv igen senere.
+Kun det, du ser her, sendes, til crateapp.xyz.
+Ingen kan svare dig, for der står ikke, hvem du er.
+Det sendes ukrypteret, fordi denne Amiga ikke har AmiSSL.
+Send
+Sende det?
+Rapporten er i %s. Det er almindelig tekst, så du kan se alt, hvad der står i den.
+Intet er sendt. For at sende den skal du sige, hvad der skete: crate report <hvad der skete>
+Kun en forhåndsvisning; intet er sendt.
+Intet er sendt.
+Den er nået frem. Tak! Hvis der er noget at sige, skriver vi til dig.
+Den er nået frem. Tak!
+Rapporten er stadig i %s. Du kan indsætte den i formularen på crateapp.xyz/contact på en hvilken som helst computer.
+Sig hvilken: aminet:<sti>, adressen på et GitHub-projekt eller en hvilken som helst anden adresse.
+Det er ikke adressen på et GitHub-projekt.
+Foreslå dette til Gear Seekers' kilde, hvor pakker installerer sig selv:\n  %s
+Nogen havde allerede foreslået det, og nu tæller det mere. Tak!
+Sendt. Tak! Hvert forslag bliver set på, før det kommer med.
+For lidt hukommelse (%u byte ønsket).
+Der er intet Shell-vindue, så ingen kan svare. Tilføj YES for at fortsætte.
+Skuffen %s kunne ikke oprettes.
+Crate kunne ikke kopieres til %s. Er disken fuld eller skrivebeskyttet?
+Den Crate, der allerede er der, kunne ikke erstattes. Kører den?
+Crate kunne ikke lægges på plads.
+Denne Crate passer allerede pakker, så den bliver i %s.
+%s har allerede Crate %s, nyere end denne. Kør den i stedet.
+Dette installerer alt, hvad Crate kræver:
+Crate bliver i %s
+Crate kommer i %s og erstatter den, der er der
+Crate kommer i %s
+Shell-kommandoen står allerede i S:User-Startup
+Kommandoen crate virker i enhver Shell (to linjer i S:User-Startup)
+Pakkelisterne og Aminets liste hentes (cirka 3 MB)
+Pakkelisterne hentes (cirka 1 MB)
+Der kører intet netværk, så pakkelisterne må vente
+AmiSSL er her allerede, så sikre steder virker
+AmiSSL, til pakker på sikre steder, tilbydes til sidst
+Pakker på sikre steder kræver AmiSSL, som du kan tilføje senere
+Der er ikke plads nok der (%u KB fri).
+Hvor skal Crate ligge?
+Intet er ændret. Du kan gøre det når som helst: Installer Crate, i menuen Crate.
+Intet andet er ændret.
+Crate er i %s.
+Kommandoen crate er i enhver Shell efter en genstart.
+S:User-Startup kunne ikke ændres, så kommandoen crate er ikke installeret.
+#850
+Skuffen, du pakkede det ud i (%s), er ikke nødvendig mere. Du kan slette den.
+Crate er installeret, men ikke alle lister kunne hentes. Opdater listen prøver igen.
+Crate er installeret.
+Crate er installeret. Når dit netværk virker, så klik på Opdater listen.
+En ting mere: med AmiSSL kan Crate bruge pakker fra sikre steder.
+der kræves en sikker forbindelse (https), og AmiSSL er ikke installeret. Sådan får du det: crate install amissl
+der kræves en sikker forbindelse (https), og dit AmiSSL har i LIBS:AmiSSL ikke et bibliotek til denne processor
+AmiSSL ville ikke starte
+AmiSSL ville ikke starte (for lidt hukommelse?)
+en sikker forbindelse kunne ikke forberedes (for lidt hukommelse?)
+%s er ikke et navn, et certifikat kan stå inde for
+%s kunne ikke bevise, hvem den er: %s%s
+forkert certifikat
+(går Amigaens ur rigtigt?)
+(er AmiSSL's certifikater installeret?)
+der kunne ikke oprettes en sikker forbindelse til %s%s%s
+%s kunne ikke bevise, hvem den er

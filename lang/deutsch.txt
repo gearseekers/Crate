@@ -1,0 +1,885 @@
+#0
+Büro
+Internet, DFÜ
+Demos
+Entwicklung
+Disk-Tools
+Dokumente
+Treiber
+Spiele
+Grafik
+Magazine
+Verschiedenes
+Musikmodule
+Musikprogramme
+Bilder
+Text
+Hilfsprogramme
+Über Crate
+Dunkle Farben
+Bilder zeigen
+Updates melden
+Setup sichern...
+Setup zurückholen...
+Problem melden...
+Crate einrichten...
+Beenden
+Einfügen
+Öffnen
+Festhalten oder freigeben
+Eine Version zurück
+Reparieren
+Was es braucht
+Letzte Änderung zurücknehmen
+Überbleibsel entfernen...
+Liste auffrischen
+Alles aktualisieren
+Meine Programme suchen
+Installierte Dateien prüfen
+Paketquellen
+GitHub durchsuchen
+Dieses Paket vorschlagen...
+Schublade für Programme...
+Schublade für Downloads...
+Bearbeiten
+Pakete
+Adresse
+Name
+Schlüssel
+Was ist passiert?
+Was hast du kurz davor gemacht?
+Deine E-Mail-Adresse
+#50
+http://example.org/packages oder ein GitHub-Projekt: github.com/besitzer/name
+Nur Buchstaben, Ziffern und -. Ein GitHub-Projekt braucht keinen Namen.
+Hier den einfügen, den der Besitzer angibt. Gibt es keinen, leer lassen.
+In jeder Sprache. Die Zeile läuft beim Schreiben mit.
+Je genauer du es sagst, desto besser können wir es nachstellen.
+Nur wenn du eine Antwort möchtest. Das Feld darf leer bleiben.
+Es gibt eine neuere Version:
+Auf dem neuesten Stand:
+Neuer als das Paket:
+Version nicht zu erkennen:
+Audio
+Datatypes
+Emulation
+Eingabe
+Bibliotheken
+Netzwerk
+System
+(j/N)
+Andere
+beschädigt
+in einem neueren Format, als Crate es kennt
+Rezept
+Aminets Liste wird sortiert
+Sortiere %u%%
+aminet: Die heutige Liste ist schon da.
+zu wenig Platz auf der Platte, auf der Crate liegt (9 MB während der Arbeit, 5 MB danach).
+die Liste war nicht zu bekommen: %s.
+die alte Liste wird gerade von einem anderen Programm benutzt.
+abgebrochen.
+die Liste wurde unterwegs beschädigt, oder die Platte ist voll. Die alte bleibt.
+%u Dateien in %u Schubladen.
+(Hole ohne Prüfung des Zertifikats: %s.)
+es braucht AmigaOS %u.%u
+es braucht AmigaOS %u.%u.%u oder neuer
+es braucht AmigaOS %u.%u oder neuer
+es ist für ein anderes System (%s)
+Die Liste vom Aminet wurde noch nicht geholt%s
+. Eingeben: crate aminet get
+Im Aminet gibt es keine Datei namens %s.
+Aminet war nicht zu erreichen: %s.
+Die Liste vom Aminet wurde noch nicht geholt (2 MB zu laden, 5 MB auf der Platte). Eingeben: crate aminet get
+Aminet: %u Dateien in %u Schubladen.\n\n  crate aminet <Wörter>          suchen\n  crate aminet new               was im letzten Monat dazukam\n  crate info aminet:<Pfad>       die Readme lesen\n  crate install aminet:<Pfad>    installieren\n  crate aminet get               die Liste neu holen
+Abgebrochen.
+%s%u gefunden. Installieren mit: crate install aminet:<Pfad>
+seine Kennung ist nicht gültig
+es braucht zu viele andere Pakete
+eine seiner Abhängigkeiten ist nicht lesbar
+sein Eintrag ist beschädigt
+es hat keine Download-Adresse
+es hat keine Prüfsumme, dem Download wäre also nicht zu trauen
+#100
+es braucht einen %s oder besser, und dieser Amiga hat einen %d
+es braucht einen %s
+es braucht AmigaOS %s oder neuer
+nur das Programm Amiga Imager auf einem PC oder Mac kann es einrichten
+es braucht etwas, das diese Version von Crate nicht kann (%s)
+die Indexdatei konnte nicht angelegt werden
+der Katalog ist beschädigt
+der Katalog hat ein neueres Format, als Crate es kennt
+die Platte ist voll oder nicht beschreibbar
+der Katalog war nicht zu bekommen: %s.
+die Signatur war nicht zu bekommen: %s.
+der Katalog konnte nicht von der Platte zurückgelesen werden.
+prüfe Signatur...
+ABGELEHNT: Die Signatur passt nicht zum Schlüssel dieser Quelle. Der Katalog wurde\n  beschädigt, verfälscht oder mit einem anderen Schlüssel signiert. Der alte bleibt.
+ABGELEHNT: Dieser Katalog (%u) ist älter als der vorhandene (%u).
+%u Pakete%s.
+, Signatur in Ordnung
+%s. Der alte bleibt.
+der Katalog konnte nicht gesichert werden.
+der Index konnte nicht gesichert werden.
+, unsigniert, aber gesichert von der richtigen Adresse geholt
+(UNSIGNIERT: für diese Liste bürgt niemand)
+die Platte ist voll
+Dieses Diskettenabbild lässt sich nicht öffnen (%s) und bleibt daher, wie es ist.
+Diese Diskette startet von selbst und enthält keine Dateien zum Kopieren. Ihr Abbild bleibt, wie es ist.
+es ist eine selbststartende Diskette ohne Dateien zum Kopieren
+%s... (Den Rest zeigt: Was ist neu)
+%s... (Den Rest zeigt: crate news %s)
+Das hier ist aus dem Aminet. Neues steht in der Readme, falls der Autor es aufgeschrieben hat%s%s.
+Es gibt kein Paket namens %s.
+%s %s (vorhanden ist %s)
+Die Quelle sagt nicht, was in dieser Version neu ist.
+Bitte ON oder OFF angeben.
+S:User-Startup konnte nicht geändert werden.
+Beim Start des Amiga, höchstens einmal am Tag, sucht Crate nach neueren Versionen der installierten Pakete. Eine Meldung kommt nur, wenn es welche gibt.
+Crate sucht nicht von selbst nach neueren Versionen.
+und %d weitere
+Alles ist auf dem neuesten Stand.
+Neuere Versionen: %d\n%s
+Es gibt eine neuere Version:
+Es gibt %d neuere Versionen:
+Zeigen|Jetzt nicht
+Bitte den Namen einer Datei zum Sichern angeben.
+Eine Datei namens %s gibt es schon.
+Ersetzen?
+Nichts wurde gesichert.
+%s kann nicht geschrieben werden.
+Es konnte nicht gesichert werden. Ist die Platte voll?
+Das Setup steht jetzt in %s. Pakete: %d, Quellen: %d.
+Selbst installierte Programme sind nicht dabei: %d. Lass Crate sie zuerst betreuen, dann kommen sie mit.
+#150
+Darin steht die Liste, nicht die Programme oder ihre Einstellungen. Die Programme werden beim Zurückholen neu geladen.
+, das Paket ist
+das Paket ist
+auch ohne Angabe
+(Aminet)
+Es wurde nichts gefunden, was es auch in den Quellen oder im Aminet gibt.
+Selbst installierte Programme: %u. Mit neuerer Version: %u.
+crate adopt <Name>     Crate soll es betreuen und aktualisieren\n  crate ignore <Name>    es ist etwas anderes: nicht mehr aufführen
+Sie stehen unter Installiert. Wähle dort eines aus, damit Crate es betreut oder aktualisiert. Geändert wurde nichts.
+Durchsuche deine Platten: %u Dateien bisher
+Es gibt noch keine Paketliste, mit der deine Programme verglichen werden könnten.%s
+Klicke zuerst auf Liste auffrischen.
+Eingeben: crate update
+%s ist keine Schublade oder Platte auf diesem Amiga.
+Suche selbst installierte Programme auf
+Abgebrochen. Was vorher gefunden wurde, bleibt.
+%u Dateien in %u Schubladen angesehen.
+Die Platte, auf der Crate liegt, ist nicht beschreibbar.
+Vergleiche %u weitere Programme mit der Liste vom Aminet...
+Vergleich mit Aminets Liste
+Frage im Aminet nach %s
+%u weitere sehen aus wie Dateien im Aminet, aber %s.
+das reicht für dieses Mal
+sie konnten nicht nachgefragt werden. Versuche es noch einmal, wenn der Amiga online ist
+Mit der Liste vom Aminet könnte Crate mehr erkennen%s.
+: Hole sie auf der Seite Aminet und suche dann noch einmal
+Was gefunden wurde, konnte nicht gesichert werden.
+%s wird ab jetzt weggelassen.
+Crate hat nichts namens %s gefunden.
+die Adresse ist zu lang
+die Antwort konnte nicht von der Platte zurückgelesen werden
+nicht gefragt, aus demselben Grund.
+Die Antwort von GitHub ergibt keinen Sinn.
+auf GitHub gibt es kein öffentliches Projekt %s.
+%s hat noch keine Dateien veröffentlicht.
+keine der veröffentlichten Dateien scheint für diesen Amiga zu passen%s%s%s.\n  Die neueste Ausgabe hat: %s
+und hat "
+" im Namen
+%s auf GitHub.
+die Platte ist nicht beschreibbar.
+die Platte ist voll.
+%s %s, als %s.
+Der Name sagt nicht, dass es für den Amiga ist.
+Es gibt dort auch %s
+.\nFür ein anderes: # und ein Wort aus seinem Namen hinter die Adresse setzen:\n  github.com/%s#wort
+GitHub beantwortet höchstens 60 Fragen pro Stunde. Versuche es später noch einmal.
+GitHub konnte nicht gefragt werden: %s.
+GitHub ist eine gesicherte (https) Adresse, und dafür braucht es AmiSSL%s.
+, das einen 68020 oder besser braucht
+. Eingeben: crate setup
+#200
+GitHub ist eine gesicherte (https) Adresse. Dafür braucht es AmiSSL, also kommt das zuerst.
+GitHub erlaubt zehn Suchen pro Minute. Warte kurz und versuche es noch einmal.
+Danach kann GitHub nicht suchen. Versuche andere Wörter.
+So ein Amiga-Projekt gibt es auf GitHub nicht.
+%u gefunden%s. Die Zahl sagt, wie viele einen Stern vergeben haben; * heißt: dem folgst du.\nEinem folgen: crate github <besitzer/name>
+, die besten Treffer zuerst
+Bitte die Adresse eines Projekts angeben, etwa github.com/besitzer/name.\nBietet es mehrere Programme an, ein Wort aus dem Namen der richtigen Datei dazu:\n  crate github github.com/besitzer/name wort\nEins suchen: crate github search <Wörter>
+Das hast du schon. Es heißt %s.
+Mehr als %u Quellen passen nicht hinein.
+Es wurde nicht hinzugefügt.
+Die Liste konnte nicht gesichert werden.
+%s heißt schon etwas anderes, also heißt dieses %s.
+Hinzugefügt. Du findest es unter Alle, in der Kategorie GitHub.
+Hinzugefügt. Installieren mit: crate install %s
+Alles
+Neu eingetroffen
+Sterne
+Größe
+Version
+Download
+Was es ist
+Schublade
+Kategorie
+Gib ein, was du suchst, und drücke Return.
+Versuche weniger oder andere Wörter.
+Ohne Eingabe erscheinen die bekanntesten AmigaOS-Projekte.
+Es gibt keine Paketquellen.
+Vorgaben zurückholen bringt die Quellen wieder, die Crate mitbrachte.
+Das Aminet ist das große Archiv für Amiga-Dateien: über 86.000 Stück.
+Zum Stöbern und Suchen behält Crate eine Kopie der Liste.
+Das sind 2 MB zum Laden und 5 MB auf der Platte.
+Suche...
+Nichts in %s passt zu deiner Eingabe.
+Anderswo im Aminet gibt es %u Treffer.
+Anderswo im Aminet gibt es %u Treffer.
+Nichts im Aminet passt zu deiner Eingabe.
+Esc löscht die Eingabe.
+Es gibt noch keine Paketliste.
+Klicke auf Liste auffrischen, um sie zu holen.
+Nichts passt zu deiner Eingabe.
+In einer anderen Kategorie gibt es %u Treffer.
+In anderen Kategorien gibt es %u Treffer.
+In %s gibt es keine Updates.
+Aus %s ist nichts installiert.
+Alles Installierte ist auf dem neuesten Stand.
+Noch ist nichts installiert.
+Programme suchen findet, was du selbst installiert hast.
+%u Paketquelle.
+%u Quellen. Haben zwei dasselbe Paket, zählt die weiter oben in der Liste.
+%u Projekte, hier die ersten %u. Ein Stern: jemand auf GitHub mag es.
+#250
+%u Projekte. Ein Stern: jemandem auf GitHub gefällt es.
+%u bisher gefunden...
+%u Datei passt.
+%u Dateien passen.
+%u Dateien kamen im letzten Monat dazu. Tippen durchsucht alle %u.
+%u Dateien in dieser Schublade. Tippen durchsucht das ganze Aminet.
+Diese Liste ist %u Tage alt. Liste auffrischen holt die von heute.
+%u Paket
+%u Pakete
+Noch nicht geholt
+Ein GitHub-Projekt. Crate folgt der neuesten Ausgabe, nur über https.
+Signiert: Die Liste wird jedes Mal mit dem Schlüssel des Besitzers geprüft.
+Nicht signiert. Sie wird nur über https geholt, und das Zertifikat wird geprüft.
+Nicht signiert, also beweist nichts, dass die Pakete echt sind.
+%s Stern
+%s Sterne
+Der Besitzer sagt nicht, was es ist.
+Dem folgst du. Es steht unter Alle, in der Kategorie GitHub.
+Beim Folgen wird geprüft, ob es etwas für diesen Amiga hat.
+Vor mehr als 19 Jahren hochgeladen.
+Letzte Woche hochgeladen.
+Diese Woche hochgeladen.
+Vor %u Wochen hochgeladen.
+Vor %u Monaten hochgeladen.
+Vor %u Jahren hochgeladen.
+Davon hast du eine ältere Ausgabe.
+Installiert.
+%u Paket passt.
+%u Pakete passen.
+Ein Haken: Crate betreut es. Ein Punkt: selbst installiert.
+Ein Kästchen: Crate betreut es. Ein Punkt: selbst installiert.
+Wähle eins aus, um mehr zu sehen, oder aktualisiere alle auf einmal.
+%u von %u Paketen. Tippe zum Suchen oder wähle eins aus der Liste.
+%u Pakete für diesen Amiga. Tippe zum Suchen oder wähle eins aus der Liste.
+Eine Kopie liegt in %s%s. Sie nennt keine Version.
+Schon vorhanden: %s, in %s
+Vorhanden ist %s, in %s. Die Nummer ist von anderer Art als die des Pakets.
+Deine ist neuer: %s, in %s
+Vorhanden ist %s, in %s
+Im Aminet gibt es eine neuere Ausgabe davon.
+Du hast %s. Version %s ist verfügbar.
+Bleibt, wie es ist. Im Aminet gibt es eine neuere Ausgabe.
+Festgehalten bei %s. Es gibt eine neuere Version.
+Festgehalten bei %s, wird also nicht aktualisiert.
+Installiert, weil ein anderes Paket es braucht.
+Installiert in %s.
+Schon vorhanden, von Hand installiert: Version %s.
+Schon vorhanden, von Hand installiert.
+Quellen
+Alle
+#300
+Quelle hinzufügen
+Vorgaben zurückholen
+Nach oben
+Entfernen
+Folgen
+Zurück zu den Quellen
+Liste holen
+Aktualisieren
+Betreuen
+Nicht dieses
+Installieren
+Readme
+Was ist neu
+Zurücknehmen
+Suchen
+Programme suchen
+Los
+Schublade ändern...
+Abbrechen
+Stopp
+Schließen
+Nächstes Bild
+Weiter
+Fertig
+Tippen zum Suchen
+Suchen
+Installiert
+Updates
+Dieses Paket ist nicht mehr in deinen Quellen.
+Hole %s, %u%%
+Wie der Amiga
+Sprache
+Sichern
+Zurückholen
+Diese Schublade
+%s geht nicht. Wähle eine Schublade auf einer deiner Platten.
+Fertig, aber nicht alles ist gelungen
+Fertig
+Hole das Bild
+Kein Bild
+%s (%d von %d)%s%s
+Problem melden
+Paketquelle hinzufügen
+GitHub-Projekt hinzufügen
+Was %s braucht
+Noch nicht betreut
+%s hast du selbst installiert. Gib es zuerst in Crates Obhut, dann geht es.
+Nichts ausgewählt
+Wähle etwas Installiertes aus und versuche es noch einmal.
+%s öffnen
+#350
+%s freigeben
+%s festhalten
+Eine Version von %s zurück
+Überbleibsel entfernen
+%s reparieren
+Crate einrichten
+Hole die Liste vom Aminet
+Readme von %s
+Selbst installierte Programme suchen
+Das konnte nicht gesichert werden
+Durchsuche GitHub
+Neu in %s
+Neuere Versionen
+Paket vorschlagen
+Wähle eine Datei auf der Seite Aminet oder ein Projekt unter GitHub durchsuchen und dann noch einmal diesen Menüpunkt.\nWir sehen es uns an und machen, wenn es geht, ein Paket daraus, das sich selbst einrichtet.
+Setup sichern als
+Welches Setup?
+Setup sichern
+Setup zurückholen
+%s folgen
+%s aktualisieren
+%s betreuen
+%s installieren
+Wohin sollen Programme?
+Wohin sollen Musik, Bilder und Dokumente?
+Schublade für Programme
+Schublade für Downloads
+Vorgegebene Quellen zurückholen
+%s entfernen
+Hole die neuesten Paketlisten
+Eine Paketverwaltung für AmigaOS 3.x.\nVon Nicholas Cole / Gear Seekers\n \nProgramme kommen nach %s.\n%u Pakete in der Liste, %u weitere laufen auf diesem Amiga nicht.\n%u Dateien im Aminet.\nAlles, was Crate hier macht, geht auch in der Shell.
+Das Fenster konnte nicht geöffnet werden.
+Starte
+Etwas braucht deine Aufmerksamkeit
+%s konnte nicht gelöscht werden (in Benutzung?).
+%s konnte nicht zurückgelegt werden. Eine Kopie ist %s
+Das Zurückgehen wurde unterbrochen. Bringe es zu Ende...
+Ein Installer wurde unterbrochen. Stelle alles wieder her, wie es war...
+Nicht alles ließ sich wiederherstellen. Behebe das Problem oben und starte crate noch einmal.
+Fertig.
+%s wurde inzwischen geändert. Es wird trotzdem zurückgesetzt.
+Nicht alles ließ sich wiederherstellen.
+Dafür braucht es den Installer, und den gibt es auf diesem Amiga nicht. Er gehört nach C: oder SYS:Utilities und liegt im Aminet: util/misc/Installer-43_3
+Zu wenig Platz zum Auspacken (%u KB nötig, %u KB frei).
+Packe aus...
+Entpacken
+%s ließ sich nicht auspacken (Archiv beschädigt oder Platte voll).
+Crate kann nicht in seine eigene Schublade schreiben.
+Der Installer hat ein eigenes Fenster. Crate schreibt mit, was er ändert.
+Der Installer ließ sich nicht starten.
+#400
+Die Platte ist voll, darum konnte keine Kopie von dem aufgehoben werden, was er ändern wollte.
+Der Installer hat vorzeitig aufgehört (%d).
+Der Installer ist zu Ende. Er hat %u neue Dateien angelegt und %u geändert oder ersetzt.\n  Falls du ihn mittendrin abgebrochen hast, kann Crate alles wiederherstellen.
+Behalten
+Alles zurücklegen
+Ergebnis behalten?
+Stelle alles wieder her, wie es war...
+Nicht alles ließ sich wiederherstellen. Crate versucht es beim nächsten Start noch einmal.
+Schreibe auf, was er getan hat...
+Er hat %s ersetzt, das zu %s gehört. Beim Entfernen kommt das alte zurück.
+Er hat nichts geändert, also gibt es nichts aufzuschreiben.
+Die Platte ist voll. Stelle alles wieder her, wie es war...
+%s ist installiert. Neue Dateien: %u, geändert: %u.
+Es wurden Zeilen in S:User-Startup eingefügt. Starte den Amiga neu, damit sie wirken.
+%s ist eine Datei, aber dort muss eine Schublade hin.
+Die Schublade %s konnte nicht angelegt werden.
+Eine ersetzte Datei wird noch benutzt. Crate löscht sie später (%s).
+(%s ließ sich nicht löschen; das geht von Hand.)
+%s konnte nicht zurückgelegt werden; das Original ist %s
+Die aufgehobene Kopie von %s konnte nicht abgelegt werden; sie liegt noch unter %s
+Die Aufzeichnung der Installation konnte nicht gesichert werden.
+Die Datei %s ist nicht lesbar, darum lässt sich eine unterbrochene Installation nicht reparieren.
+Der letzte Lauf wurde unterbrochen. %s
+Bringe es zu Ende...
+Nicht alles ließ sich reparieren, darum geschieht vorerst nichts weiter.\nBehebe das Problem oben und starte crate noch einmal.
+%u von %u Dateien
+Prüfe %s
+Die Platte ist voll.
+Dateien werden an ihren Platz gebracht
+Wird entfernt
+%s konnte nicht ersetzt werden (in Benutzung oder schreibgeschützt?).
+%s konnte nicht abgelegt werden.
+Die Befehle für %s ließen sich nicht vorbereiten.
+Die geladene Datei lässt sich nicht öffnen.
+%s lässt sich nicht auspacken: %s.
+%s hat einen eigenen Installer (%s). Er legt alles dorthin, wo es hingehört, etwa\n  Zeichensätze, Treiber und Startzeilen, und stellt vielleicht Fragen. Crate schreibt\n  alles mit, damit Zurücknehmen und Entfernen es wieder rückgängig machen können.\n  Ohne ihn kommen die Dateien nur in eine Schublade.
+Installationsprogramm starten
+Nur entpacken
+Den Installer starten?
+%s wurde nicht installiert; alles ist, wie es war.
+Nicht angerührt: %s%s.
+%s lässt sich nicht installieren: %s.
+Zu wenig Platz auf %s (%u KB nötig, %u KB frei).
+Die eigene Prüfung von %s sagte nein, also wurde nichts installiert.
+Von dieser Version konnte keine Kopie aufgehoben werden, also wurde nichts geändert.
+Der Pfad %s ist auf diesem Amiga nicht brauchbar.
+S:User-Startup ließ sich nicht vorbereiten.
+%s ist eine Schublade, aber das Paket hat eine Datei mit diesem Namen.
+%s ist nicht lesbar.
+%s gehört zu %s und wird nicht überschrieben.
+#450
+%s bleibt unberührt: Es gehört zu %s.
+Dein neueres %s bleibt (%s; das Paket hat %s).
+Du hast %s geändert; deine Fassung liegt als backup/%s in der Schublade von Crate.
+In diesem Paket ist nichts zum Installieren.
+%s bleibt: Du hast es geändert.
+%s konnte nicht wiederhergestellt werden.
+Die Befehle nach der Installation meldeten ein Problem; die Dateien sind an ihrem Platz.
+%s%s%s ist installiert (%u Datei%s).
+%s%s%s ist installiert (%u Dateien%s).
+, ersetzte Dateien aufgehoben
+Du findest es in %s%s.
+%s und %d weitere kamen auch ins System, außer du hattest neuere.
+%s kam auch ins System, außer du hattest eine neuere.
+Beende Crate und starte es neu, um die neue Version zu benutzen.
+Hinweis: %s
+%s lässt sich nicht übernehmen: %s.
+Vergleiche es mit dem Paket...
+Dateien werden geprüft
+Das Archiv ist beschädigt.
+Keine der Dateien stammt aus dem Paket, also gibt es nichts zu betreuen.
+Das konnte nicht gesichert werden.
+Crate betreut jetzt %s. Dateien aus dem Paket: %u.
+Abweichende Dateien, etwa Piktogramme oder Einstellungen: %u. Sie bleiben, wie sie sind.
+Dateien, die das Paket hat, hier aber fehlen: %u. Sie werden weggelassen.
+Auf der Platte wurde nichts geändert.
+%s ist nicht installiert.
+Die Befehle zum Entfernen meldeten ein Problem; es geht weiter.
+%s bleibt: Es wurde seit der Installation geändert.
+Die Datei, die es ersetzt hatte, ist backup/%s in der Schublade von Crate.
+Das ursprüngliche %s konnte nicht zurückgelegt werden.
+%s ist entfernt%s.
+, bis auf die Dateien oben
+%s wurde nicht entfernt; alles ist, wie es war.
+Crate spricht jetzt %s. Es kann:
+Auswählen mit: crate language <Name>. AUTO richtet sich nach dem Amiga.
+Ab dem nächsten Start richtet sich Crate nach der Sprache in den Locale-Voreinstellungen.
+Eine Sprache namens %s kennt Crate nicht.
+Die Einstellung konnte nicht gesichert werden.
+Ab dem nächsten Start spricht Crate %s.
+das Archiv ist nicht lesbar
+die Datei ist leer
+die Datei ist zu kurz
+kein LHA-Archiv
+ein Dateikopf ist abgeschnitten
+das Archiv ist zwischen den Dateien beschädigt
+es hat eine Art von Archivkopf, die nicht unterstützt wird
+es benutzt das Packverfahren %c%c%c, das nicht unterstützt wird
+ein Dateikopf hat eine falsche Prüfsumme
+ein Dateikopf ist beschädigt
+es enthält Links, die nicht unterstützt werden
+#500
+es enthält Dateien über 4 GB
+ein Dateiname ist zu lang
+das Archiv ist abgeschnitten
+es enthält einen gefährlichen Dateinamen (%s)
+es enthält mehr als 20000 Dateien
+diese Art von .zip wird nicht unterstützt
+das Archiv ist beschädigt
+es ist mit einem Passwort geschützt
+es benutzt das Packverfahren %u, das nicht unterstützt wird
+das Archiv ist leer
+es ist nicht lesbar
+es ist keine DMS-Datei
+die Datei ist beschädigt
+es ist keine Amiga-Diskette
+die Datei ist abgeschnitten
+die Spuren sind nicht in der richtigen Reihenfolge
+abgebrochen
+es ist keine Diskette darin
+Es gibt keine Quellen. Hinzufügen mit: crate repo add
+Noch keine Paketliste. Eingeben: crate update
+(nicht für diesen Amiga)
+(* = installiert)
+%u weitere laufen auf diesem Amiga nicht; ALL zeigt auch die.
+Es gibt kein Paket namens %s. Versuche: crate search %s
+Die Liste vom Aminet wurde noch nicht geholt. Eingeben: crate aminet get
+Die Readme war nicht zu bekommen: %s.
+%s %s  (%s, aus %s)
+Kategorie  %s\n  Download   %s, %s
+keiner
+Braucht
+Verträgt sich nicht mit
+Installiert  %s, %u Datei%s%s
+Installiert  %s, %u Dateien%s%s
+ja
+, in
+Installiert  von Hand%s%s
+, Version
+Es lässt sich nicht installieren: %s.
+%s braucht zu viele andere Pakete.
+%s lässt sich nicht neben %s installieren. Entferne das zuerst.
+%s braucht %s %s oder neuer, und du hältst es bei %s fest. Freigeben mit: crate release %s
+%s braucht %s: %s%s%s ist schon da und bleibt unberührt.
+%s braucht %s %s oder neuer, und deins (%s) ist %s.\nAktualisiere es selbst, oder lass Crate es ersetzen: crate install %s FORCE
+%s braucht %s, und das hat keine deiner Quellen.
+%s braucht %s %s oder neuer, aber es gibt nur %s.
+(gebraucht von %s)
+%s liegt auf einer gesicherten (https) Adresse, und dafür braucht es AmiSSL%s.
+. Es liegt im Aminet unter util/libs
+%s liegt auf einer gesicherten (https) Adresse. Dafür braucht es AmiSSL, also kommt das zuerst.
+%s laufen diese Befehle:
+#550
+%s war nicht zu bekommen: %s.
+Direkt vom Aminet geholt (Zertifikat geprüft).
+ABGELEHNT: Die Datei von %s ist nicht die aus dem Katalog (falsche Prüfsumme).
+%s war nicht zu bekommen.
+%s ist in %s, und diese Platte ist nicht da. Nichts wurde geändert.
+%s ist keine brauchbare Schublade.
+%s hat %u,%u GB frei
+%s hat %u MB frei
+%s hat %u KB frei
+Das kommt dazu:
+Ohne sie startet es vielleicht nicht. Später nachholen: unter Installiert auswählen, dann im Menü Pakete auf Was es braucht.
+Ohne sie startet es vielleicht nicht. Später nachholen mit: crate needs <Paket>
+Es gibt nichts zu tun.
+%s ist schon in %s installiert. Zum Verschieben erst entfernen, dann neu installieren.
+%s ist schon installiert. Zum Verschieben erst entfernen, dann neu installieren.
+Neu installieren
+(bisher %s)
+(deins ist %s)
+(deins nennt keine Version)
+%s zu laden, von %s. Etwas anderes hier braucht es
+%s zu laden, von %s
+Kommt dorthin, wo deins ist: %s\n    Was es ersetzt, wird aufgehoben, und Zurücknehmen holt es wieder.\n    Deine Piktogramme und Einstellungen bleiben unberührt.
+Kommt nach %s
+Kommt nach SYS:Programs. Die mitgelieferten Befehle erwarten es dort.
+Kommt in die Schubladen des Systems
+%s hat davon auch ein Paket (%s). Das richtet sich selbst ein.
+Der Autor sagt, es braucht: %s
+Jeder kann ins Aminet hochladen, und nichts dort ist signiert. Installiere nur, wem du vertraust.
+Von %s, über https mit geprüftem Zertifikat.\n    Für den Inhalt ist der Autor zuständig. Installiere nur, wem du vertraust.
+UNSIGNIERTE Quelle: Nichts beweist, dass es so vom Autor stammt.
+Unsignierte Quelle: Nur die gesicherte (https) Adresse bürgt dafür.
+Es fügt Zeilen in S:User-Startup ein.
+Neu in dieser Version:
+Vor dem Installieren
+Nach dem Installieren
+Beim Entfernen
+TO passt hier nicht: Der Ort steht fest.
+%u Paket, %s zu laden.%s%s%s
+%u Pakete, %s zu laden.%s%s%s
+Nur gezeigt; nichts wurde geändert.
+Eine andere Schublade: crate install <Paket> TO <Schublade>
+Weitermachen?
+Wohin soll es?
+Nichts wurde geändert.
+Abgebrochen. Was bisher installiert wurde, bleibt.
+Ausgelassen: Etwas, das es braucht, ließ sich nicht installieren.
+Hier ist Schluss. Was vorher installiert wurde, bleibt.
+%s ist schon installiert. (FORCE installiert es noch einmal.)
+%s %s ist schon installiert. (FORCE installiert es noch einmal.)
+%s%s%s ist schon da, von Hand installiert (%s).\nDarüber zu installieren könnte zwei Versionen mischen, also wurde nichts geändert.
+#600
+%s%s%s ist schon da, von Hand installiert (%s).\nDarüber zu installieren könnte zwei Versionen mischen. Trotzdem: FORCE anhängen.
+%s%s%s ist schon da, von Hand installiert:\n  %s\n%s
+Wähle es unter Installiert aus, um es zu aktualisieren.
+Aktualisieren mit: crate adopt <Name>. Für eine zweite Kopie FORCE anhängen.
+%s ist auf deiner Version festgehalten. Freigeben mit: crate release %s
+Selbst installierte Programme mit neuerer Version: %u. Die werden einzeln aktualisiert%s.
+: crate adopt <Name>
+Nichts ließ sich aktualisieren.
+Alles ist auf dem neuesten Stand, bis auf das, was du festhältst.
+%s ist kein von Crate gesichertes Setup.
+Eine Quelle in dieser Datei ist ungültig (%s) und wird ausgelassen.
+kein richtiger Name
+Für weitere Quellen ist kein Platz, also bleibt %s weg.
+Dieses Setup hat %d Paket.
+Dieses Setup hat %d Pakete.
+Quellen, die du noch nicht hast: %d
+signiert
+ein GitHub-Projekt
+UNSIGNIERT: Nichts beweist, dass die Pakete echt sind
+unsigniert, das Zertifikat wird geprüft
+Füge nur Quellen hinzu, denen du vertraust.
+Die Liste der Quellen konnte nicht gesichert werden.
+%s ist schon da, von Hand installiert (%s).
+%s ist nicht mehr in seiner Quelle, oder die war nicht zu holen.
+Schon da: %d.
+Es bleibt nichts zu installieren.
+%d ließen sich nicht zurückholen.
+Dein Setup ist wieder da.
+Nicht alles ging. Hole dieselbe Datei noch einmal zurück, dann kommt das Fehlende dazu.
+%s wurde schon von Crate installiert.
+Crate hat kein selbst installiertes %s gefunden.%s
+Programme suchen mit: crate find
+Du hast %s %s, und das Paket ist %s. Diese Nummern lassen sich nicht vergleichen, darum weiß Crate nicht, was neuer ist. Nichts wurde geändert.\n%s
+ohne Angabe
+Trotzdem durch das Paket ersetzen: FORCE anhängen.
+Dein %s ist neuer als das Paket: Du hast %s, und das Paket ist %s. Nichts wurde geändert.
+%s %s\n    Deins ist %s\n    Das ist die Version des Pakets. Um es zu betreuen, holt Crate\n    das Paket (%s) und vergleicht die Dateien. Danach meldet es\n    neue Versionen. Deine Dateien werden nicht geändert.
+Jeder kann ins Aminet hochladen, und nichts dort ist signiert. Vertraue nur, was du kennst.
+Es wird nicht mehr aufgeführt.
+Deins nennt dieselbe Version, ist aber nicht dieselbe Datei. Vielleicht ist es für einen anderen Prozessor oder verändert.\n  Crate kann die Datei des Pakets an seine Stelle setzen.
+Dafür FORCE anhängen. Nichts wurde geändert.
+Es gibt keine Überbleibsel.
+Das kam mit etwas anderem, und nichts von Crate Installiertes braucht es jetzt noch:
+Nichts von Crate Installiertes braucht das noch:
+%s %s (%u Datei)
+%s %s (%u Dateien)
+Ein selbst installiertes Programm könnte sie noch benutzen.
+Sie bleiben. Entfernen mit: crate tidy
+Auch entfernen?
+Sie bleiben.
+#650
+%s ist nicht installiert, und eine Datei mit diesem Namen gibt es nicht.
+Alles, was es erwähnt, ist da.
+Crate kann sich nicht selbst entfernen. Entferne, was es installiert hat, und lösche dann seine Schublade.
+%s wird von %s gebraucht. Entferne das zuerst.
+%s wird von %s gebraucht. Entferne das zuerst, oder hänge FORCE an.
+%s %s entfernen (%u Datei)
+%s %s entfernen (%u Dateien)
+Die Dateien, die du vor Crate hattest, kommen zurück.
+Das hast du selbst installiert. Es wird trotzdem ganz entfernt. Behalten, aber ohne Crate: crate forget
+Zuerst laufen diese Befehle:
+-> neuere Ausgabe
+(von anderem gebraucht)
+(festgehalten)
+%s gibt es nicht.
+Kein Paket hier hat %s installiert.
+%s: %u von %u Dateien
+%s: %s fehlt
+%s: %s geändert
+%u Problem gefunden.
+%u Probleme gefunden.
+Alle Dateien sind so, wie sie installiert wurden.
+Gelöschte Dateien: %u.
+Zurücknehmen und Zurückgehen fangen ab hier neu an.
+%s ist keine Schublade auf diesem Amiga.
+Programme kommen nach %s\n(Außer du wählst für eins eine andere Schublade, oder es bringt Befehle mit, die es in SYS:Programs erwarten.)
+Musik, Bilder und Dokumente aus dem Aminet kommen nach %s
+GitHub-Projekt
+UNSIGNIERT
+unsigniert, Zertifikat geprüft
+noch nicht geholt
+Es gibt keine Quellen.
+Mehr als %u Quellen passen nicht hinein.
+Der Name muss 1 bis 20 Zeichen haben.
+Im Namen sind nur Buchstaben, Ziffern und - erlaubt.
+Der Name ist vergeben: aminet: heißt immer das Aminet selbst.
+Eine Quelle namens %s gibt es schon.
+Die Adresse muss mit http:// oder https:// anfangen
+Dieser Schlüssel ist ungültig. Er hat 44 Zeichen und endet mit =
+Ohne Schlüssel kann Crate nicht erkennen, ob die Pakete dieser Quelle auf dem Weg zu dir\nverfälscht wurden. Im eigenen Netz ist das in Ordnung, anderswo riskant.
+Ohne Schlüssel verlässt sich Crate auf das Zertifikat der Adresse, nur über https.\nDas braucht AmiSSL mit seinen Zertifikaten und eine richtig gestellte Uhr.
+Trotzdem hinzufügen?
+%s ist hinzugefügt, als letzte. crate update holt die Pakete.
+%s ist hinzugefügt.
+Die Pakete waren nicht zu bekommen. Ist die Adresse falsch, entferne sie unter Quellen und füge sie neu hinzu.
+Die hast du schon.
+Für eine weitere Quelle ist kein Platz.
+Eine Quelle namens %s gibt es nicht.
+%s und die Paketliste entfernen.\nWas du daraus installiert hast, bleibt, bekommt aber keine Updates mehr.
+Entfernen?
+%s ist entfernt. Daraus installierte Pakete bleiben installiert.
+#700
+Crate ist schon beschäftigt, im Fenster oder in einer anderen Shell. Versuche es danach noch einmal.
+Crate kann %s nicht anlegen. Ist die Platte schreibgeschützt oder voll?
+Das Fenster konnte nicht gestartet werden.
+Durchsuche %s
+%s benutzt das hier, und es ist nicht auf diesem Amiga:
+%-22s %s, geht aber auch ohne
+%-22s hat keine deiner Quellen
+%-22s aus %s
+%-22s (installiert, aber ohne diese Datei)
+%s erwähnt %s, und das hat keine Quelle. Falls es nicht startet, kann das der Grund sein.
+Im Aminet nachsehen: crate aminet <Name>
+%s ist installiert, aber %s liegt immer noch nicht dort, wo Programme es suchen. Vielleicht hilft die Anleitung weiter.
+%s antwortet nicht mehr
+die Verbindung zu %s ist abgerissen
+es ging schief
+die Adresse wechselte zu einer ungesicherten (http)
+das ist keine Webadresse
+die Adresse enthält unerlaubte Zeichen
+die Adresse ist ungültig
+%s war nicht zu finden (läuft das Netzwerk?)
+es konnte keine Netzwerkverbindung geöffnet werden
+%s hat nicht geantwortet
+die Antwort von %s ergibt keinen Sinn
+%s schickte eine kaputte Weiterleitung
+%s hat die Datei nicht (404)
+%s antwortete mit Fehler %u
+%s schickte die Datei in einer Form, die Crate nicht lesen kann
+die Datei auf %s hat nicht die richtige Größe
+die Datei konnte nicht auf der Platte angelegt werden
+der Download brach ab
+es wird zu oft weitergeleitet
+kein Netzwerk: Starte zuerst deine TCP/IP-Software
+%s lässt sich nicht zurückholen: %s.
+%s lässt sich nicht zurückholen: Die Datei wurde nicht aufgehoben, und im Aminet gibt es nur die neueste.
+%s lässt sich nicht zurückholen: Es war in %s, und diese Platte ist nicht da.
+%s zurückholen
+Es gibt nichts zurückzunehmen.
+%s hat sich seitdem geändert, das lässt sich nicht mehr zurücknehmen.
+%s nicht mehr betreuen. Es bleibt, wo und wie es ist
+Crate kann sich nicht selbst entfernen.
+Das %s zurücklegen, das du vor Crate hattest
+%s entfernen, das vorher nicht da war
+Zurück zu %s %s
+Wieder zu %s %s
+%s lässt sich nicht zurückholen: Diese Version wurde nicht aufgehoben, und in der Quelle gibt es sie nicht mehr.
+%s %s zurückholen
+Es bleibt bei dieser Version, bis du es freigibst.
+Zurückgenommen.
+Nicht alles ließ sich zurücknehmen.
+Zurückgenommen. Noch einmal Zurücknehmen macht auch das rückgängig.
+#750
+Crate kann sich nicht selbst vergessen.
+%s nicht mehr betreuen. Die Dateien bleiben, wo sie sind.
+%u der Dateien haben andere ersetzt. Deren Kopien bleiben in der Schublade backup von Crate, aber Crate legt sie nicht mehr zurück.
+%s ist jetzt auf sich gestellt.
+Zurück zu dem %s, das du vor dem Installer hattest
+Es gibt keine frühere Version von %s. Crate hebt beim Aktualisieren eine auf.
+Zurück zu dem %s, das du vorher hattest
+%s von %s auf %s ändern
+%s wird schon festgehalten.
+%s wird nicht festgehalten.
+%s bleibt bei deiner Version und wird nicht aktualisiert.
+%s wird wieder mit allem anderen aktualisiert.
+Alle Dateien sind so, wie sie installiert wurden. Es gibt nichts zu reparieren.
+Wiederherzustellende Dateien: %u. Hast du welche selbst geändert, wird deine Fassung zuerst aufgehoben.
+%s lässt sich nicht reparieren: Version %s wurde nicht aufgehoben, und in der Quelle gibt es sie nicht mehr. Aktualisieren oder neu installieren mit FORCE bewirkt dasselbe.
+%s ist ein Befehl für die Shell. Eingeben: %s
+%s hat selbst nichts zum Öffnen; andere Programme benutzen es.
+Es würde %s öffnen
+Die Workbench konnte es nicht öffnen. Du findest es hier: %s
+Das Bild war nicht zu bekommen: %s.
+Das Bild ist nicht das erwartete und wird darum nicht gezeigt.
+Das Bild konnte nicht gesichert werden.
+Das Bild ist beschädigt.
+%s: Bilder,
+nicht geholt: %s.
+nicht die, die die Liste verspricht, also bleiben sie weg.
+%u KB Vorschaubilder.
+konnten nicht gesichert werden.
+Bilder sind aus. Es werden keine geholt, und die Vorschaubilder sind gelöscht.
+Bilder sind an. Hole die Vorschaubilder mit den Paketlisten.
+Von %s gibt es keine Bilder.
+Du kannst sie im Fenster ansehen.
+Bilder sind an. Es gibt welche von %u Paketen.
+Bilder sind aus.
+das Rezept will nach %s schreiben, was diese Rezeptversion nicht erlaubt
+das Rezept hat ein gefährliches Ziel (%s)
+es installiert nach %s, und das gibt es auf diesem Amiga nicht
+das Rezept hat einen zu langen Pfad (%s)
+das Rezept ist %s
+das Rezept hat einen gefährlichen Namen (%s)
+das Archiv enthält %s nicht
+es will %s ändern, und nur S:User-Startup darf geändert werden
+Der Katalogeintrag erwähnt Startbefehle, die nicht im Archiv sind.\n  Vielleicht muss von Hand eine Zeile in S:User-Startup; sieh in der Anleitung nach.
+das Rezept hat einen Schritt, den Crate nicht kennt (%s)
+%s hat einen zu langen Namen
+Es hat einen eigenen Installer, "%s", der nicht gestartet wurde. Falls etwas fehlt,\n  installiere es noch einmal mit ihm: crate install <package> FORCE INSTALLER
+%s hat einen zu langen Pfad
+das Archiv hat %s nicht mehr, und daraus war deins gemacht
+das Paket legt kein Programm nach %s, also ist das nicht dasselbe
+im Archiv ist dort keine Datei namens %s und keine, die deiner gleicht. Es ist wohl ein anderes Programm
+#800
+im Archiv passt nichts zum %s
+Nicht festzustellen, wo Crate installiert ist.
+Ein Dateiname ist zu lang.
+Das ist keine E-Mail-Adresse: %s
+Es konnte nicht verschickt werden: %s.
+Die Adresse hat es nicht angenommen. Bitte später noch einmal versuchen.
+Nur was du hier siehst, wird an crateapp.xyz geschickt.
+Eine Antwort ist nicht möglich, denn es steht nicht dabei, wer du bist.
+Es geht unverschlüsselt dorthin, weil dieser Amiga kein AmiSSL hat.
+Senden
+Abschicken?
+Der Bericht ist in %s. Er ist einfacher Text, du siehst also alles, was darin steht.
+Es wurde nichts verschickt. Um ihn zu schicken, sag, was passiert ist: crate report <was passiert ist>
+Nur gezeigt; nichts wurde verschickt.
+Nichts wurde verschickt.
+Angekommen. Danke! Wenn es etwas zu sagen gibt, schreiben wir dir.
+Angekommen. Danke!
+Der Bericht ist noch in %s. Du kannst ihn auf jedem Rechner in das Formular auf crateapp.xyz/contact einfügen.
+Bitte sagen, welches: aminet:<Pfad>, die Adresse eines GitHub-Projekts oder eine andere Adresse.
+Das ist nicht die Adresse eines GitHub-Projekts.
+Das hier für die Quelle von Gear Seekers vorschlagen, wo Pakete sich selbst einrichten:\n  %s
+Jemand hat das schon vorgeschlagen, und jetzt zählt es mehr. Danke!
+Verschickt. Danke! Jemand sieht sich jeden Vorschlag an, bevor er aufgenommen wird.
+Zu wenig Speicher (%u Bytes gebraucht).
+Das läuft nicht in einem Shell-Fenster, also kann niemand antworten. Mit YES geht es ohne Frage.
+Die Schublade %s konnte nicht angelegt werden.
+Crate konnte nicht nach %s kopiert werden. Ist die Platte voll oder schreibgeschützt?
+Das Crate, das dort liegt, konnte nicht ersetzt werden. Läuft es gerade?
+Crate konnte nicht abgelegt werden.
+Dieses Crate betreut schon Pakete und bleibt darum in %s.
+In %s liegt schon Crate %s, und das ist neuer als dieses. Starte das.
+Das hier richtet alles ein, was Crate braucht:
+Crate bleibt in %s
+Crate kommt nach %s und ersetzt das vorhandene
+Crate kommt nach %s
+Der Befehl für die Shell ist in S:User-Startup schon eingerichtet
+Der Befehl crate geht dann in jeder Shell (zwei Zeilen in S:User-Startup)
+Die Paketlisten und die vom Aminet werden geholt (etwa 3 MB)
+Die Paketlisten werden geholt (etwa 1 MB)
+Es läuft kein Netzwerk, also müssen die Paketlisten warten
+AmiSSL ist schon da, gesicherte Adressen gehen also
+AmiSSL, für Pakete auf gesicherten Adressen, wird am Ende angeboten
+Pakete auf gesicherten Adressen brauchen AmiSSL, das du später holen kannst
+Dort ist zu wenig Platz (%u KB frei).
+Wohin soll Crate?
+Nichts wurde geändert. Das geht jederzeit: Crate einrichten, im Menü Crate.
+Sonst wurde nichts geändert.
+Crate ist in %s.
+Nach einem Neustart gibt es den Befehl crate in jeder Shell.
+S:User-Startup konnte nicht geändert werden, darum ist der Befehl crate nicht eingerichtet.
+#850
+Die Schublade, in die du es ausgepackt hast (%s), wird nicht mehr gebraucht. Du kannst sie löschen.
+Crate ist eingerichtet, aber nicht jede Liste war zu holen. Liste auffrischen versucht es noch einmal.
+Crate ist eingerichtet.
+Crate ist eingerichtet. Wenn dein Netzwerk läuft, klicke auf Liste auffrischen.
+Noch etwas: Mit AmiSSL erreicht Crate auch Pakete auf gesicherten Adressen.
+es braucht eine gesicherte (https) Verbindung, und AmiSSL ist nicht installiert. Holen mit: crate install amissl
+es braucht eine gesicherte (https) Verbindung, und dein AmiSSL hat in LIBS:AmiSSL keine Bibliothek für diesen Prozessor
+AmiSSL ließ sich nicht starten
+AmiSSL ließ sich nicht starten (zu wenig Speicher?)
+eine gesicherte Verbindung ließ sich nicht vorbereiten (zu wenig Speicher?)
+für den Namen %s kann kein Zertifikat bürgen
+%s konnte sich nicht ausweisen: %s%s
+falsches Zertifikat
+(stimmt die Uhr des Amiga?)
+(sind die Zertifikate von AmiSSL installiert?)
+eine gesicherte Verbindung zu %s kam nicht zustande%s%s
+%s konnte sich nicht ausweisen

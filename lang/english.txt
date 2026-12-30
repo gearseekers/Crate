@@ -1,0 +1,885 @@
+#0
+Business
+Internet, comms
+Demos
+Development
+Disk tools
+Documents
+Drivers
+Games
+Graphics
+Magazines
+Miscellaneous
+Music modules
+Music software
+Pictures
+Text
+Utilities
+About Crate
+Dark mode
+Show pictures
+Tell me about updates
+Save my setup...
+Restore a setup...
+Report a problem...
+Set up Crate...
+Quit
+Paste
+Open
+Hold or release
+Go back a version
+Repair
+What it needs
+Undo last change
+Remove leftovers...
+Refresh list
+Upgrade all
+Find my programs
+Check installed files
+Package sources
+Search GitHub
+Suggest this package...
+Drawer for programs...
+Drawer for downloads...
+Edit
+Packages
+Address
+Name
+Key
+What happened?
+What did you do just before?
+Your e-mail address
+#50
+http://example.org/packages, or a GitHub project: github.com/owner/name
+What to call it: letters, digits and - only. A GitHub project needs no name.
+Paste the one its owner gives out. If there is none, leave this empty.
+In any language. The line moves along as you type.
+The more exactly you say it, the better we can try it ourselves.
+Only if you would like an answer. You can leave this empty.
+A newer version is available:
+Up to date:
+Newer than the package:
+Cannot tell which version:
+Audio
+Datatypes
+Emulation
+Input
+Libraries
+Network
+System
+(y/N)
+Other
+damaged
+in a newer format than Crate knows
+recipe
+Sorting Aminet's list
+sorting %u%%
+aminet: today's list is already here.
+not enough room on the disk Crate is on (9 MB needed while it works, 5 MB kept).
+could not get the list: %s.
+the old list is in use by another program.
+stopped.
+the list was damaged on the way, or the disk is full. Keeping the old one.
+%u files in %u drawers.
+(Fetching without the certificate check: %s.)
+it needs AmigaOS %u.%u
+it needs AmigaOS %u.%u.%u or newer
+it needs AmigaOS %u.%u or newer
+it is for another system (%s)
+Aminet's list has not been fetched yet%s
+. Run: crate aminet get
+Aminet has no file called %s.
+Aminet could not be reached: %s.
+Aminet's list has not been fetched yet (2 MB to download, 5 MB on disk). Run: crate aminet get
+Aminet: %u files in %u drawers.\n\n  crate aminet <words>           search\n  crate aminet new               what arrived in the last month\n  crate info aminet:<path>       read its readme\n  crate install aminet:<path>    install it\n  crate aminet get               fetch the list again
+Stopped.
+%s%u found. To install one: crate install aminet:<path>
+its id is not valid
+it needs too many other packages
+one of its dependencies is unreadable
+its entry is damaged
+it has no download address
+it has no checksum, so the download could not be trusted
+#100
+it needs a %s or better, and this Amiga has a %d
+it needs a %s
+it needs AmigaOS %s or newer
+it can only be set up by the Amiga Imager program on a PC or Mac
+it needs a feature this version of Crate does not have (%s)
+the index file could not be created
+the catalogue is damaged
+the catalogue is in a newer format than Crate knows
+the disk is full or cannot be written
+could not get the catalogue: %s.
+could not get the signature: %s.
+the catalogue could not be read back from disk.
+checking signature...
+REFUSED: the signature does not match this repository's key. The catalogue was\n  damaged, tampered with, or signed with another key. Keeping the old one.
+REFUSED: this catalogue (%u) is older than the one you have (%u).
+%u packages%s.
+, signature good
+%s. Keeping the old one.
+the catalogue could not be saved.
+the index could not be saved.
+, unsigned but fetched securely from the right site
+(UNSIGNED: nobody vouches for this list)
+the disk is full
+This disk image cannot be opened up (%s), so it is kept as it is.
+This floppy starts by itself and has no files to copy. Its image is kept as it is.
+it is a floppy that starts by itself, with no files to copy
+%s... (What's new shows the rest)
+%s... (crate news %s shows the rest)
+This one is from Aminet. What is new is in its readme, if its author wrote it down%s%s.
+There is no package called %s.
+%s %s (you have %s)
+Its source does not say what is new in this version.
+Say ON or OFF.
+S:User-Startup could not be changed.
+When the Amiga starts, at most once a day, Crate looks for newer versions of what you installed. It only shows a message when there are any.
+Crate does not look for newer versions by itself.
+and %d more
+Everything is up to date.
+Newer versions: %d\n%s
+There is a newer version for you:
+There are %d newer versions for you:
+Show me|Not now
+Give the name of a file to save it in.
+There is a file called %s already.
+Replace it?
+Nothing was saved.
+%s cannot be written.
+It could not be saved. Is the disk full?
+Your setup is saved in %s. Packages: %d, sources: %d.
+Programs you installed yourself are not in it: %d. Look after one first, and it goes along too.
+#150
+It holds the list, not the programs or their settings. Those are fetched again when you restore it.
+, the package is
+the package is
+without one too
+(Aminet)
+Nothing was found that your sources or Aminet have too.
+Programs you installed yourself: %u. With a newer version: %u.
+crate adopt <name>     let Crate look after it, and bring it up to date\n  crate ignore <name>    it is something else: do not list it
+They are under Installed. Pick one there to let Crate look after it or bring it up to date. Nothing has been changed.
+Looking through your disks: %u files so far
+There is no package list yet, so there is nothing to compare your programs with.%s
+Click Refresh list first.
+Run: crate update
+%s is not a drawer or disk on this Amiga.
+Looking for programs you installed yourself on
+Stopped. What was found before stays as it was.
+%u files in %u drawers looked at.
+The disk Crate is on cannot be written to.
+Comparing %u other programs with Aminet's list...
+Comparing with Aminet's list
+Asking Aminet about %s
+%u more look like files on Aminet, but %s.
+that is enough for one go
+it could not be asked about them. Try again when the Amiga is online
+With Aminet's list Crate could recognise more%s.
+: fetch it on the Aminet tab, then look again
+What was found could not be saved.
+%s is left out from now on.
+Crate has not found anything called %s.
+the address is too long
+the reply could not be read back from disk
+not asked, for the same reason.
+GitHub sent a reply that makes no sense.
+there is no public project %s on GitHub.
+%s has not released any files.
+no file in its releases looks right for this Amiga%s%s%s.\n  The newest has: %s
+and has "
+" in its name
+%s on GitHub.
+the disk cannot be written to.
+the disk is full.
+%s %s, as %s.
+Its name does not say that it is for the Amiga.
+It also has %s
+.\nTo follow another one, put # and a word from its name behind the address:\n  github.com/%s#word
+GitHub answers no more than 60 questions an hour. Try again later.
+GitHub could not be asked: %s.
+GitHub is a secure (https) site, and that takes AmiSSL%s.
+, which needs a 68020 or better
+. Run: crate setup
+#200
+GitHub is a secure (https) site. That takes AmiSSL, so it comes first.
+GitHub allows ten searches a minute. Wait a little, then try again.
+GitHub cannot search for that. Try other words.
+GitHub has no Amiga project like that.
+%u found%s. The number is how many people starred it; * is one you follow.\nTo follow one: crate github <owner/name>
+, the best matches first
+Give a project's address, such as github.com/owner/name.\nIf it offers several programs, add a word the right file has in its name:\n  crate github github.com/owner/name word\nTo look for one: crate github search <words>
+You already have that one. It is called %s.
+There is no room for more than %u sources.
+It was not added.
+The list could not be saved.
+Something else is called %s already, so this one goes by %s.
+It is added. You will find it under All, in the category GitHub.
+It is added. To install it: crate install %s
+Everything
+New arrivals
+Stars
+Size
+Version
+Download
+What it is
+Drawer
+Category
+Type what you are looking for, then press Return.
+Try fewer or other words.
+With nothing typed, it lists the best known AmigaOS projects.
+There are no package sources.
+Restore presets brings back the ones Crate came with.
+Aminet is the great archive of Amiga files: more than 86,000 of them.
+To browse and search it, Crate keeps a copy of its list.
+That is 2 MB to fetch, and takes 5 MB on disk.
+Looking...
+Nothing in %s matches what you typed.
+There is %u match elsewhere on Aminet.
+There are %u matches elsewhere on Aminet.
+Nothing on Aminet matches what you typed.
+Press Esc to clear it.
+There is no package list yet.
+Click Refresh list to fetch it.
+Nothing matches what you typed.
+There is %u match in another category.
+There are %u matches in other categories.
+There are no updates in %s.
+Nothing in %s is installed.
+Everything you installed is up to date.
+Nothing is installed yet.
+Find programs looks for what you installed yourself.
+%u source of packages.
+%u sources. Where two have the same package, the one higher in the list is used.
+%u projects, the first %u shown. A star is somebody on GitHub who likes it.
+#250
+%u projects. A star is somebody on GitHub who likes it.
+%u found so far...
+%u file matches.
+%u files match.
+%u files arrived in the last month. Type to search all %u.
+%u files in this drawer. Type to search all of Aminet.
+This list is %u days old. Refresh list fetches today's.
+%u package
+%u packages
+Not fetched yet
+A GitHub project. Crate follows its newest release, over https only.
+Signed: its list is checked against its owner's key every time.
+Not signed. It is fetched over https only, and the site's certificate is checked.
+Not signed, so nothing proves that its packages are genuine.
+%s star
+%s stars
+Its owner does not say what it is.
+You follow this one. It is under All, in the category GitHub.
+Following it checks whether it has something for this Amiga.
+Uploaded more than 19 years ago.
+Uploaded last week.
+Uploaded this week.
+Uploaded %u weeks ago.
+Uploaded %u months ago.
+Uploaded %u years ago.
+You have an earlier upload of this.
+Installed.
+%u package matches.
+%u packages match.
+A tick is looked after by Crate. A dot is something you installed yourself.
+A box is looked after by Crate. A dot is something you installed yourself.
+Pick one to see what it is, or upgrade them all at once.
+%u of %u packages. Type to search, or pick one from the list.
+%u packages for this Amiga. Type to search, or pick one from the list.
+You have a copy in %s%s. It does not say its version.
+You have this already: %s, in %s
+You have %s, in %s. Its number is of another kind than the package's.
+Yours is newer: %s, in %s
+You have %s, in %s
+Aminet has a newer upload of this.
+You have %s. Version %s is available.
+Held as it is. Aminet has a newer upload.
+Held at %s. A newer version is available.
+Held at %s, so it is left out of upgrades.
+Installed because another package needs it.
+Installed in %s.
+You already have this, installed by hand: version %s.
+You already have this, installed by hand.
+Sources
+All
+#300
+Add source
+Restore presets
+Move up
+Remove
+Follow
+Back to sources
+Get the list
+Upgrade
+Look after
+Not this one
+Install
+Readme
+What's new
+Undo
+Search
+Find programs
+Go ahead
+Change drawer...
+Cancel
+Stop
+Close
+Next picture
+Next
+Done
+Type to search
+Find
+Installed
+Updates
+This package is no longer in your sources.
+Fetching %s, %u%%
+As the Amiga is set
+Language
+Save
+Restore
+Use this drawer
+%s cannot be used. Pick a drawer on one of your disks.
+Finished, but not everything was done
+Finished
+Fetching the picture
+No picture
+%s (%d of %d)%s%s
+Report a problem
+Add a package source
+Add a GitHub project
+What %s needs
+Not looked after yet
+You installed %s yourself. Let Crate look after it first, then this works too.
+Nothing is selected
+Pick something you have installed, then try again.
+Open %s
+#350
+Release %s
+Hold %s
+Go back a version of %s
+Remove leftovers
+Repair %s
+Set up Crate
+Fetching Aminet's list
+Readme of %s
+Find programs you installed yourself
+That could not be saved
+Searching GitHub
+What's new in %s
+Newer versions
+Suggest a package
+Pick a file on the Aminet tab, or a project under Search GitHub, and choose this again.\nWe look at it, and if we can, we make it a package that knows how to set itself up.
+Save your setup as
+Which setup?
+Save my setup
+Restore a setup
+Follow %s
+Upgrade %s
+Look after %s
+Install %s
+Where should programs go?
+Where should music, pictures and documents go?
+Drawer for programs
+Drawer for downloads
+Restore preset sources
+Remove %s
+Fetching the latest package lists
+A package manager for AmigaOS 3.x.\nBy Nicholas Cole / Gear Seekers\n \nPrograms are installed in %s.\n%u packages listed, %u more cannot run on this Amiga.\n%u files listed from Aminet.\nEverything Crate does here can also be done in a Shell.
+The window could not be opened.
+Starting
+Something needs your attention
+%s could not be deleted (is it in use?).
+%s could not be put back. A copy of it is %s
+Going back was interrupted. Finishing it...
+An installer was interrupted. Putting everything back as it was...
+Not everything could be put back. Fix the problem above and run crate again.
+Done.
+%s has changed since. It goes back all the same.
+Not everything could be put back.
+Installer is not on this Amiga, and this takes it. It belongs in C: or SYS:Utilities, and is on Aminet: util/misc/Installer-43_3
+Not enough room to unpack it (%u KB needed, %u KB free).
+Unpacking it...
+Unpacking
+%s could not be unpacked (damaged archive or full disk).
+Crate cannot write to its own drawer.
+Its installer has a window of its own. Crate writes down what it changes.
+Its installer could not be started.
+#400
+The disk is full, so a copy of what it wanted to change could not be kept.
+Its installer stopped before it was finished (%d).
+Its installer has ended. It put %u new files on your disk and changed or replaced %u.\n  If you stopped it half way, Crate can put everything back as it was.
+Keep it
+Put it all back
+Keep what it did?
+Putting everything back as it was...
+Not everything could be put back. Crate tries again the next time it starts.
+Writing down what it did...
+It replaced %s, which belongs to %s. Removing this puts that one back.
+It changed nothing, so there is nothing to write down.
+The disk is full. Putting everything back as it was...
+%s is installed. New files: %u, changed: %u.
+It added lines to S:User-Startup. Restart the Amiga to use them.
+%s is a file, but a drawer is needed there.
+The drawer %s could not be created.
+A file that was replaced is still in use. Crate will delete it later (%s).
+(Could not delete %s; it can be removed by hand.)
+%s could not be put back; the original is %s
+The saved copy of %s could not be stored; it is still at %s
+The record of what was installed could not be saved.
+The file %s cannot be read, so an interrupted install cannot be repaired.
+The last run was interrupted. %s
+Finishing it...
+Not everything could be repaired, so nothing else will be done for now.\nFix the problem above and run crate again.
+%u of %u files
+Checking %s
+The disk is full.
+Putting the files in place
+Removing
+%s could not be replaced (is it in use or write-protected?).
+%s could not be put in place.
+The %s commands could not be prepared.
+The downloaded file cannot be opened.
+%s cannot be unpacked: %s.
+%s has its own installer (%s). It puts things where they belong, such as\n  fonts, devices and startup lines, and may ask you questions. Crate writes down\n  everything it changes, so Undo and Remove can put it all back.\n  Without it, the files only go into a drawer.
+Run its installer
+Only unpack
+Run its installer?
+%s was not installed; everything is as it was.
+Not touched: %s%s.
+%s cannot be installed: %s.
+Not enough room on %s (%u KB needed, %u KB free).
+%s's own check said no, so nothing was installed.
+No copy of this version could be kept, so nothing was changed.
+The path %s is not usable on this Amiga.
+S:User-Startup could not be prepared.
+%s is a drawer, but the package has a file with that name.
+%s cannot be read.
+%s belongs to %s, so it will not be overwritten.
+#450
+Leaving %s alone: it belongs to %s.
+Keeping your newer %s (%s; the package has %s).
+You changed %s; your copy is saved as backup/%s in Crate's drawer.
+There is nothing in this package to install.
+Leaving %s: you changed it.
+%s could not be restored.
+Its after-install commands reported a problem; the files are in place.
+%s%s%s is installed (%u file%s).
+%s%s%s is installed (%u files%s).
+, replaced files saved
+You will find it in %s%s.
+%s and %d more went into the system too, unless you had newer ones.
+%s went into the system too, unless you had a newer one.
+Close Crate and start it again to use the new version.
+Note: %s
+%s cannot be taken on: %s.
+Comparing it with the package...
+Checking its files
+The archive is damaged.
+None of its files are the package's, so there is nothing to look after.
+That could not be saved.
+Crate looks after %s now. Files that are the package's own: %u.
+Files that are different, such as icons or settings: %u. They stay as you have them.
+Files the package also has that are not there: %u. They are left out.
+Nothing on your disk was changed.
+%s is not installed.
+Its removal commands reported a problem; carrying on.
+Leaving %s: it has changed since it was installed.
+The file it replaced is backup/%s in Crate's drawer.
+The original %s could not be put back.
+%s is removed%s.
+, apart from the files listed above
+%s was not removed; everything is as it was.
+Crate speaks %s now. It knows:
+To choose one: crate language <name>. AUTO goes by the Amiga's own setting.
+From the next start on, Crate goes by the language in Locale preferences.
+Crate does not know a language called %s.
+The setting could not be saved.
+From the next start on, Crate speaks %s.
+the archive cannot be read
+the file is empty
+the file is too short
+not an LHA archive
+a file header is cut short
+the archive is damaged between files
+it uses an archive header type that is not supported
+it uses compression method %c%c%c, which is not supported
+a file header fails its checksum
+a file header is damaged
+it contains links, which are not supported
+#500
+it holds files over 4 GB
+a file name is too long
+the archive is cut short
+it contains an unsafe file name (%s)
+it holds more than 20000 files
+it is a kind of .zip that is not supported
+the archive is damaged
+it is locked with a password
+it uses compression method %u, which is not supported
+the archive is empty
+it cannot be read
+it is not a DMS file
+the file is damaged
+it is not an Amiga floppy
+the file is cut short
+its tracks are not in order
+stopped
+there is no floppy in it
+There are no repositories. Add one with: crate repo add
+No package list yet. Run: crate update
+(not for this Amiga)
+(* = installed)
+%u more cannot run on this Amiga; add ALL to see them.
+There is no package called %s. Try: crate search %s
+Aminet's list has not been fetched yet. Run: crate aminet get
+Its readme could not be fetched: %s.
+%s %s  (%s, from %s)
+Category   %s\n  Download   %s, %s
+none
+Needs
+Clashes
+Installed  %s, %u file%s%s
+Installed  %s, %u files%s%s
+yes
+, in
+Installed  by hand%s%s
+, version
+It cannot be installed: %s.
+%s needs too many other packages.
+%s cannot be installed next to %s. Remove that first.
+%s needs %s %s or newer, and you hold it at %s. To let it be upgraded: crate release %s
+%s needs %s: you already have %s%s%s, so that is left alone.
+%s needs %s %s or newer, and yours (%s) is %s.\nUpdate it yourself, or let Crate replace it with: crate install %s FORCE
+%s needs %s, which none of your repositories have.
+%s needs %s %s or newer, but only %s is available.
+(needed by %s)
+%s is on a secure (https) site, and that takes AmiSSL%s.
+. It is on Aminet, in util/libs
+%s is on a secure (https) site. That takes AmiSSL, so it comes first.
+%s, it runs:
+#550
+%s could not be downloaded: %s.
+Fetched from Aminet's own site (certificate checked).
+REFUSED: the file from %s is not the one in the catalogue (wrong checksum).
+%s could not be downloaded.
+%s is in %s, and that disk is not there. Nothing was changed.
+%s is not a drawer that can be used.
+%s has %u.%u GB free
+%s has %u MB free
+%s has %u KB free
+This adds them:
+Without them it may not start. To add them later, pick it under Installed and choose What it needs, in the Packages menu.
+Without them it may not start. To add them later: crate needs <package>
+Nothing to do.
+%s is already installed in %s. To move it, remove it and install it again.
+%s is already installed. To move it, remove it and install it again.
+Reinstall
+(from %s)
+(yours is %s)
+(yours does not say its version)
+%s to download, from %s. Something else here needs it
+%s to download, from %s
+Goes where yours is: %s\n    What it replaces is kept, and Undo puts it back.\n    Your icons and settings are left alone.
+Goes into %s
+Goes into SYS:Programs. It comes with commands that expect it there.
+Goes into the system's own drawers
+%s has a package of this too (%s). That one knows how to set itself up.
+Its author says it needs: %s
+Anyone can upload to Aminet, and nothing there is signed. Only install what you trust.
+From %s, over https with the certificate checked.\n    What is in it is up to its author. Only install what you trust.
+UNSIGNED source: nothing proves this is what its author published.
+Unsigned source: only its secure (https) address vouches for it.
+It adds lines to S:User-Startup.
+New in this version:
+Before installing
+After installing
+When removed
+TO does not apply here: where this goes is not a choice.
+%u package, %s to download.%s%s%s
+%u packages, %s to download.%s%s%s
+Only showing; nothing was changed.
+To choose another drawer: crate install <package> TO <drawer>
+Go ahead?
+Where should it go?
+Nothing was changed.
+Stopped. What was installed so far stays installed.
+Left out: something it needs could not be installed.
+Stopping here. What was installed before this stays installed.
+%s is already installed. (FORCE installs it again.)
+%s %s is already installed. (FORCE installs it again.)
+You already have %s%s%s, installed by hand (%s).\nInstalling over it could mix two versions, so nothing was changed.
+#600
+You already have %s%s%s, installed by hand (%s).\nInstalling over it could mix two versions. Add FORCE if you want that.
+You already have %s%s%s, installed by hand:\n  %s\n%s
+Pick it under Installed to bring that one up to date.
+To bring that one up to date: crate adopt <name>. For a second copy, add FORCE.
+%s is held at the version you have. To upgrade it: crate release %s
+Programs you installed yourself that have a newer version too: %u. Those are upgraded one at a time%s.
+: crate adopt <name>
+Nothing could be upgraded.
+Everything is up to date, apart from what you hold.
+%s is not a setup saved by Crate.
+A source in this file is not valid (%s), so it is left out.
+no proper name
+There is no room for more sources, so %s is left out.
+This setup has %d package.
+This setup has %d packages.
+Sources you do not have yet: %d
+signed
+a GitHub project
+UNSIGNED: nothing proves its packages are genuine
+unsigned, its certificate is checked
+Only add sources you trust.
+The list of sources could not be saved.
+%s is here already, installed by hand (%s).
+%s is no longer in its source, or that could not be fetched.
+Here already: %d.
+There is nothing left to install.
+%d could not be brought back.
+Your setup is back.
+Not everything could be done. Restoring the same file again picks up what is missing.
+%s is installed by Crate already.
+Crate has not found a copy of %s that you installed yourself.%s
+To look for programs: crate find
+You have %s %s, and the package is %s. Those numbers cannot be compared, so Crate cannot tell which is newer. Nothing was changed.\n%s
+without one
+To put the package's in its place all the same, add FORCE.
+Your %s is newer than the package: you have %s, and the package is %s. Nothing was changed.
+%s %s\n    Yours is %s\n    That is the version the package has. To look after it, Crate\n    fetches the package (%s) and compares the files. From then on\n    it tells you about new versions. Your files are not changed.
+Anyone can upload to Aminet, and nothing there is signed. Only trust what you know.
+It will not be listed again.
+Yours says it is the same version, but it is not the same file. It may be made for another processor, or be changed.\n  Crate can put the package's own in its place.
+To do that, add FORCE. Nothing was changed.
+There are no leftovers.
+These came along with something else, and nothing Crate installed needs them now:
+Nothing Crate installed needs these any more:
+%s %s (%u file)
+%s %s (%u files)
+A program you installed yourself may still use them.
+They stay. To remove them: crate tidy
+Remove them too?
+They stay.
+#650
+%s is not installed, and there is no file of that name.
+Everything it mentions is here.
+Crate cannot remove itself. Remove what it installed, then delete its drawer.
+%s is needed by %s. Remove that first.
+%s is needed by %s. Remove that first, or add FORCE.
+Remove %s %s (%u file)
+Remove %s %s (%u files)
+The files you had before Crate come back.
+You installed this one yourself. It goes all the same. To keep it, but without Crate: crate forget
+First it runs:
+-> newer upload
+(needed by others)
+(held)
+%s does not exist.
+No package here installed %s.
+%s: %u of %u files
+%s: missing %s
+%s: changed %s
+%u problem found.
+%u problems found.
+All files are as they were installed.
+Files deleted: %u.
+Undo and going back a version start afresh from here.
+%s is not a drawer on this Amiga.
+Programs are installed in %s\n(Unless you choose another drawer for one, or it comes with commands that expect it in SYS:Programs.)
+Music, pictures and documents from Aminet go into %s
+GitHub project
+UNSIGNED
+unsigned, certificate checked
+not fetched yet
+There are no repositories.
+There is no room for more than %u repositories.
+The name must be 1 to 20 characters.
+Use only letters, digits and - in the name.
+That name is taken: aminet: always means Aminet itself.
+You already have a repository called %s.
+The address must start with http:// or https://
+That key is not valid. It should be 44 characters, ending in =
+No key was given, so Crate cannot tell whether this repository's packages have been\ntampered with on the way to you. That is fine on your own network, and risky elsewhere.
+No key was given, so Crate will rely on the site's own certificate, over https only.\nThat needs AmiSSL with its certificates, and the Amiga's clock set right.
+Add it anyway?
+%s is added, last in line. Run crate update to fetch its packages.
+%s is added.
+Its packages could not be fetched. If the address is wrong, remove it under Sources and add it again.
+You already have them.
+There is no room for another repository.
+There is no repository called %s.
+Remove %s and its list of packages.\nWhat you installed from it stays, but gets no more upgrades.
+Remove it?
+%s is removed. Packages installed from it stay installed.
+#700
+Crate is already busy, in its window or in another Shell. Try again when that has finished.
+Crate cannot create %s. Is the disk write-protected or full?
+The window could not be started.
+Looking through %s
+%s uses these, and they are not on this Amiga:
+%-22s %s, but it can do without
+%-22s none of your sources have it
+%-22s from %s
+%-22s (installed, but without that file)
+%s mentions %s, which no source has. If it does not start, that may be why.
+To look on Aminet: crate aminet <name>
+%s is installed, but %s is still not where programs look for it. Its own documentation may say more.
+%s stopped answering
+the connection to %s broke
+it failed
+the site switched to an unprotected (http) address
+the address is not a web address
+the address has characters that are not allowed
+the address is not valid
+%s could not be found (is the network up?)
+no network connection could be opened
+%s did not answer
+%s sent a reply that makes no sense
+%s sent a broken redirect
+%s does not have the file (404)
+%s answered with error %u
+%s sent the file in a form Crate cannot read
+the file on %s is not the size it should be
+the file could not be created on disk
+the download was cut short
+it is redirected too many times
+no network: start your TCP/IP software first
+%s cannot be put back: %s.
+%s cannot be put back: its file was not kept, and Aminet only has the newest one.
+%s cannot be put back: it was in %s, and that disk is not there.
+Put back %s
+There is nothing to undo.
+%s has changed since, so this can no longer be undone.
+Stop looking after %s. It stays where it is, as it is
+Crate cannot remove itself.
+Put back the %s you had before Crate
+Remove %s, which was not here before
+Go back to %s %s
+Return to %s %s
+%s cannot be put back: that version is not kept here, and its source no longer has it.
+Put back %s %s
+It will stay at this version until you release it.
+Undone.
+Not everything could be undone.
+Undone. Undo again to change your mind.
+#750
+Crate cannot forget itself.
+Stop looking after %s. Its files stay where they are.
+%u of its files replaced others. Copies of those stay in the backup drawer of Crate, but Crate will no longer put them back.
+%s is on its own now.
+Go back to the %s you had before its installer ran
+There is no earlier version of %s to go back to. Crate keeps one when it upgrades something.
+Go back to the %s you had before
+Change %s from %s to %s
+%s is held already.
+%s is not held.
+%s stays at the version you have, and is left out of upgrades.
+%s is upgraded with everything else again.
+All files are as they were installed. There is nothing to repair.
+Files to put back: %u. If you changed any of them yourself, your copy is saved first.
+%s cannot be repaired: version %s is not kept here, and its source no longer has it. Upgrading it, or installing it again with FORCE, does the same job.
+%s is a command for the Shell. Type: %s
+%s has nothing to open by itself; other programs use it.
+It would open %s
+Workbench could not open it. You will find it here: %s
+The picture could not be fetched: %s.
+The picture is not the one it should be, so it is not shown.
+The picture could not be saved.
+The picture is damaged.
+%s: pictures,
+not fetched: %s.
+not the ones its list promises, so they are left out.
+%u KB of thumbnails.
+could not be saved.
+Pictures are off. None are fetched, and the thumbnails are deleted.
+Pictures are on. Fetching the thumbnails with the package lists.
+There are no pictures of %s.
+You can see them in the window.
+Pictures are on. There are some of %u packages.
+Pictures are off.
+its recipe wants to write to %s, which that recipe version does not allow
+its recipe has an unsafe destination (%s)
+it installs into %s, which does not exist on this Amiga
+its recipe has a path that is too long (%s)
+its recipe is %s
+its recipe has an unsafe name (%s)
+the archive does not contain %s
+it wants to change %s, and only S:User-Startup may be changed
+Its catalogue entry mentions startup commands that are not in the archive.\n  It may need a line added to S:User-Startup by hand; check its documentation.
+its recipe uses a step Crate does not know (%s)
+%s has too long a name
+It has its own installer, "%s", which was not run. If something is missing,\n  install it again and let Crate run that: crate install <package> FORCE INSTALLER
+%s has too long a path
+its archive no longer has %s, which is what yours was made from
+the package does not put a program at %s, so this is not the same thing
+its archive has no file called %s there, and none that is the same as yours. It may be another program
+#800
+nothing in the archive matches its %s
+Cannot tell where Crate is installed.
+A file name is too long.
+That is not an e-mail address: %s
+It could not be sent: %s.
+The site did not take it. Please try again later.
+Only what you see here is sent, to crateapp.xyz.
+Nobody can answer you, as it does not say who you are.
+It goes there without encryption, because this Amiga has no AmiSSL.
+Send
+Send it?
+The report is in %s. It is plain text, so you can see everything that is in it.
+Nothing has been sent. To send it, say what happened: crate report <what happened>
+Only showing; nothing was sent.
+Nothing was sent.
+It has arrived. Thank you! If there is something to say, we will write to you.
+It has arrived. Thank you!
+The report is still in %s. You can paste it into the form at crateapp.xyz/contact on any computer.
+Say which one: aminet:<path>, the address of a GitHub project, or any other address.
+That is not the address of a GitHub project.
+Suggest this for the Gear Seekers source, where packages know how to set themselves up:\n  %s
+Somebody suggested that one already, and now it counts for more. Thank you!
+It has been sent. Thank you! Someone looks at every suggestion before it goes in.
+Not enough memory (%u bytes wanted).
+Not running in a Shell window, so nobody can answer. Add YES to go ahead.
+The drawer %s could not be made.
+Crate could not be copied to %s. Is the disk full or write-protected?
+The Crate that is there could not be replaced. Is it running?
+Crate could not be put in place.
+This Crate already looks after packages, so it stays in %s.
+%s already has Crate %s, which is newer than this one. Start that instead.
+This sets up everything Crate needs:
+Crate stays in %s
+Crate goes into %s, replacing the one there
+Crate goes into %s
+The Shell command is already set up in S:User-Startup
+The crate command will work in every Shell (two lines in S:User-Startup)
+The package lists and Aminet's are fetched (about 3 MB)
+The package lists are fetched (about 1 MB)
+No network is running, so the package lists have to wait
+AmiSSL is here already, so secure sites will work
+AmiSSL, for packages on secure sites, is offered at the end
+Packages on secure sites need AmiSSL, which you can add later
+There is not enough room there (%u KB free).
+Where should Crate go?
+Nothing was changed. You can do this any time: Set up, in the Crate menu.
+Nothing else was changed.
+Crate is in %s.
+The crate command will be there in every Shell after a restart.
+S:User-Startup could not be changed, so the crate command is not set up.
+#850
+The drawer you unpacked (%s) is no longer needed. You can delete it.
+Crate is set up, but not every list could be fetched. Refresh list tries again.
+Crate is set up.
+Crate is set up. When your network runs, click Refresh list.
+One more thing: AmiSSL lets Crate reach packages on secure sites.
+it needs a secure (https) connection, and AmiSSL is not installed. To get it: crate install amissl
+it needs a secure (https) connection, and your AmiSSL has no library this processor can use in LIBS:AmiSSL
+AmiSSL would not start
+AmiSSL would not start (not enough memory?)
+a secure connection could not be prepared (not enough memory?)
+%s is not a name a certificate can vouch for
+%s could not prove who it is: %s%s
+bad certificate
+(is the Amiga's clock right?)
+(are AmiSSL's certificates installed?)
+no secure connection to %s could be made%s%s
+%s could not prove who it is

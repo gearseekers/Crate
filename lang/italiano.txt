@@ -1,0 +1,885 @@
+#0
+Ufficio
+Internet, comms
+Demo
+Sviluppo
+Strumenti disco
+Documenti
+Driver
+Giochi
+Grafica
+Riviste
+Varie
+Moduli musicali
+Programmi musicali
+Immagini
+Testo
+Utilità
+Informazioni su Crate
+Modo scuro
+Mostra le immagini
+Avvisa degli aggiornamenti
+Salva la mia config...
+Ripristina una config...
+Segnala un problema...
+Installa Crate...
+Esci
+Incolla
+Apri
+Blocca o sblocca
+Torna indietro di una versione
+Ripara
+Di cosa ha bisogno
+Annulla l'ultima modifica
+Rimuovi gli avanzi...
+Aggiorna la lista
+Aggiorna tutto
+Trova i miei programmi
+Controlla i file installati
+Fonti di pacchetti
+Cerca su GitHub
+Suggerisci questo pacchetto...
+Cassetto dei programmi...
+Cassetto dei download...
+Modifica
+Pacchetti
+Indirizzo
+Nome
+Chiave
+Che cosa è successo?
+Che cosa hai fatto subito prima?
+Il tuo indirizzo e-mail
+#50
+http://example.org/packages, o un progetto GitHub: github.com/autore/nome
+Come chiamarla: solo lettere, cifre e -. A un progetto GitHub non serve.
+Incolla quella fornita dal suo proprietario. Se non c'è, lascia vuoto.
+In qualsiasi lingua. La riga scorre mentre scrivi.
+Più sei preciso, meglio possiamo provarlo anche noi.
+Solo se vuoi una risposta. Puoi lasciarlo vuoto.
+È disponibile una versione più recente:
+Aggiornati:
+Più recenti del pacchetto:
+Versione non riconoscibile:
+Audio
+Datatypes
+Emulazione
+Input
+Librerie
+Rete
+Sistema
+(s/N)
+Altro
+danneggiata
+in un formato più recente di quelli che Crate conosce
+ricetta
+Ordino la lista di Aminet
+ordino %u%%
+aminet: la lista di oggi è già qui.
+non c'è abbastanza spazio sul disco di Crate (9 MB durante il lavoro, 5 MB dopo).
+impossibile scaricare la lista: %s.
+la vecchia lista è in uso da un altro programma.
+interrotto.
+la lista si è rovinata per strada, o il disco è pieno. Tengo quella vecchia.
+%u file in %u cassetti.
+(Scaricato senza controllare il certificato: %s.)
+richiede AmigaOS %u.%u
+richiede AmigaOS %u.%u.%u o più recente
+richiede AmigaOS %u.%u o più recente
+è per un altro sistema (%s)
+La lista di Aminet non è ancora stata scaricata%s
+. Scrivi: crate aminet get
+Aminet non ha un file chiamato %s.
+Aminet non è raggiungibile: %s.
+La lista di Aminet non è ancora stata scaricata (2 MB da scaricare, 5 MB sul disco). Scrivi: crate aminet get
+Aminet: %u file in %u cassetti.\n\n  crate aminet <parole>          cerca\n  crate aminet new               le novità dell'ultimo mese\n  crate info aminet:<percorso>   leggi il readme\n  crate install aminet:<percorso>  installa\n  crate aminet get               scarica di nuovo la lista
+Interrotto.
+%s%u trovati. Per installarne uno: crate install aminet:<percorso>
+il suo identificativo non è valido
+richiede troppi altri pacchetti
+una delle sue dipendenze non si può leggere
+la sua scheda è danneggiata
+non ha un indirizzo da cui scaricarlo
+non ha una somma di controllo, quindi il download non sarebbe affidabile
+#100
+richiede un %s o meglio, e questo Amiga ha un %d
+richiede un %s
+richiede AmigaOS %s o più recente
+può installarlo solo il programma Amiga Imager su un PC o un Mac
+richiede una funzione che questa versione di Crate non ha (%s)
+non è stato possibile creare il file indice
+il catalogo è danneggiato
+il catalogo è in un formato più recente di quelli che Crate conosce
+il disco è pieno o protetto
+impossibile scaricare il catalogo: %s.
+impossibile scaricare la firma: %s.
+il catalogo non si può rileggere dal disco.
+controllo la firma...
+RIFIUTATO: la firma non corrisponde alla chiave di questa fonte. Il catalogo è stato\n  rovinato, alterato o firmato con un'altra chiave. Tengo quello vecchio.
+RIFIUTATO: questo catalogo (%u) è più vecchio di quello che hai (%u).
+%u pacchetti%s.
+, firma valida
+%s. Tengo quello vecchio.
+non è stato possibile salvare il catalogo.
+non è stato possibile salvare l'indice.
+, non firmato, ma scaricato in modo sicuro dal posto giusto
+(NON FIRMATO: nessuno garantisce per questa lista)
+il disco è pieno
+Questa immagine di disco non si può aprire (%s), quindi resta com'è.
+Questo disco si avvia da solo e non ha file da copiare. La sua immagine resta com'è.
+è un disco che si avvia da solo, senza file da copiare
+%s... (Novità mostra il resto)
+%s... (crate news %s mostra il resto)
+Questo viene da Aminet. Le novità sono nel suo readme, se l'autore le ha scritte%s%s.
+Non c'è nessun pacchetto chiamato %s.
+%s %s (hai %s)
+La sua fonte non dice che cosa c'è di nuovo in questa versione.
+Scrivi ON oppure OFF.
+Non è stato possibile modificare S:User-Startup.
+All'avvio dell'Amiga, al massimo una volta al giorno, Crate cerca versioni più recenti di quello che hai installato. Mostra un messaggio solo se ce ne sono.
+Crate non cerca da solo versioni più recenti.
+e altri %d
+Tutto è aggiornato.
+Versioni più recenti: %d\n%s
+C'è una versione più recente per te:
+Ci sono %d versioni più recenti per te:
+Mostra|Non ora
+Indica il nome del file in cui salvare.
+Esiste già un file chiamato %s.
+Sostituirlo?
+Non è stato salvato niente.
+Non è possibile scrivere %s.
+Il salvataggio non è riuscito. Il disco è pieno?
+La tua config è salvata in %s. Pacchetti: %d, fonti: %d.
+I programmi installati da te non ci sono: %d. Affidali prima a Crate e verranno anche loro.
+#150
+Il file contiene la lista, non i programmi né le loro impostazioni. Al ripristino vengono scaricati di nuovo.
+, il pacchetto è
+il pacchetto è
+anch'esso senza numero
+(Aminet)
+Non ho trovato niente che anche le tue fonti o Aminet abbiano.
+Programmi installati da te: %u. Con una versione più recente: %u.
+crate adopt <nome>     affida il programma a Crate e aggiornalo\n  crate ignore <nome>    è un'altra cosa: non mostrarlo più
+Li trovi in Installati. Scegline uno per affidarlo a Crate o aggiornarlo. Non è stato modificato niente.
+Esamino i tuoi dischi: %u file finora
+Non c'è ancora una lista di pacchetti con cui confrontare i tuoi programmi.%s
+Prima fai clic su Aggiorna la lista.
+Scrivi: crate update
+%s non è un cassetto o un disco di questo Amiga.
+Cerco i programmi installati da te su
+Interrotto. Quello trovato prima resta com'era.
+Esaminati %u file in %u cassetti.
+Impossibile scrivere sul disco di Crate.
+Confronto altri %u programmi con la lista di Aminet...
+Confronto con la lista di Aminet
+Chiedo ad Aminet di %s
+Altri %u somigliano a file di Aminet, ma %s.
+per questa volta basta così
+non è stato possibile chiedere. Riprova quando l'Amiga è in rete
+Con la lista di Aminet, Crate potrebbe riconoscerne di più%s.
+: scaricala nella scheda Aminet, poi cerca di nuovo
+Non è stato possibile salvare quello che è stato trovato.
+%s d'ora in poi viene lasciato stare.
+Crate non ha trovato niente chiamato %s.
+l'indirizzo è troppo lungo
+la risposta non si può rileggere dal disco
+non chiesto, per lo stesso motivo.
+La risposta di GitHub non ha senso.
+su GitHub non c'è un progetto pubblico %s.
+%s non ha ancora pubblicato nessun file.
+nessun file pubblicato sembra adatto a questo Amiga%s%s%s.\n  L'ultima versione contiene: %s
+con "
+" nel nome
+%s su GitHub.
+impossibile scrivere sul disco.
+il disco è pieno.
+%s %s, con il nome %s.
+Il suo nome non dice che è per l'Amiga.
+C'è anche %s
+.\nPer seguirne un altro, metti # e una parola del suo nome dopo l'indirizzo:\n  github.com/%s#parola
+GitHub risponde solo a 60 domande all'ora. Riprova più tardi.
+Non è stato possibile chiedere a GitHub: %s.
+GitHub è un sito sicuro (https), e per quello serve AmiSSL%s.
+, che richiede un 68020 o meglio
+. Scrivi: crate setup
+#200
+GitHub è un sito sicuro (https). Per quello serve AmiSSL, che quindi viene prima.
+GitHub permette dieci ricerche al minuto. Aspetta un po', poi riprova.
+GitHub non può cercare questo. Prova con altre parole.
+GitHub non ha progetti Amiga del genere.
+%u trovati%s. Il numero dice a quante persone piace; * indica quelli che segui.\nPer seguirne uno: crate github <autore/nome>
+, prima i migliori
+Indica l'indirizzo di un progetto, per esempio github.com/autore/nome.\nSe offre più programmi, aggiungi una parola del nome del file giusto:\n  crate github github.com/autore/nome parola\nPer cercarne uno: crate github search <parole>
+Quello ce l'hai già. Si chiama %s.
+Non c'è posto per più di %u fonti.
+Non è stato aggiunto.
+Non è stato possibile salvare la lista.
+%s indica già un'altra cosa, quindi questo si chiamerà %s.
+Aggiunto. Lo trovi in Tutti, categoria GitHub.
+Aggiunto. Per installarlo: crate install %s
+Tutto
+Novità
+Stelle
+Peso
+Versione
+Download
+Che cos'è
+Cassetto
+Categoria
+Scrivi che cosa cerchi, poi premi Return.
+Prova con meno parole, o con altre.
+Senza scrivere niente vedrai i progetti AmigaOS più noti.
+Non ci sono fonti di pacchetti.
+Fonti originali rimette quelle fornite con Crate.
+Aminet è il grande archivio di file per Amiga: più di 86.000.
+Per sfogliarlo e cercarci, Crate tiene una copia della sua lista.
+Sono 2 MB da scaricare e 5 MB sul disco.
+Cerco...
+Niente in %s corrisponde a quello che hai scritto.
+C'è %u risultato altrove su Aminet.
+Ci sono %u risultati altrove su Aminet.
+Niente su Aminet corrisponde a quello che hai scritto.
+Premi Esc per cancellarlo.
+Non c'è ancora una lista di pacchetti.
+Fai clic su Aggiorna la lista per scaricarla.
+Niente corrisponde a quello che hai scritto.
+C'è %u risultato in un'altra categoria.
+Ci sono %u risultati in altre categorie.
+Nessun aggiornamento in %s.
+Niente di installato in %s.
+Tutto quello che hai installato è aggiornato.
+Non è ancora installato niente.
+Trova i miei programmi cerca quelli installati da te.
+%u fonte di pacchetti.
+%u fonti. Se due hanno lo stesso pacchetto, vale quella più in alto nella lista.
+%u progetti, ecco i primi %u. Una stella: a qualcuno su GitHub piace.
+#250
+%u progetti. Una stella: a qualcuno su GitHub piace.
+%u trovati finora...
+%u file corrisponde.
+%u file corrispondono.
+%u file arrivati nell'ultimo mese. Scrivi per cercare fra tutti i %u.
+%u file in questo cassetto. Scrivi per cercare in tutto Aminet.
+Questa lista ha %u giorni. Aggiorna la lista scarica quella di oggi.
+%u pacchetto
+%u pacchetti
+Non ancora scaricata
+Un progetto GitHub. Crate segue la sua versione più recente, solo via https.
+Firmata: la sua lista viene sempre controllata con la chiave del proprietario.
+Non firmata. Viene scaricata solo via https, controllando il certificato del sito.
+Non firmata: niente prova che i suoi pacchetti siano autentici.
+%s stella
+%s stelle
+Il suo proprietario non dice che cos'è.
+Questo lo segui. Lo trovi in Tutti, categoria GitHub.
+Se lo segui, Crate controlla se ha qualcosa per questo Amiga.
+Caricato più di 19 anni fa.
+Caricato nell'ultima settimana.
+Caricato questa settimana.
+Caricato %u settimane fa.
+Caricato %u mesi fa.
+Caricato %u anni fa.
+Hai una versione precedente di questo file.
+Installato.
+%u pacchetto corrisponde.
+%u pacchetti corrispondono.
+Segno di spunta: seguito da Crate. Punto: installato da te.
+Riquadro: seguito da Crate. Punto: installato da te.
+Scegline uno per vedere che cos'è, oppure aggiorna tutto in una volta.
+%u pacchetti su %u. Scrivi per cercare, o scegline uno dalla lista.
+%u pacchetti per questo Amiga. Scrivi per cercare, o scegline uno dalla lista.
+Ne hai una copia in %s%s. Non dice la sua versione.
+Ce l'hai già: %s, in %s
+Hai %s, in %s. Il suo numero è di un altro tipo di quello del pacchetto.
+Il tuo è più recente: %s, in %s
+Hai %s, in %s
+Aminet ne ha una versione più recente.
+Hai %s. È disponibile la %s.
+Bloccato com'è. Aminet ne ha una versione più recente.
+Bloccato alla %s. C'è una versione più recente.
+Bloccato alla %s, quindi gli aggiornamenti lo saltano.
+Installato perché serve a un altro pacchetto.
+Installato in %s.
+Ce l'hai già, installato a mano: versione %s.
+Ce l'hai già, installato a mano.
+Fonti
+Tutti
+#300
+Aggiungi
+Fonti originali
+Sposta su
+Rimuovi
+Segui
+Torna alle fonti
+Scarica la lista
+Aggiorna
+Affida a Crate
+Non è questo
+Installa
+Readme
+Novità
+Annulla
+Cerca
+Trova i miei programmi
+Continua
+Altro cassetto...
+Annulla
+Ferma
+Chiudi
+Immagine seguente
+Avanti
+Fatto
+Scrivi per cercare
+Cerca
+Installati
+Aggiornamenti
+Questo pacchetto non è più nelle tue fonti.
+Scarico %s, %u%%
+Come l'Amiga
+Lingua
+Salva
+Ripristina
+Usa questo cassetto
+%s non va bene. Scegli un cassetto su uno dei tuoi dischi.
+Finito, ma non tutto è riuscito
+Finito
+Scarico l'immagine
+Nessuna immagine
+%s (%d di %d)%s%s
+Segnala un problema
+Aggiungi una fonte di pacchetti
+Aggiungi un progetto GitHub
+Di cosa ha bisogno %s
+Non ancora seguito
+%s l'hai installato tu. Affidalo prima a Crate, e funzionerà anche questo.
+Niente di selezionato
+Scegli qualcosa di installato, poi riprova.
+Apri %s
+#350
+Sblocca %s
+Blocca %s
+Torna indietro di una versione di %s
+Rimuovi gli avanzi
+Ripara %s
+Installa Crate
+Scarico la lista di Aminet
+Readme di %s
+Trova i programmi installati da te
+Salvataggio non riuscito
+Cerco su GitHub
+Novità di %s
+Versioni più recenti
+Suggerisci un pacchetto
+Scegli un file nella scheda Aminet, o un progetto in Cerca su GitHub, poi scegli di nuovo questa voce.\nLo guarderemo e, se possibile, ne faremo un pacchetto che si installa da solo.
+Salva la config come
+Quale config?
+Salva la mia config
+Ripristina una config
+Segui %s
+Aggiorna %s
+Affida %s a Crate
+Installa %s
+Dove mettere i programmi?
+Dove mettere musica, immagini e documenti?
+Cassetto dei programmi
+Cassetto dei download
+Rimetti le fonti originali
+Rimuovi %s
+Scarico le liste di pacchetti più recenti
+Un gestore di pacchetti per AmigaOS 3.x.\nDi Nicholas Cole / Gear Seekers\n \nI programmi vanno in %s.\n%u pacchetti in lista, altri %u non girano su questo Amiga.\n%u file di Aminet in lista.\nTutto quello che Crate fa qui si può fare anche in una Shell.
+Non è stato possibile aprire la finestra.
+Avvio
+Qualcosa richiede la tua attenzione
+%s non si può cancellare (è in uso?).
+%s non si può rimettere a posto. Una copia è %s
+Il ritorno indietro è stato interrotto. Lo completo adesso...
+Un programma di installazione è stato interrotto. Rimetto tutto com'era...
+Non è stato possibile rimettere tutto a posto. Risolvi quanto detto sopra e avvia di nuovo crate.
+Fatto.
+%s è cambiato da allora. Viene comunque rimesso com'era.
+Non è stato possibile rimettere tutto a posto.
+Serve l'Installer, e questo Amiga non ce l'ha. Va in C: o SYS:Utilities, e si trova su Aminet: util/misc/Installer-43_3
+Non c'è spazio per scompattarlo (servono %u KB, liberi %u KB).
+Scompatto...
+Scompatto
+%s non si può scompattare (l'archivio è rovinato, o il disco è pieno).
+Crate non può scrivere nel proprio cassetto.
+Il programma di installazione ha una finestra sua. Crate annota che cosa modifica.
+Non è stato possibile avviare il programma di installazione.
+#400
+Il disco è pieno, quindi non si può tenere una copia di quello che voleva modificare.
+Il programma di installazione si è fermato prima della fine (%d).
+Il programma di installazione ha finito. Ha messo %u file nuovi sul disco e ne ha modificati o sostituiti %u.\n  Se l'hai fermato a metà, Crate può rimettere tutto com'era.
+Tieni
+Rimetti tutto
+Tenere quello che ha fatto?
+Rimetto tutto com'era...
+Non è stato possibile rimettere tutto a posto. Crate riproverà al prossimo avvio.
+Annoto che cosa ha fatto...
+Ha sostituito %s, che appartiene a %s. Alla rimozione torna quello vecchio.
+Non ha modificato niente, quindi non c'è niente da annotare.
+Il disco è pieno. Rimetto tutto com'era...
+%s è installato. File nuovi: %u, modificati: %u.
+Ha aggiunto delle righe a S:User-Startup. Riavvia l'Amiga perché abbiano effetto.
+%s è un file, ma lì serve un cassetto.
+Non è stato possibile creare il cassetto %s.
+Un file sostituito è ancora in uso. Crate lo cancellerà più tardi (%s).
+(%s non si può cancellare; puoi farlo a mano.)
+%s non si può rimettere a posto; l'originale è %s
+La copia di %s non si può mettere via; è ancora in %s
+Non è stato possibile salvare la nota dell'installazione.
+Il file %s non si può leggere, quindi un'installazione interrotta non si può riparare.
+L'ultima volta è stato interrotto. %s
+La completo...
+Non è stato possibile riparare tutto, quindi per ora non faccio altro.\nRisolvi quanto detto sopra e avvia di nuovo crate.
+%u file su %u
+Controllo %s
+Il disco è pieno.
+Sistemazione dei file
+Rimozione
+%s non si può sostituire (è in uso o protetto?).
+%s non si può mettere al suo posto.
+Non è stato possibile preparare i comandi (%s).
+Il file scaricato non si può aprire.
+%s non si può scompattare: %s.
+%s ha un proprio programma di installazione (%s). Mette ogni cosa al suo posto, come\n  font, driver e righe di avvio, e può fare delle domande. Crate annota tutto quello\n  che modifica, così Annulla e Rimuovi possono rimettere tutto com'era.\n  Senza, i file vanno semplicemente in un cassetto.
+Avvia l'installazione
+Solo scompattare
+Avviare il suo programma di installazione?
+%s non è stato installato; tutto è come prima.
+Lasciato com'è: %s%s.
+%s non si può installare: %s.
+Non c'è abbastanza spazio su %s (servono %u KB, liberi %u KB).
+Il controllo di %s ha detto di no, quindi non è stato installato niente.
+Non è stato possibile tenere una copia di questa versione, quindi non è stato modificato niente.
+Il percorso %s non va bene su questo Amiga.
+Non è stato possibile preparare S:User-Startup.
+%s è un cassetto, ma il pacchetto ha un file con quel nome.
+%s non si può leggere.
+%s appartiene a %s e non verrà sovrascritto.
+#450
+%s resta com'è: appartiene a %s.
+Resta il tuo %s, più recente (%s; il pacchetto ha %s).
+Avevi modificato %s; la tua copia è backup/%s nel cassetto di Crate.
+Non c'è niente da installare in questo pacchetto.
+%s resta: l'avevi modificato.
+%s non si può ripristinare.
+I comandi dopo l'installazione hanno segnalato un problema; i file sono al loro posto.
+%s%s%s è installato (%u file%s).
+%s%s%s è installato (%u file%s).
+, tenuti i file sostituiti
+Lo trovi in %s%s.
+%s e altri %d sono andati nel sistema, tranne dove ne avevi di più recenti.
+%s è andato nel sistema, a meno che tu non ne avessi uno più recente.
+Chiudi Crate e riaprilo per usare la nuova versione.
+Nota: %s
+Crate non può occuparsi di %s: %s.
+Confronto con il pacchetto...
+Controllo dei suoi file
+L'archivio è rovinato.
+Nessuno dei suoi file viene dal pacchetto, quindi non c'è niente da seguire.
+Non è stato possibile salvarlo.
+Ora Crate segue %s. File che vengono dal pacchetto: %u.
+File diversi, come icone o impostazioni: %u. Restano come sono.
+File del pacchetto che qui mancano: %u. Vengono lasciati fuori.
+Sul tuo disco non è stato modificato niente.
+%s non è installato.
+I comandi di rimozione hanno segnalato un problema; continuo.
+%s resta: è cambiato da quando è stato installato.
+Il file che aveva sostituito è backup/%s nel cassetto di Crate.
+Non è stato possibile rimettere l'originale di %s.
+%s è stato rimosso%s.
+, tranne i file detti sopra
+%s non è stato rimosso; tutto è come prima.
+Crate ora parla %s. Conosce:
+Per scegliere: crate language <nome>. AUTO segue l'impostazione dell'Amiga.
+Dal prossimo avvio Crate segue la lingua delle preferenze Locale.
+Crate non conosce una lingua chiamata %s.
+Non è stato possibile salvare l'impostazione.
+Dal prossimo avvio Crate parla %s.
+l'archivio non si può leggere
+il file è vuoto
+il file è troppo corto
+non è un archivio LHA
+l'intestazione di un file è tagliata
+l'archivio è danneggiato fra due file
+il suo tipo di intestazione non è supportato
+usa la compressione %c%c%c, che non è supportata
+un'intestazione ha una somma di controllo errata
+l'intestazione di un file è danneggiata
+contiene dei link, che non sono supportati
+#500
+contiene file oltre i 4 GB
+il nome di un file è troppo lungo
+l'archivio è tagliato
+contiene un nome di file non sicuro (%s)
+contiene più di 20000 file
+questo tipo di .zip non è supportato
+l'archivio è danneggiato
+è protetto da una password
+usa la compressione %u, che non è supportata
+l'archivio è vuoto
+non si può leggere
+non è un file DMS
+il file è danneggiato
+non è un disco Amiga
+il file è tagliato
+le sue tracce non sono in ordine
+interrotto
+non contiene nessun disco
+Non ci sono fonti. Per aggiungerne una: crate repo add
+Non c'è ancora una lista di pacchetti. Scrivi: crate update
+(non per questo Amiga)
+(* = installato)
+Altri %u non girano su questo Amiga; aggiungi ALL per vederli.
+Non c'è nessun pacchetto chiamato %s. Prova: crate search %s
+La lista di Aminet non è ancora stata scaricata. Scrivi: crate aminet get
+Impossibile scaricare il suo readme: %s.
+%s %s  (%s, da %s)
+Categoria  %s\n  Download   %s, %s
+nessuna
+Richiede
+In conflitto con
+Installato %s, %u file%s%s
+Installato %s, %u file%s%s
+sì
+, in
+Installato a mano%s%s
+, versione
+Non si può installare: %s.
+%s richiede troppi altri pacchetti.
+%s non può stare insieme a %s. Rimuovi prima quello.
+%s richiede %s %s o più recente, e tu lo tieni bloccato alla %s. Per sbloccarlo: crate release %s
+%s richiede %s: hai già %s%s%s, che resta com'è.
+%s richiede %s %s o più recente, e il tuo (%s) è %s.\nAggiornalo da te, o lascia che lo sostituisca Crate: crate install %s FORCE
+%s richiede %s, che nessuna delle tue fonti ha.
+%s richiede %s %s o più recente, ma c'è solo %s.
+(serve a %s)
+%s è su un sito sicuro (https), e per quello serve AmiSSL%s.
+. Lo trovi su Aminet, in util/libs
+%s è su un sito sicuro (https). Per quello serve AmiSSL, che quindi viene prima.
+%s esegue:
+#550
+%s non si può scaricare: %s.
+Scaricato dal sito di Aminet stesso (certificato controllato).
+RIFIUTATO: il file di %s non è quello del catalogo (somma di controllo errata).
+%s non si può scaricare.
+%s è in %s, e quel disco non c'è. Non è stato modificato niente.
+%s non è un cassetto utilizzabile.
+%s ha %u,%u GB liberi
+%s ha %u MB liberi
+%s ha %u KB liberi
+Vengono anche questi:
+Senza, potrebbe non avviarsi. Per aggiungerli più tardi, sceglilo in Installati, poi Di cosa ha bisogno nel menu Pacchetti.
+Senza, potrebbe non avviarsi. Per aggiungerli più tardi: crate needs <pacchetto>
+Niente da fare.
+%s è già installato in %s. Per spostarlo, rimuovilo e installalo di nuovo.
+%s è già installato. Per spostarlo, rimuovilo e installalo di nuovo.
+Reinstallare
+(dalla %s)
+(il tuo è %s)
+(il tuo non dice la sua versione)
+%s da scaricare, da %s. Serve a qualcos'altro qui
+%s da scaricare, da %s
+Va dove sta il tuo: %s\n    Quello che viene sostituito si conserva, e Annulla lo rimette.\n    Le tue icone e impostazioni non vengono toccate.
+Va in %s
+Va in SYS:Programs. I suoi comandi si aspettano di trovarlo lì.
+Va nei cassetti del sistema
+Anche %s ne ha un pacchetto (%s), che sa installarsi da solo.
+Il suo autore dice che richiede: %s
+Chiunque può caricare su Aminet, e lì niente è firmato. Installa solo quello di cui ti fidi.
+Da %s, via https con certificato controllato.\n    Il contenuto dipende dal suo autore. Installa solo quello di cui ti fidi.
+Fonte NON FIRMATA: niente prova che sia davvero quello che l'autore ha pubblicato.
+Fonte non firmata: garantisce solo il suo indirizzo sicuro (https).
+Aggiunge delle righe a S:User-Startup.
+Novità di questa versione:
+Prima dell'installazione
+Dopo l'installazione
+Alla rimozione
+TO qui non vale: dove va non si può scegliere.
+%u pacchetto, %s da scaricare.%s%s%s
+%u pacchetti, %s da scaricare.%s%s%s
+Solo un'anteprima; non è stato modificato niente.
+Per scegliere un altro cassetto: crate install <pacchetto> TO <cassetto>
+Continuare?
+Dove va messo?
+Non è stato modificato niente.
+Interrotto. Quello installato finora resta installato.
+Saltato, perché qualcosa che gli serve non si è potuto installare.
+Mi fermo qui. Quello installato prima resta installato.
+%s è già installato. (FORCE lo reinstalla.)
+%s %s è già installato. (FORCE lo reinstalla.)
+Hai già %s%s%s, installato a mano (%s).\nInstallarci sopra potrebbe mescolare due versioni, quindi non è stato modificato niente.
+#600
+Hai già %s%s%s, installato a mano (%s).\nInstallarci sopra potrebbe mescolare due versioni. Aggiungi FORCE se lo vuoi comunque.
+Hai già %s%s%s, installato a mano:\n  %s\n%s
+Sceglilo in Installati per aggiornarlo.
+Per aggiornarlo: crate adopt <nome>. Per una seconda copia, aggiungi FORCE.
+%s è bloccato alla versione che hai. Per sbloccarlo: crate release %s
+Programmi installati da te che hanno anch'essi una versione più recente: %u. Si aggiornano uno per uno%s.
+: crate adopt <nome>
+Non è stato possibile aggiornare niente.
+Tutto è aggiornato, tranne quello che tieni bloccato.
+%s non è una config salvata da Crate.
+Una fonte in quel file non è valida (%s), quindi resta fuori.
+nessun nome vero
+Non c'è posto per altre fonti, quindi %s resta fuori.
+Questa config ha %d pacchetto.
+Questa config ha %d pacchetti.
+Fonti che non hai ancora: %d
+firmata
+un progetto GitHub
+NON FIRMATA: niente prova che i suoi pacchetti siano autentici
+non firmata, il suo certificato viene controllato
+Aggiungi solo fonti di cui ti fidi.
+Non è stato possibile salvare la lista delle fonti.
+%s è già qui, installato a mano (%s).
+%s non è più nella sua fonte, o questa non è raggiungibile.
+Già qui: %d.
+Non è rimasto niente da installare.
+%d non si sono potuti ripristinare.
+La tua config è di nuovo a posto.
+Non è stato possibile fare tutto. Ripristina di nuovo lo stesso file per recuperare quello che manca.
+%s è già installato da Crate.
+Crate non ha trovato nessun %s installato da te.%s
+Per cercare programmi: crate find
+Hai %s %s, e il pacchetto è %s. Questi numeri non si possono confrontare, quindi Crate non sa quale sia più recente. Non è stato modificato niente.\n%s
+senza numero
+Per mettere comunque al suo posto quello del pacchetto, aggiungi FORCE.
+Il tuo %s è più recente del pacchetto: hai %s, e il pacchetto è %s. Non è stato modificato niente.
+%s %s\n    Il tuo è %s\n    È la versione del pacchetto. Per seguirlo, Crate scarica\n    il pacchetto (%s) e confronta i file. Poi ti dice quando\n    ce n'è uno più recente. I tuoi file non vengono modificati.
+Chiunque può caricare su Aminet, e lì niente è firmato. Fidati solo di quello che conosci.
+Non verrà più mostrato.
+Il tuo dichiara la stessa versione, ma non è lo stesso file. Forse è fatto per un altro processore, o modificato.\n  Crate può mettere al suo posto quello del pacchetto.
+Per farlo, aggiungi FORCE. Non è stato modificato niente.
+Non ci sono avanzi.
+Questi erano arrivati insieme ad altro, e a niente di quello installato da Crate servono più:
+A niente di quello installato da Crate servono più:
+%s %s (%u file)
+%s %s (%u file)
+Un programma installato da te potrebbe ancora usarli.
+Restano. Per rimuoverli: crate tidy
+Rimuovere anche questi?
+Restano.
+#650
+%s non è installato, e non c'è nessun file con quel nome.
+Tutto quello che menziona è qui.
+Crate non può rimuovere se stesso. Rimuovi quello che ha installato, poi cancella il suo cassetto.
+%s serve a %s. Rimuovi prima quello.
+%s serve a %s. Rimuovi prima quello, o aggiungi FORCE.
+Rimuovere %s %s (%u file)
+Rimuovere %s %s (%u file)
+Tornano i file che avevi prima di Crate.
+L'hai installato tu. Viene rimosso comunque per intero. Per tenerlo, ma senza Crate: crate forget
+Prima esegue:
+-> versione più recente
+(serve ad altri)
+(bloccato)
+%s non esiste.
+Nessun pacchetto qui ha installato %s.
+%s: %u file su %u
+%s: manca %s
+%s: modificato %s
+%u problema trovato.
+%u problemi trovati.
+Tutti i file sono come sono stati installati.
+File cancellati: %u.
+Annulla e il ritorno a versioni precedenti ripartono da zero.
+%s non è un cassetto di questo Amiga.
+I programmi vengono installati in %s\n(A meno che tu scelga un altro cassetto, o che i loro comandi li aspettino in SYS:Programs.)
+Musica, immagini e documenti di Aminet vanno in %s
+progetto GitHub
+NON FIRMATA
+non firmata, certificato controllato
+non ancora scaricata
+Non ci sono fonti.
+Non c'è posto per più di %u fonti.
+Il nome deve avere da 1 a 20 caratteri.
+Nel nome usa solo lettere, cifre e -.
+Questo nome è preso: aminet: indica sempre Aminet stesso.
+Hai già una fonte chiamata %s.
+L'indirizzo deve iniziare con http:// o https://
+Questa chiave non è valida. Deve avere 44 caratteri e finire con =
+Senza chiave, Crate non può sapere se i pacchetti di questa fonte sono stati\nalterati per strada. Va bene nella tua rete, è rischioso altrove.
+Senza chiave, Crate si affiderà al certificato del sito, solo via https.\nPer questo servono AmiSSL con i suoi certificati, e un orologio giusto.
+Aggiungerla comunque?
+%s è stata aggiunta, per ultima. Scrivi crate update per scaricarne i pacchetti.
+%s è stata aggiunta.
+Non è stato possibile scaricare i suoi pacchetti. Se l'indirizzo è sbagliato, rimuovila in Fonti e aggiungila di nuovo.
+Quelle le hai già.
+Non c'è posto per un'altra fonte.
+Non c'è nessuna fonte chiamata %s.
+Rimuovere %s e la sua lista di pacchetti.\nQuello che ne hai installato resta, ma senza aggiornamenti.
+Rimuoverla?
+%s è stata rimossa. I pacchetti che ne vengono restano installati.
+#700
+Crate è già al lavoro, nella sua finestra o in un'altra Shell. Riprova quando ha finito.
+Crate non può creare %s. Il disco è protetto o pieno?
+Non è stato possibile avviare la finestra.
+Esamino %s
+%s usa queste cose, che mancano su questo Amiga:
+%-22s %s, ma può farne a meno
+%-22s nessuna delle tue fonti ce l'ha
+%-22s da %s
+%-22s (installato, ma senza questo file)
+%s menziona %s, che nessuna fonte ha. Se non si avvia, può essere questo il motivo.
+Per cercare su Aminet: crate aminet <nome>
+%s è installato, ma %s ancora non sta dove i programmi lo cercano. La sua documentazione può dire di più.
+%s ha smesso di rispondere
+la connessione con %s si è interrotta
+non riuscito
+il sito è passato a un indirizzo non protetto (http)
+non è un indirizzo web
+l'indirizzo contiene caratteri non ammessi
+l'indirizzo non è valido
+%s non si trova (la rete funziona?)
+non è stato possibile aprire una connessione di rete
+%s non ha risposto
+la risposta di %s non ha senso
+%s ha mandato un rinvio sbagliato
+%s non ha quel file (404)
+%s ha risposto con l'errore %u
+%s ha mandato il file in una forma che Crate non sa leggere
+il file su %s ha le dimensioni sbagliate
+non è stato possibile creare il file sul disco
+il download si è interrotto
+troppi rinvii
+nessuna rete: avvia prima il tuo software TCP/IP
+%s non si può ripristinare: %s.
+%s non si può ripristinare: il suo file non è stato conservato, e Aminet ha solo l'ultimo.
+%s non si può ripristinare: era in %s, e quel disco non c'è.
+Rimettere %s
+Non c'è niente da annullare.
+%s è cambiato da allora, quindi questo non si può più annullare.
+Non seguire più %s. Resta dov'è, così com'è
+Crate non può rimuovere se stesso.
+Rimettere il %s che avevi prima di Crate
+Rimuovere %s, che prima non c'era
+Tornare indietro a %s %s
+Tornare a %s %s
+%s non si può ripristinare: quella versione non è stata conservata qui, e la sua fonte non ce l'ha più.
+Ripristinare %s %s
+Resterà a quella versione finché non lo sblocchi.
+Annullato.
+Non è stato possibile annullare tutto.
+Annullato. Annulla di nuovo se cambi idea.
+#750
+Crate non può dimenticare se stesso.
+Non seguire più %s. I suoi file restano dove sono.
+%u dei suoi file ne hanno sostituiti altri. Le copie restano nel cassetto backup di Crate, ma Crate non le rimetterà più.
+%s ora è per conto suo.
+Tornare al %s di prima del suo programma di installazione
+Non c'è una versione precedente di %s. Crate ne conserva una quando aggiorna.
+Tornare al %s che avevi prima
+Portare %s da %s a %s
+%s è già bloccato.
+%s non è bloccato.
+%s resta alla versione che hai, e gli aggiornamenti lo saltano.
+%s viene di nuovo aggiornato con il resto.
+Tutti i file sono come sono stati installati. Non c'è niente da riparare.
+File da rimettere: %u. Se ne hai modificato qualcuno, prima viene conservata la tua copia.
+%s non si può riparare: la versione %s non è stata conservata qui, e la sua fonte non ce l'ha più. Aggiornarlo, o reinstallarlo con FORCE, ottiene lo stesso.
+%s è un comando della Shell. Scrivi: %s
+%s non ha niente di suo da aprire; lo usano altri programmi.
+Questo aprirebbe %s
+Workbench non è riuscito ad aprirlo. Lo trovi qui: %s
+Non è stato possibile scaricare l'immagine: %s.
+L'immagine non è quella giusta, quindi non viene mostrata.
+Non è stato possibile salvare l'immagine.
+L'immagine è rovinata.
+%s: immagini,
+non scaricate: %s.
+non sono quelle promesse dalla sua lista, quindi restano fuori.
+%u KB di anteprime.
+non si sono potute salvare.
+Le immagini sono disattivate. Non ne viene scaricata nessuna, e le anteprime sono cancellate.
+Le immagini sono attivate. Scarico le anteprime con le liste di pacchetti.
+Non ci sono immagini di %s.
+Puoi vederle nella finestra.
+Le immagini sono attivate. Ce ne sono per %u pacchetti.
+Le immagini sono disattivate.
+la sua ricetta vuole scrivere in %s, che la sua versione della ricetta non permette
+la sua ricetta ha una destinazione non sicura (%s)
+si installa in %s, che questo Amiga non ha
+la sua ricetta ha un percorso troppo lungo (%s)
+la sua ricetta è %s
+la sua ricetta ha un nome non sicuro (%s)
+l'archivio non contiene %s
+vuole modificare %s, e solo S:User-Startup può esserlo
+La sua scheda menziona comandi di avvio che nell'archivio non ci sono.\n  Forse occorre aggiungere a mano una riga a S:User-Startup; vedi la sua documentazione.
+la sua ricetta ha un passo che Crate non conosce (%s)
+%s ha un nome troppo lungo
+Ha un proprio programma di installazione, "%s", che non è stato avviato. Se manca qualcosa,\n  reinstallalo con quello: crate install <package> FORCE INSTALLER
+%s ha un percorso troppo lungo
+il suo archivio non ha più %s, da cui viene il tuo
+il pacchetto non mette un programma in %s, quindi non è la stessa cosa
+il suo archivio non ha un file chiamato %s in quel posto, né uno uguale al tuo. Può essere un altro programma
+#800
+niente nell'archivio corrisponde alla sua %s
+Non si riesce a capire dove è installato Crate.
+Il nome di un file è troppo lungo.
+Questo non è un indirizzo e-mail: %s
+Invio non riuscito: %s.
+Il sito non l'ha accettato. Riprova più tardi.
+Viene inviato solo quello che vedi qui, a crateapp.xyz.
+Nessuno può risponderti, perché non dice chi sei.
+Viaggia senza cifratura, perché questo Amiga non ha AmiSSL.
+Invia
+Inviarlo?
+Il rapporto è in %s. È testo semplice, quindi vedi tutto quello che contiene.
+Non è stato inviato niente. Per inviarlo, di' che cosa è successo: crate report <che cosa è successo>
+Solo un'anteprima; non è stato inviato niente.
+Non è stato inviato niente.
+È arrivato. Grazie! Se c'è qualcosa da dire, ti scriveremo.
+È arrivato. Grazie!
+Il rapporto è ancora in %s. Puoi incollarlo nel modulo su crateapp.xyz/contact da qualsiasi computer.
+Di' quale: aminet:<percorso>, l'indirizzo di un progetto GitHub, o qualsiasi altro indirizzo.
+Quello non è l'indirizzo di un progetto GitHub.
+Suggerire questo per la fonte di Gear Seekers, dove i pacchetti si installano da soli:\n  %s
+Qualcuno l'aveva già suggerito, e ora conta di più. Grazie!
+Inviato. Grazie! Ogni suggerimento viene esaminato prima di accettarlo.
+Memoria insufficiente (richiesti %u byte).
+Non c'è una finestra Shell, quindi nessuno può rispondere. Aggiungi YES per continuare.
+Non è stato possibile creare il cassetto %s.
+Non è stato possibile copiare Crate in %s. Il disco è pieno o protetto?
+Il Crate che c'è già non si può sostituire. È in esecuzione?
+Non è stato possibile mettere Crate al suo posto.
+Questo Crate segue già dei pacchetti, quindi resta in %s.
+%s contiene già Crate %s, più recente di questo. Avvia quello.
+Questo installa tutto quello che serve a Crate:
+Crate resta in %s
+Crate va in %s e sostituisce quello che c'è
+Crate va in %s
+Il comando della Shell è già in S:User-Startup
+Il comando crate funzionerà in ogni Shell (due righe in S:User-Startup)
+Vengono scaricate le liste di pacchetti e quella di Aminet (circa 3 MB)
+Vengono scaricate le liste di pacchetti (circa 1 MB)
+Nessuna rete è attiva, quindi le liste di pacchetti devono aspettare
+AmiSSL c'è già, quindi i siti sicuri funzioneranno
+AmiSSL, per i pacchetti sui siti sicuri, viene offerto alla fine
+Ai pacchetti sui siti sicuri serve AmiSSL, che puoi aggiungere più tardi
+Non c'è abbastanza spazio lì (%u KB liberi).
+Dove mettere Crate?
+Non è stato modificato niente. Puoi farlo quando vuoi: Installa Crate, nel menu Crate.
+Non è stato modificato nient'altro.
+Crate è in %s.
+Il comando crate sarà in ogni Shell dopo un riavvio.
+Non è stato possibile modificare S:User-Startup, quindi il comando crate non è installato.
+#850
+Il cassetto in cui l'hai scompattato (%s) non serve più. Puoi cancellarlo.
+Crate è installato, ma non tutte le liste si sono potute scaricare. Aggiorna la lista riprova.
+Crate è installato.
+Crate è installato. Quando la rete funziona, fai clic su Aggiorna la lista.
+Ancora una cosa: con AmiSSL Crate può usare i pacchetti sui siti sicuri.
+serve una connessione sicura (https), e AmiSSL non è installato. Per averlo: crate install amissl
+serve una connessione sicura (https), e il tuo AmiSSL non ha in LIBS:AmiSSL una libreria per questo processore
+AmiSSL non si è avviato
+AmiSSL non si è avviato (memoria insufficiente?)
+non è stato possibile preparare una connessione sicura (memoria insufficiente?)
+%s non è un nome che un certificato possa garantire
+%s non ha potuto provare chi è: %s%s
+certificato sbagliato
+(l'orologio dell'Amiga è giusto?)
+(i certificati di AmiSSL sono installati?)
+non è stato possibile stabilire una connessione sicura con %s%s%s
+%s non ha potuto provare chi è

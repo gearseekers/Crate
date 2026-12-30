@@ -1,0 +1,112 @@
+Short:        Package manager with Aminet and GitHub
+Author:       Nicholas Cole / Gear Seekers
+Uploader:     @UPLOADER@ (Nicholas Cole / Gear Seekers)
+Type:         util/sys
+Version:      0.17
+Architecture: m68k-amigaos >= 3.0.0
+
+Crate finds, installs, updates and removes Amiga software. It has a window of
+its own (no MUI needed) and a Shell command that does the same things.
+
+  http://crateapp.xyz
+
+
+WHERE THE SOFTWARE COMES FROM
+
+- Package sources in the amipkg format. Two are set up already, with more than
+  200 packages, and you can add others.
+- All of Aminet: search it and install from it.
+- Projects on GitHub: search for one or give its address, and Crate follows
+  the newest release.
+
+
+WHAT IT DOES
+
+- Says how big a download is and where it will go before it starts, and lets
+  you pick another drawer.
+- Installs what a package needs along with it, and finds missing libraries by
+  looking inside the programs.
+- Tells you what has a newer version, and brings it up to date.
+- Undoes the last change, goes back a version, holds a program at the version
+  you have, and repairs missing or damaged files.
+- Finds programs you installed yourself and can look after those too. Your
+  icons and settings stay as they are.
+- Copes with a crash or power failure in the middle: the next start finishes
+  the job or puts everything back.
+- Checks the signature of its own sources' lists, and the checksum of every
+  package in them. Files on Aminet are not signed; Crate says so before it
+  installs one, and runs an installer found inside only if you say so.
+- Runs a program's own installer if you like, and writes down what it changes,
+  so that this can be undone too.
+- Unpacks .lha, .lzh and .zip archives, and .adf and .dms disk images.
+- Shows pictures of some packages, and has a dark mode.
+- Speaks English, German, French, Italian, Spanish, Portuguese, Dutch, Polish,
+  Danish, Norwegian, Swedish and Finnish.
+
+
+WHAT YOU NEED
+
+- AmigaOS 3.x on a 68000 or better, with 2 MB of memory. No FPU, and no
+  graphics card. Lists and downloads are checked before they are used, which
+  takes a 7 MHz 68000 a minute or two.
+- A running TCP/IP stack such as Roadshow, AmiTCP or Miami.
+- For secure (https) sites, GitHub among them: a 68020 or better and AmiSSL.
+  Crate offers to install AmiSSL for you.
+
+Tested on a real Amiga 1200 with a graphics card.
+
+
+TO INSTALL
+
+Unpack the archive anywhere and double-click Crate. It offers to set
+everything up. In a Shell: crate setup
+
+Once it is installed, Crate updates itself. New versions appear there first,
+and on Aminet now and then.
+
+
+NEW IN 0.17
+
+- Is under the GNU General Public License, version 3, from now on.
+- Works on a plain 68000. Earlier versions crashed on one.
+- Checks signatures and downloads two to three times as fast, says how far it
+  is, and does not check a list again that has not changed.
+- Opens at once after unpacking on a slow Amiga.
+- Shows more of the characters that GitHub descriptions use.
+
+
+NEW IN 0.16
+
+- Finds out which libraries and MUI classes a program uses, also when nobody
+  mentioned them, and offers to install the ones that are missing.
+- Offers to remove what came along with a program when you remove it.
+- Puts MUI classes with the MUI you have, wherever that is.
+- Eleven more languages. Corrections are welcome.
+- Runs a program's own installer and can undo what it did.
+- Unpacks disk images (.adf and .dms).
+- Can send us a problem report or suggest a package. It shows what it sends
+  and asks first.
+
+
+NEW IN 0.15
+
+- Saves your setup in a small text file and brings it all back, on this Amiga
+  or on another.
+- Can tell you about newer versions when the Amiga starts. Off until you
+  choose it.
+- Shows what is new in a version before you upgrade.
+- Searches GitHub for Amiga projects.
+
+
+NEW IN 0.14
+
+- Projects on GitHub as package sources.
+- Unpacks .zip archives as well as .lha.
+- AmiSSL can be installed on an Amiga that does not have it yet. In 0.13 that
+  always failed.
+- Copes with more kinds of web server.
+
+
+Crate is free software under the GNU General Public License, version 3. It
+comes with no warranty. Source: https://github.com/gearseekers/Crate
+Questions, problems and ideas: http://crateapp.xyz/contact

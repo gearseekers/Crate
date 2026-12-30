@@ -1,0 +1,885 @@
+#0
+Toimisto
+Internet, comms
+Demot
+Ohjelmointi
+Levytyökalut
+Dokumentit
+Ajurit
+Pelit
+Grafiikka
+Lehdet
+Sekalaiset
+Musiikkimodulit
+Musiikkiohjelmat
+Kuvat
+Teksti
+Apuohjelmat
+Tietoja Cratesta
+Tumma tila
+Näytä kuvat
+Kerro päivityksistä
+Tallenna kokoonpanoni...
+Palauta kokoonpano...
+Ilmoita ongelmasta...
+Asenna Crate...
+Lopeta
+Liitä
+Avaa
+Lukitse tai vapauta
+Palaa edelliseen versioon
+Korjaa
+Mitä se tarvitsee
+Kumoa viime muutos
+Poista jäänteet...
+Päivitä luettelo
+Päivitä kaikki
+Etsi ohjelmani
+Tarkista asennetut tiedostot
+Pakettilähteet
+Hae GitHubista
+Ehdota tätä pakettia...
+Ohjelmien laatikko...
+Latausten laatikko...
+Muokkaa
+Paketit
+Osoite
+Nimi
+Avain
+Mitä tapahtui?
+Mitä teit juuri ennen sitä?
+Sähköpostiosoitteesi
+#50
+http://example.org/packages, tai GitHub-projekti: github.com/omistaja/nimi
+Vain kirjaimia, numeroita ja -. GitHub-projekti ei tarvitse nimeä.
+Liitä avain, jonka omistaja antaa. Jos sellaista ei ole, jätä tyhjäksi.
+Millä kielellä tahansa. Rivi liikkuu kirjoittaessasi.
+Mitä tarkemmin kerrot, sitä paremmin voimme kokeilla itse.
+Vain jos haluat vastauksen. Voit jättää tyhjäksi.
+Uudempi versio saatavilla:
+Ajan tasalla:
+Uudempi kuin paketti:
+Versiota ei voi päätellä:
+Ääni
+Datatypes
+Emulointi
+Syöttölaitteet
+Kirjastot
+Verkko
+Järjestelmä
+(k/E)
+Muut
+vioittunut
+uudemmassa muodossa kuin Crate tuntee
+resepti
+Lajitellaan Aminetin luetteloa
+lajitellaan %u%%
+aminet: tämän päivän luettelo on jo täällä.
+Craten levyllä ei ole tarpeeksi tilaa (9 Mt työn aikana, 5 Mt sen jälkeen).
+luetteloa ei saatu: %s.
+vanha luettelo on toisen ohjelman käytössä.
+pysäytetty.
+luettelo vioittui matkalla, tai levy on täynnä. Vanha säilytetään.
+%u tiedostoa, %u laatikkoa.
+(Haettu tarkistamatta varmennetta: %s.)
+se vaatii AmigaOS %u.%u:n
+se vaatii AmigaOS %u.%u.%u:n tai uudemman
+se vaatii AmigaOS %u.%u:n tai uudemman
+se on toiselle järjestelmälle (%s)
+Aminetin luetteloa ei ole vielä haettu%s
+. Kirjoita: crate aminet get
+Aminetissa ei ole tiedostoa nimeltä %s.
+Aminetiin ei saatu yhteyttä: %s.
+Aminetin luetteloa ei ole vielä haettu (2 Mt ladattavaa, 5 Mt levyllä). Kirjoita: crate aminet get
+Aminet: %u tiedostoa, %u laatikkoa.\n\n  crate aminet <sanat>           hae\n  crate aminet new               mitä viime kuussa on tullut\n  crate info aminet:<polku>      lue sen readme\n  crate install aminet:<polku>   asenna\n  crate aminet get               hae luettelo uudelleen
+Pysäytetty.
+%s%u löytyi. Asentaaksesi: crate install aminet:<polku>
+sen tunniste ei kelpaa
+se tarvitsee liian monta muuta pakettia
+yhtä sen riippuvuuksista ei voi lukea
+sen merkintä on vioittunut
+siinä ei ole latausosoitetta
+siinä ei ole tarkistussummaa, joten lataukseen ei voisi luottaa
+#100
+se vaatii vähintään %s:n, ja tässä Amigassa on %d
+se vaatii %s:n
+se vaatii AmigaOS %s:n tai uudemman
+sen voi asentaa vain Amiga Imager -ohjelma PC:llä tai Macilla
+se vaatii toiminnon, jota tässä Craten versiossa ei ole (%s)
+hakemistotiedostoa ei voitu luoda
+katalogi on vioittunut
+katalogi on uudemmassa muodossa kuin Crate tuntee
+levy on täynnä tai kirjoitussuojattu
+katalogia ei saatu: %s.
+allekirjoitusta ei saatu: %s.
+katalogia ei voitu lukea takaisin levyltä.
+tarkistetaan allekirjoitusta...
+HYLÄTTY: allekirjoitus ei vastaa tämän lähteen avainta. Katalogi on vioittunut,\n  sitä on peukaloitu tai se on allekirjoitettu toisella avaimella. Vanha säilytetään.
+HYLÄTTY: tämä katalogi (%u) on vanhempi kuin sinulla oleva (%u).
+%u pakettia%s.
+, allekirjoitus kunnossa
+%s. Vanha säilytetään.
+katalogia ei voitu tallentaa.
+hakemistoa ei voitu tallentaa.
+, allekirjoittamaton, mutta haettu turvallisesti oikeasta paikasta
+(ALLEKIRJOITTAMATON: kukaan ei takaa tätä luetteloa)
+levy on täynnä
+Tätä levykuvaa ei voi avata (%s), joten se jää sellaisenaan.
+Tämä levyke käynnistyy itsestään, eikä siinä ole kopioitavia tiedostoja. Levykuva jää sellaisenaan.
+se on itsestään käynnistyvä levyke, jossa ei ole kopioitavia tiedostoja
+%s... (Uutta näyttää loput)
+%s... (crate news %s näyttää loput)
+Tämä on Aminetista. Uutuudet ovat sen readmessä, jos tekijä on kirjannut ne%s%s.
+Pakettia nimeltä %s ei ole.
+%s %s (sinulla on %s)
+Lähde ei kerro, mitä uutta tässä versiossa on.
+Anna ON tai OFF.
+Tiedostoa S:User-Startup ei voitu muuttaa.
+Kun Amiga käynnistyy, enintään kerran päivässä, Crate etsii uudempia versioita asentamistasi ohjelmista. Viesti näytetään vain, jos niitä on.
+Crate ei etsi uudempia versioita itsestään.
+ja %d muuta
+Kaikki on ajan tasalla.
+Uudempia versioita: %d\n%s
+Sinulle on uudempi versio:
+Sinulle on %d uudempaa versiota:
+Näytä|Ei nyt
+Anna sen tiedoston nimi, johon tallennetaan.
+Tiedosto nimeltä %s on jo olemassa.
+Korvataanko se?
+Mitään ei tallennettu.
+Kohteeseen %s ei voi kirjoittaa.
+Tallennus ei onnistunut. Onko levy täynnä?
+Kokoonpanosi on tallennettu: %s. Paketteja: %d, lähteitä: %d.
+Itse asentamasi ohjelmat eivät ole mukana: %d. Anna ne ensin Craten hoitoon, niin nekin tulevat mukaan.
+#150
+Siinä on luettelo, ei ohjelmia eikä niiden asetuksia. Ne haetaan uudelleen, kun palautat kokoonpanon.
+, paketti on
+paketti on
+sekin ilman numeroa
+(Aminet)
+Mitään sellaista ei löytynyt, joka olisi myös lähteissäsi tai Aminetissa.
+Itse asentamiasi ohjelmia: %u. Uudempi versio saatavilla: %u.
+crate adopt <nimi>     anna se Craten hoitoon ja päivitä se\n  crate ignore <nimi>    se on jotain muuta: älä näytä sitä enää
+Ne ovat kohdassa Asennetut. Valitse sieltä jokin, niin Crate ottaa sen hoitoonsa tai päivittää sen. Mitään ei ole muutettu.
+Käydään levyjä läpi: %u tiedostoa tähän mennessä
+Pakettiluetteloa ei vielä ole, joten ohjelmiasi ei voi verrata mihinkään.%s
+Napsauta ensin Päivitä luettelo.
+Kirjoita: crate update
+%s ei ole tämän Amigan laatikko eikä levy.
+Etsitään itse asentamiasi ohjelmia:
+Pysäytetty. Aiemmin löydetyt jäävät ennalleen.
+Käytiin läpi %u tiedostoa, %u laatikkoa.
+Craten levylle ei voi kirjoittaa.
+Verrataan vielä %u ohjelmaa Aminetin luetteloon...
+Verrataan Aminetin luetteloon
+Kysytään Aminetilta: %s
+%u muuta näyttää Aminetin tiedostoilta, mutta %s.
+tämä riittää yhdelle kerralle
+niistä ei voitu kysyä. Yritä uudelleen, kun Amiga on verkossa
+Aminetin luettelon avulla Crate voisi tunnistaa enemmän%s.
+: hae se Aminet-välilehdeltä ja etsi sitten uudelleen
+Löydettyjä ei voitu tallentaa.
+%s ohitetaan tästä lähtien.
+Crate ei ole löytänyt mitään nimeltä %s.
+osoite on liian pitkä
+vastausta ei voitu lukea takaisin levyltä
+ei kysytty, samasta syystä.
+GitHub lähetti käsittämättömän vastauksen.
+GitHubissa ei ole julkista projektia %s.
+%s ei ole julkaissut yhtään tiedostoa.
+mikään julkaistuista tiedostoista ei näytä sopivan tälle Amigalle%s%s%s.\n  Uusimmassa versiossa on: %s
+, nimessä "
+"
+%s GitHubissa.
+levylle ei voi kirjoittaa.
+levy on täynnä.
+%s %s, nimellä %s.
+Nimi ei kerro, että se on Amigalle.
+Siinä on myös %s
+.\nSeurataksesi toista tiedostoa lisää osoitteen perään # ja sana sen nimestä:\n  github.com/%s#sana
+GitHub vastaa enintään 60 kysymykseen tunnissa. Yritä myöhemmin uudelleen.
+GitHubilta ei voitu kysyä: %s.
+GitHub on suojattu sivusto (https), ja se vaatii AmiSSL:n%s.
+, joka tarvitsee vähintään 68020:n
+. Kirjoita: crate setup
+#200
+GitHub on suojattu sivusto (https). Se vaatii AmiSSL:n, joten se tulee ensin.
+GitHub sallii kymmenen hakua minuutissa. Odota hetki ja yritä uudelleen.
+GitHub ei voi hakea tuota. Kokeile muita sanoja.
+GitHubissa ei ole sellaista Amiga-projektia.
+%u löytyi%s. Luku kertoo, kuinka moni pitää siitä; * on projekti, jota seuraat.\nSeurataksesi: crate github <omistaja/nimi>
+, parhaat ensin
+Anna projektin osoite, esimerkiksi github.com/omistaja/nimi.\nJos siinä on useita ohjelmia, lisää sana oikean tiedoston nimestä:\n  crate github github.com/omistaja/nimi sana\nEtsiäksesi projektia: crate github search <sanat>
+Se sinulla jo on. Sen nimi on %s.
+Lähteitä mahtuu enintään %u.
+Sitä ei lisätty.
+Luetteloa ei voitu tallentaa.
+Nimi %s on jo käytössä, joten tämän nimeksi tulee %s.
+Lisätty. Löydät sen kohdasta Kaikki, luokasta GitHub.
+Lisätty. Asentaaksesi: crate install %s
+Kaikki
+Uutuudet
+Tähdet
+Koko
+Versio
+Lataus
+Mikä se on
+Laatikko
+Luokka
+Kirjoita, mitä etsit, ja paina Return.
+Kokeile vähempiä tai muita sanoja.
+Jos et kirjoita mitään, näet tunnetuimmat AmigaOS-projektit.
+Pakettilähteitä ei ole.
+Oletuslähteet palauttaa Craten mukana tulevat lähteet.
+Aminet on suuri Amiga-tiedostojen arkisto: yli 86 000 tiedostoa.
+Selaamista ja hakua varten Crate säilyttää kopion sen luettelosta.
+Ladattavaa on 2 Mt, ja levyltä se vie 5 Mt.
+Haetaan...
+Laatikossa %s ei ole kirjoittamaasi vastaavaa.
+Muualla Aminetissa on %u osuma.
+Muualla Aminetissa on %u osumaa.
+Aminetissa ei ole kirjoittamaasi vastaavaa.
+Tyhjennä painamalla Esc.
+Pakettiluetteloa ei vielä ole.
+Hae se napsauttamalla Päivitä luettelo.
+Mikään ei vastaa kirjoittamaasi.
+Toisessa luokassa on %u osuma.
+Muissa luokissa on %u osumaa.
+Ei päivityksiä luokassa %s.
+Mitään ei ole asennettu luokasta %s.
+Kaikki asentamasi on ajan tasalla.
+Mitään ei ole vielä asennettu.
+Etsi ohjelmani löytää ne, jotka asensit itse.
+%u pakettilähde.
+%u lähdettä. Jos kahdessa on sama paketti, luettelossa ylempänä oleva pätee.
+%u projektia; tässä ensimmäiset %u. Tähti: joku GitHubissa pitää siitä.
+#250
+%u projektia. Tähti: joku GitHubissa pitää siitä.
+%u löytynyt tähän mennessä...
+%u tiedosto vastaa hakua.
+%u tiedostoa vastaa hakua.
+%u tiedostoa tuli viime kuussa. Kirjoita hakeaksesi kaikista (%u).
+%u tiedostoa tässä laatikossa. Kirjoita hakeaksesi koko Aminetista.
+Tämä luettelo on %u päivää vanha. Päivitä luettelo hakee tämänpäiväisen.
+%u paketti
+%u pakettia
+Ei vielä haettu
+GitHub-projekti. Crate seuraa sen uusinta versiota, vain https:n kautta.
+Allekirjoitettu: luettelo tarkistetaan aina omistajan avaimella.
+Allekirjoittamaton. Haetaan vain https:n kautta, ja varmenne tarkistetaan.
+Allekirjoittamaton: mikään ei todista paketteja aidoiksi.
+%s tähti
+%s tähteä
+Omistaja ei kerro, mikä se on.
+Seuraat tätä. Se on kohdassa Kaikki, luokassa GitHub.
+Jos seuraat sitä, Crate katsoo, onko siinä jotain tälle Amigalle.
+Julkaistu yli 19 vuotta sitten.
+Julkaistu viime viikolla.
+Julkaistu tällä viikolla.
+Julkaistu %u viikkoa sitten.
+Julkaistu %u kuukautta sitten.
+Julkaistu %u vuotta sitten.
+Sinulla on tästä tiedostosta vanhempi versio.
+Asennettu.
+%u paketti vastaa hakua.
+%u pakettia vastaa hakua.
+Rasti: Craten hoidossa. Piste: itse asentamasi.
+Ruutu: Craten hoidossa. Piste: itse asentamasi.
+Valitse jokin nähdäksesi, mikä se on, tai päivitä kaikki kerralla.
+%u/%u pakettia. Kirjoita hakeaksesi tai valitse luettelosta.
+%u pakettia tälle Amigalle. Kirjoita hakeaksesi tai valitse luettelosta.
+Sinulla on se jo: %s%s. Se ei kerro versiotaan.
+Sinulla on se jo: %s, paikassa %s
+Sinulla on %s, paikassa %s. Numero on erilaista lajia kuin paketin.
+Sinun on uudempi: %s, paikassa %s
+Sinulla on %s, paikassa %s
+Aminetissa on uudempi versio.
+Sinulla on %s. Saatavilla on %s.
+Lukittu sellaisenaan. Aminetissa on uudempi versio.
+Lukittu versioon %s. Uudempi versio on olemassa.
+Lukittu versioon %s, joten päivitykset ohittavat sen.
+Asennettu, koska toinen paketti tarvitsee sitä.
+Asennettu paikkaan %s.
+Sinulla on se jo, käsin asennettuna: versio %s.
+Sinulla on se jo, käsin asennettuna.
+Lähteet
+Kaikki
+#300
+Lisää
+Oletuslähteet
+Siirrä ylös
+Poista
+Seuraa
+Takaisin lähteisiin
+Hae luettelo
+Päivitä
+Anna Craten hoitoon
+Ei tämä
+Asenna
+Readme
+Uutta
+Kumoa
+Hae
+Etsi ohjelmani
+Jatka
+Vaihda laatikko...
+Peruuta
+Pysäytä
+Sulje
+Seuraava kuva
+Seuraava
+Valmis
+Kirjoita hakeaksesi
+Hae
+Asennetut
+Päivitykset
+Tätä pakettia ei ole enää lähteissäsi.
+Haetaan %s, %u%%
+Kuten Amigassa
+Kieli
+Tallenna
+Palauta
+Käytä tätä laatikkoa
+%s ei käy. Valitse laatikko joltakin levyltäsi.
+Valmis, mutta kaikki ei onnistunut
+Valmis
+Haetaan kuvaa
+Ei kuvaa
+%s (%d/%d)%s%s
+Ilmoita ongelmasta
+Lisää pakettilähde
+Lisää GitHub-projekti
+Mitä %s tarvitsee
+Ei vielä Craten hoidossa
+Asensit itse: %s. Anna se ensin Craten hoitoon, niin tämäkin toimii.
+Mitään ei ole valittu
+Valitse jokin asennettu ohjelma ja yritä uudelleen.
+Avaa %s
+#350
+Vapauta %s
+Lukitse %s
+Palaa edelliseen versioon: %s
+Poista jäänteet
+Korjaa %s
+Asenna Crate
+Haetaan Aminetin luetteloa
+Readme: %s
+Etsi itse asentamasi ohjelmat
+Tallennus ei onnistunut
+Haetaan GitHubista
+Uutta: %s
+Uudemmat versiot
+Ehdota pakettia
+Valitse tiedosto Aminet-välilehdeltä tai projekti kohdasta Hae GitHubista ja valitse tämä uudelleen.\nKatsomme sen läpi ja teemme siitä, jos mahdollista, itsestään asentuvan paketin.
+Tallenna kokoonpano nimellä
+Mikä kokoonpano?
+Tallenna kokoonpanoni
+Palauta kokoonpano
+Seuraa: %s
+Päivitä %s
+Anna Craten hoitoon: %s
+Asenna %s
+Mihin ohjelmat pannaan?
+Mihin musiikki, kuvat ja dokumentit pannaan?
+Ohjelmien laatikko
+Latausten laatikko
+Palauta oletuslähteet
+Poista %s
+Haetaan uusimmat pakettiluettelot
+Paketinhallinta AmigaOS 3.x:lle.\nTekijä: Nicholas Cole / Gear Seekers\n \nOhjelmat asennetaan paikkaan %s.\n%u pakettia luettelossa, %u muuta ei toimi tässä Amigassa.\n%u Aminetin tiedostoa luettelossa.\nKaiken, mitä Crate täällä tekee, voi tehdä myös Shellissä.
+Ikkunaa ei voitu avata.
+Käynnistetään
+Jokin vaatii huomiotasi
+%s: poistaminen ei onnistunut (onko se käytössä?).
+%s: palauttaminen ei onnistunut. Kopio on %s
+Paluu edelliseen versioon keskeytyi. Viedään se loppuun...
+Asennusohjelma keskeytyi. Palautetaan kaikki ennalleen...
+Kaikkea ei voitu palauttaa. Korjaa yllä oleva ongelma ja suorita crate uudelleen.
+Valmis.
+%s on muuttunut sen jälkeen. Se palautetaan silti ennalleen.
+Kaikkea ei voitu palauttaa.
+Tähän tarvitaan Installer, eikä sitä ole tässä Amigassa. Sen paikka on C: tai SYS:Utilities, ja se löytyy Aminetista: util/misc/Installer-43_3
+Purkamiseen ei ole tarpeeksi tilaa (tarvitaan %u Kt, vapaana %u Kt).
+Puretaan...
+Puretaan
+%s: purkaminen ei onnistunut (vioittunut arkisto tai täysi levy).
+Crate ei voi kirjoittaa omaan laatikkoonsa.
+Asennusohjelmalla on oma ikkunansa. Crate kirjaa muistiin, mitä se muuttaa.
+Asennusohjelmaa ei voitu käynnistää.
+#400
+Levy on täynnä, joten muutettavasta ei voitu säilyttää kopiota.
+Asennusohjelma pysähtyi ennen kuin se oli valmis (%d).
+Asennusohjelma on päättynyt. Se pani levylle %u uutta tiedostoa ja muutti tai korvasi %u.\n  Jos pysäytit sen kesken, Crate voi palauttaa kaiken ennalleen.
+Säilytä
+Palauta kaikki
+Säilytetäänkö sen tekemät muutokset?
+Palautetaan kaikki ennalleen...
+Kaikkea ei voitu palauttaa. Crate yrittää uudelleen, kun se seuraavan kerran käynnistyy.
+Kirjataan, mitä se teki...
+Se korvasi tiedoston %s, joka kuuluu pakettiin %s. Tämän poistaminen palauttaa sen.
+Se ei muuttanut mitään, joten kirjattavaa ei ole.
+Levy on täynnä. Palautetaan kaikki ennalleen...
+%s on asennettu. Uusia tiedostoja: %u, muutettuja: %u.
+Se lisäsi rivejä tiedostoon S:User-Startup. Ne tulevat käyttöön, kun käynnistät Amigan uudelleen.
+%s on tiedosto, mutta siinä pitäisi olla laatikko.
+Laatikkoa %s ei voitu luoda.
+Korvattu tiedosto on vielä käytössä. Crate poistaa sen myöhemmin (%s).
+(%s: poistaminen ei onnistunut; sen voi poistaa käsin.)
+%s: palauttaminen ei onnistunut; alkuperäinen on %s
+%s: kopiota ei voitu panna talteen; se on yhä paikassa %s
+Asennuksen tietoja ei voitu tallentaa.
+Tiedostoa %s ei voi lukea, joten keskeytynyttä asennusta ei voi korjata.
+Viime kerralla se keskeytyi. %s
+Viedään se loppuun...
+Kaikkea ei voitu korjata, joten muuta ei nyt tehdä.\nKorjaa yllä oleva ongelma ja suorita crate uudelleen.
+%u/%u tiedostoa
+Tarkistetaan %s
+Levy on täynnä.
+Siirretään tiedostot paikoilleen
+Poistetaan
+%s: korvaaminen ei onnistunut (käytössä tai suojattu?).
+%s: paikalleen paneminen ei onnistunut.
+Komentoja (%s) ei voitu valmistella.
+Ladattua tiedostoa ei voi avata.
+%s: purkaminen ei onnistu: %s.
+%s sisältää oman asennusohjelman (%s). Se panee kaiken paikalleen, kuten fontit,\n  ajurit ja käynnistysrivit, ja voi kysyä asioita. Crate kirjaa kaiken, mitä se\n  muuttaa, joten Kumoa ja Poista voivat palauttaa kaiken ennalleen.\n  Ilman sitä tiedostot menevät vain laatikkoon.
+Suorita asennusohjelma
+Pura vain
+Suoritetaanko asennusohjelma?
+%s jäi asentamatta; kaikki on kuten ennen.
+Jätetty ennalleen: %s%s.
+%s: asentaminen ei onnistu: %s.
+Levyllä %s ei ole tarpeeksi tilaa (tarvitaan %u Kt, vapaana %u Kt).
+%s: paketin oma tarkistus sanoi ei, joten mitään ei asennettu.
+Tästä versiosta ei voitu säilyttää kopiota, joten mitään ei ole muutettu.
+Polkua %s ei voi käyttää tässä Amigassa.
+Tiedostoa S:User-Startup ei voitu valmistella.
+%s on laatikko, mutta paketissa on samanniminen tiedosto.
+%s: lukeminen ei onnistu.
+%s kuuluu pakettiin %s, eikä sen päälle kirjoiteta.
+#450
+%s jää ennalleen: se kuuluu pakettiin %s.
+Uudempi %s säilytetään (%s; paketissa on %s).
+Olit muuttanut tiedostoa %s; sinun kappaleesi on backup/%s Craten laatikossa.
+Tässä paketissa ei ole mitään asennettavaa.
+%s jää: olit muuttanut sitä.
+%s: palauttaminen ei onnistunut.
+Asennuksen jälkeiset komennot ilmoittivat ongelmasta; tiedostot ovat paikallaan.
+%s%s%s on asennettu (%u tiedosto%s).
+%s%s%s on asennettu (%u tiedostoa%s).
+, korvatut säilytetty
+Löydät sen paikasta %s%s.
+%s ja %d muuta meni järjestelmään, paitsi missä sinulla oli jo uudempi.
+%s meni järjestelmään, ellei sinulla ollut jo uudempaa.
+Sulje Crate ja käynnistä se uudelleen, niin uusi versio tulee käyttöön.
+Huomaa: %s
+Crate ei voi ottaa hoitoonsa: %s: %s.
+Verrataan pakettiin...
+Tarkistetaan tiedostot
+Arkisto on vioittunut.
+Mikään tiedostoista ei ole paketista, joten hoidettavaa ei ole.
+Tallennus ei onnistunut.
+Craten hoidossa on nyt %s. Paketin tiedostoja: %u.
+Poikkeavia tiedostoja, kuten kuvakkeita tai asetuksia: %u. Ne jäävät ennalleen.
+Paketin tiedostoja, jotka puuttuvat täältä: %u. Ne jätetään pois.
+Levyllä ei ole muutettu mitään.
+%s ei ole asennettuna.
+Poistokomennot ilmoittivat ongelmasta; jatketaan silti.
+%s jää: se on muuttunut asennuksen jälkeen.
+Sen korvaama tiedosto on backup/%s Craten laatikossa.
+%s: alkuperäistä ei voitu palauttaa.
+%s on poistettu%s.
+, lukuun ottamatta yllä olevia tiedostoja
+%s jäi poistamatta; kaikki on kuten ennen.
+Craten kieli on nyt %s. Se osaa:
+Valitaksesi: crate language <nimi>. AUTO noudattaa Amigan asetusta.
+Seuraavalla kerralla Crate noudattaa Locale-asetusten kieltä.
+Crate ei osaa kieltä nimeltä %s.
+Asetusta ei voitu tallentaa.
+Seuraavalla kerralla Craten kieli on %s.
+arkistoa ei voi lukea
+tiedosto on tyhjä
+tiedosto on liian lyhyt
+se ei ole LHA-arkisto
+tiedoston otsake on katkennut
+arkisto on vioittunut kahden tiedoston välistä
+tämän tyyppistä otsaketta ei tueta
+se käyttää pakkausta %c%c%c, jota ei tueta
+otsakkeessa on väärä tarkistussumma
+tiedoston otsake on vioittunut
+siinä on linkkejä, joita ei tueta
+#500
+siinä on yli 4 Gt:n tiedostoja
+tiedoston nimi on liian pitkä
+arkisto on katkennut
+siinä on vaarallinen tiedostonimi (%s)
+siinä on yli 20000 tiedostoa
+tällaista .zip-tiedostoa ei tueta
+arkisto on vioittunut
+se on suojattu salasanalla
+se käyttää pakkausta %u, jota ei tueta
+arkisto on tyhjä
+sitä ei voi lukea
+se ei ole DMS-tiedosto
+tiedosto on vioittunut
+se ei ole Amigan levyke
+tiedosto on katkennut
+sen urat eivät ole järjestyksessä
+pysäytetty
+siinä ei ole levykettä
+Lähteitä ei ole. Lisätäksesi lähteen: crate repo add
+Pakettiluetteloa ei vielä ole. Kirjoita: crate update
+(ei tälle Amigalle)
+(* = asennettu)
+%u muuta ei toimi tässä Amigassa; lisää ALL nähdäksesi ne.
+Pakettia nimeltä %s ei ole. Kokeile: crate search %s
+Aminetin luetteloa ei ole vielä haettu. Kirjoita: crate aminet get
+Sen readmeä ei saatu: %s.
+%s %s  (%s, lähde %s)
+Luokka     %s\n  Lataus     %s, %s
+ei mitään
+Tarvitsee
+Ei sovi yhteen
+Asennettu  %s, %u tiedosto%s%s
+Asennettu  %s, %u tiedostoa%s%s
+kyllä
+, paikassa
+Asennettu  käsin%s%s
+, versio
+Sitä ei voi asentaa: %s.
+%s tarvitsee liian monta muuta pakettia.
+%s ei voi olla yhtä aikaa kuin %s. Poista ensin jälkimmäinen.
+%s tarvitsee %s %s tai uudemman, ja pidät sen lukittuna versioon %s. Vapauta se: crate release %s
+%s tarvitsee: %s. Sinulla on jo %s%s%s, joka jää ennalleen.
+%s tarvitsee %s %s tai uudemman, ja sinun (%s) on %s.\nPäivitä se itse tai anna Craten korvata se: crate install %s FORCE
+%s tarvitsee: %s, jota ei ole missään lähteistäsi.
+%s tarvitsee %s %s tai uudemman, mutta saatavilla on vain %s.
+(tarvitsija: %s)
+%s on suojatulla sivustolla (https), ja se vaatii AmiSSL:n%s.
+. Se on Aminetissa, util/libs
+%s on suojatulla sivustolla (https). Se vaatii AmiSSL:n, joten se tulee ensin.
+%s suoritetaan:
+#550
+%s: lataaminen ei onnistunut: %s.
+Haettu Aminetin omalta sivustolta (varmenne tarkistettu).
+HYLÄTTY: tiedosto paikasta %s ei ole se, joka katalogissa on (väärä tarkistussumma).
+%s: lataaminen ei onnistunut.
+%s on levyllä %s, eikä se levy ole täällä. Mitään ei ole muutettu.
+%s ei ole käyttökelpoinen laatikko.
+Levyllä %s on %u,%u Gt vapaana
+Levyllä %s on %u Mt vapaana
+Levyllä %s on %u Kt vapaana
+Mukana tulevat nämä:
+Ilman niitä se ei ehkä käynnisty. Voit lisätä ne myöhemmin: valitse se kohdasta Asennetut ja sitten Paketit-valikosta Mitä se tarvitsee.
+Ilman niitä se ei ehkä käynnisty. Lisätäksesi ne myöhemmin: crate needs <paketti>
+Mitään ei tarvitse tehdä.
+%s on jo asennettu paikkaan %s. Siirtääksesi sen poista se ja asenna uudelleen.
+%s on jo asennettu. Siirtääksesi sen poista se ja asenna uudelleen.
+Asenna uudelleen
+(versiosta %s)
+(sinulla on %s)
+(sinun ei kerro versiotaan)
+%s ladattavaa, lähde %s. Jokin muu täällä tarvitsee sitä
+%s ladattavaa, lähde %s
+Menee samaan paikkaan kuin nykyinen: %s\n    Korvattava säilytetään, ja Kumoa palauttaa sen.\n    Kuvakkeisiisi ja asetuksiisi ei kosketa.
+Menee paikkaan %s
+Menee laatikkoon SYS:Programs. Sen komennot odottavat sitä sieltä.
+Menee järjestelmän laatikoihin
+Lähteessä %s on siitä myös paketti (%s), joka osaa asentua itse.
+Tekijä sanoo sen tarvitsevan: %s
+Kuka tahansa voi lähettää Aminetiin, eikä siellä mitään allekirjoiteta. Asenna vain sellaista, mihin luotat.
+Lähde %s, https:n kautta, varmenne tarkistettu.\n    Sisällöstä vastaa tekijä. Asenna vain sellaista, mihin luotat.
+ALLEKIRJOITTAMATON lähde: mikään ei todista, että tämä on se, minkä tekijä julkaisi.
+Allekirjoittamaton lähde: sen takaa vain suojattu osoite (https).
+Se lisää rivejä tiedostoon S:User-Startup.
+Uutta tässä versiossa:
+Ennen asennusta
+Asennuksen jälkeen
+Poistettaessa
+TO ei päde tässä: paikkaa ei voi valita.
+%u paketti, %s ladattavaa.%s%s%s
+%u pakettia, %s ladattavaa.%s%s%s
+Vain esikatselu; mitään ei ole muutettu.
+Valitaksesi toisen laatikon: crate install <paketti> TO <laatikko>
+Jatketaanko?
+Mihin se pannaan?
+Mitään ei ole muutettu.
+Pysäytetty. Tähän mennessä asennetut jäävät asennetuiksi.
+Ohitettiin, koska jotain sen tarvitsemaa ei voitu asentaa.
+Lopetetaan tähän. Aiemmin asennetut jäävät asennetuiksi.
+%s on jo asennettu. (FORCE asentaa sen uudelleen.)
+%s %s on jo asennettu. (FORCE asentaa sen uudelleen.)
+Sinulla on jo %s%s%s, käsin asennettuna (%s).\nPäälle asentaminen voisi sekoittaa kaksi versiota, joten mitään ei ole muutettu.
+#600
+Sinulla on jo %s%s%s, käsin asennettuna (%s).\nPäälle asentaminen voisi sekoittaa kaksi versiota. Lisää FORCE, jos haluat sen silti.
+Sinulla on jo %s%s%s, käsin asennettuna:\n  %s\n%s
+Valitse se kohdasta Asennetut päivittääksesi sen.
+Päivittääksesi sen: crate adopt <nimi>. Jos haluat toisen kappaleen, lisää FORCE.
+%s on lukittu nykyiseen versioosi. Vapauta se: crate release %s
+Itse asentamiasi ohjelmia, joista on myös uudempi versio: %u. Ne päivitetään yksi kerrallaan%s.
+: crate adopt <nimi>
+Mitään ei voitu päivittää.
+Kaikki on ajan tasalla, lukitsemiasi lukuun ottamatta.
+%s ei ole Craten tallentama kokoonpano.
+Tiedostossa oleva lähde ei kelpaa (%s), joten se jätetään pois.
+ei kunnollista nimeä
+Uusia lähteitä ei mahdu, joten %s jätetään pois.
+Tässä kokoonpanossa on %d paketti.
+Tässä kokoonpanossa on %d pakettia.
+Lähteitä, joita sinulla ei vielä ole: %d
+allekirjoitettu
+GitHub-projekti
+ALLEKIRJOITTAMATON: mikään ei todista paketteja aidoiksi
+allekirjoittamaton, varmenne tarkistetaan
+Lisää vain lähteitä, joihin luotat.
+Lähdeluetteloa ei voitu tallentaa.
+%s on jo täällä, käsin asennettuna (%s).
+%s ei ole enää lähteessään, tai siihen ei saada yhteyttä.
+Jo täällä: %d.
+Asennettavaa ei ole jäljellä.
+%d jäi saamatta takaisin.
+Kokoonpanosi on palautettu.
+Kaikki ei onnistunut. Palauta sama tiedosto uudelleen, niin saat loput.
+%s on jo Craten asentama.
+Crate ei löytänyt itse asentamaasi ohjelmaa %s.%s
+Etsiäksesi ohjelmia: crate find
+Sinulla on %s %s, ja paketti on %s. Näitä numeroita ei voi verrata, joten Crate ei tiedä, kumpi on uudempi. Mitään ei ole muutettu.\n%s
+ilman numeroa
+Jos haluat silti panna paketin version sen tilalle, lisää FORCE.
+Sinun %s on uudempi kuin paketti: sinulla on %s, ja paketti on %s. Mitään ei ole muutettu.
+%s %s\n    Sinun on %s\n    Se on paketin versio. Hoitoon ottamista varten Crate lataa\n    paketin (%s) ja vertaa tiedostot. Sen jälkeen se kertoo,\n    kun uudempi on saatavilla. Tiedostojasi ei muuteta.
+Kuka tahansa voi lähettää Aminetiin, eikä siellä mitään allekirjoiteta. Luota vain siihen, minkä tunnet.
+Sitä ei näytetä enää.
+Sinun sanoo olevansa sama versio, mutta tiedosto ei ole sama. Se voi olla tehty toiselle prosessorille, tai sitä on muutettu.\n  Crate voi panna paketin version sen tilalle.
+Tee se lisäämällä FORCE. Mitään ei ole muutettu.
+Jäänteitä ei ole.
+Nämä tulivat jonkin muun mukana, eikä mikään Craten asentama enää tarvitse niitä:
+Mikään Craten asentama ei enää tarvitse näitä:
+%s %s (%u tiedosto)
+%s %s (%u tiedostoa)
+Jokin itse asentamasi ohjelma voi silti käyttää niitä.
+Ne jäävät. Poistaaksesi ne: crate tidy
+Poistetaanko nämäkin?
+Ne jäävät.
+#650
+%s ei ole asennettuna, eikä sen nimistä tiedostoa ole.
+Kaikki siinä mainittu on täällä.
+Crate ei voi poistaa itseään. Poista sen asentamat ohjelmat ja sitten sen laatikko.
+%s on tarpeen paketille %s. Poista ensin jälkimmäinen.
+%s on tarpeen paketille %s. Poista ensin jälkimmäinen tai lisää FORCE.
+Poista %s %s (%u tiedosto)
+Poista %s %s (%u tiedostoa)
+Ennen Cratea olleet tiedostosi palautetaan.
+Asensit sen itse. Se poistetaan silti kokonaan. Pitääksesi sen, mutta ilman Cratea: crate forget
+Ensin suoritetaan:
+-> uudempi versio
+(muut tarvitsevat)
+(lukittu)
+%s: sellaista ei ole.
+Mikään täällä oleva paketti ei ole asentanut tiedostoa %s.
+%s: %u/%u tiedostoa
+%s: puuttuu %s
+%s: muutettu %s
+%u ongelma löytyi.
+%u ongelmaa löytyi.
+Kaikki tiedostot ovat sellaisina kuin ne asennettiin.
+Poistettuja tiedostoja: %u.
+Kumoaminen ja edelliseen versioon palaaminen alkavat alusta.
+%s ei ole tämän Amigan laatikko.
+Ohjelmat asennetaan paikkaan %s\n(Ellet valitse toista laatikkoa, tai elleivät niiden komennot odota niitä laatikosta SYS:Programs.)
+Aminetin musiikki, kuvat ja dokumentit menevät paikkaan %s
+GitHub-projekti
+ALLEKIRJOITTAMATON
+allekirjoittamaton, varmenne tarkistettu
+ei vielä haettu
+Lähteitä ei ole.
+Lähteitä mahtuu enintään %u.
+Nimessä on oltava 1-20 merkkiä.
+Käytä nimessä vain kirjaimia, numeroita ja -.
+Nimi on varattu: aminet: on aina Aminet itse.
+Sinulla on jo lähde nimeltä %s.
+Osoitteen alussa on oltava http:// tai https://
+Avain ei kelpaa. Siinä on oltava 44 merkkiä, ja lopussa =
+Ilman avainta Crate ei voi tietää, onko tämän lähteen paketteja\npeukaloitu matkalla. Omassa verkossa se käy, muualla se on riski.
+Ilman avainta Crate luottaa sivuston varmenteeseen, vain https:n kautta.\nSe vaatii AmiSSL:n varmenteineen ja oikeassa olevan kellon.
+Lisätäänkö se silti?
+%s on lisätty, viimeiseksi. Kirjoita crate update hakeaksesi sen paketit.
+%s on lisätty.
+Sen paketteja ei saatu. Jos osoite on väärä, poista se kohdasta Lähteet ja lisää se uudelleen.
+Ne sinulla jo on.
+Uutta lähdettä ei mahdu.
+Lähdettä nimeltä %s ei ole.
+Poista %s ja sen pakettiluettelo.\nSieltä asentamasi jää, mutta ilman päivityksiä.
+Poistetaanko se?
+%s on poistettu. Sieltä tulleet paketit jäävät asennetuiksi.
+#700
+Crate tekee jo jotain ikkunassaan tai toisessa Shellissä. Yritä uudelleen, kun se on valmis.
+Crate ei voi luoda: %s. Onko levy kirjoitussuojattu tai täynnä?
+Ikkunaa ei voitu käynnistää.
+Tutkitaan %s
+%s käyttää näitä, ja ne puuttuvat tästä Amigasta:
+%-22s %s, mutta ilmankin pärjää
+%-22s ei missään lähteistäsi
+%-22s lähde %s
+%-22s (asennettu, mutta ilman tätä tiedostoa)
+%s mainitsee: %s, jota ei ole missään lähteessä. Jos se ei käynnisty, syy voi olla siinä.
+Hakeaksesi Aminetista: crate aminet <nimi>
+%s on asennettu, mutta %s ei silti ole siellä, mistä ohjelmat etsivät. Dokumentaatio voi kertoa lisää.
+%s lakkasi vastaamasta
+yhteys katkesi: %s
+epäonnistui
+sivusto siirtyi suojaamattomaan osoitteeseen (http)
+se ei ole verkko-osoite
+osoitteessa on merkkejä, joita ei sallita
+osoite ei kelpaa
+%s ei löytynyt (toimiiko verkko?)
+verkkoyhteyttä ei voitu avata
+%s ei vastannut
+%s lähetti käsittämättömän vastauksen
+%s lähetti virheellisen uudelleenohjauksen
+%s: sitä tiedostoa ei ole (404)
+%s vastasi virheellä %u
+%s lähetti tiedoston muodossa, jota Crate ei osaa lukea
+tiedosto on väärän kokoinen: %s
+tiedostoa ei voitu luoda levylle
+lataus keskeytyi
+liian monta uudelleenohjausta
+ei verkkoa: käynnistä ensin TCP/IP-ohjelmistosi
+%s: ei saada takaisin: %s.
+%s: ei saada takaisin: tiedostoa ei säilytetty, ja Aminetissa on vain uusin.
+%s: ei saada takaisin: se oli levyllä %s, eikä se levy ole täällä.
+Palauta %s
+Mitään kumottavaa ei ole.
+%s on muuttunut sen jälkeen, joten tätä ei voi enää kumota.
+Lopeta hoitaminen: %s. Se jää paikalleen sellaisenaan
+Crate ei voi poistaa itseään.
+Palauta %s, joka sinulla oli ennen Cratea
+Poista %s, jota ei ennen ollut
+Palaa versioon: %s %s
+Siirry takaisin: %s %s
+%s: ei saada takaisin: sitä versiota ei säilytetty täällä, eikä lähteessä ole sitä enää.
+Hae takaisin %s %s
+Se pysyy siinä versiossa, kunnes vapautat sen.
+Kumottu.
+Kaikkea ei voitu kumota.
+Kumottu. Jos muutat mielesi, kumoa uudelleen.
+#750
+Crate ei voi unohtaa itseään.
+Lopeta hoitaminen: %s. Tiedostot jäävät paikoilleen.
+%u sen tiedostoista korvasi toisia. Kopiot jäävät Craten laatikkoon backup, mutta Crate ei enää palauta niitä.
+%s on nyt omillaan.
+Palaa asennusohjelmaa edeltävään tilaan: %s
+Aiempaa versiota ei ole: %s. Crate säilyttää sellaisen, kun se päivittää jotain.
+Palaa aiempaan versioosi: %s
+Vie %s versiosta %s versioon %s
+%s on jo lukittu.
+%s ei ole lukittu.
+%s pysyy nykyisessä versiossaan, ja päivitykset ohittavat sen.
+%s päivitetään taas muiden mukana.
+Kaikki tiedostot ovat sellaisina kuin ne asennettiin. Korjattavaa ei ole.
+Palautettavia tiedostoja: %u. Jos olet itse muuttanut jotakin, kappaleesi säilytetään ensin.
+%s: korjaaminen ei onnistu: versiota %s ei säilytetty täällä, eikä lähteessä ole sitä enää. Päivittäminen, tai uudelleenasennus FORCE-sanalla, tekee saman.
+%s on Shell-komento. Kirjoita: %s
+%s: siinä ei ole itsessään avattavaa; muut ohjelmat käyttävät sitä.
+Tämä avaisi: %s
+Workbench ei voinut avata sitä. Löydät sen täältä: %s
+Kuvaa ei saatu: %s.
+Kuva ei ole oikea, joten sitä ei näytetä.
+Kuvaa ei voitu tallentaa.
+Kuva on vioittunut.
+%s: kuvat,
+ei haettu: %s.
+eivät ole luettelon lupaamat, joten ne jätetään pois.
+%u Kt pikkukuvia.
+ei voitu tallentaa.
+Kuvat ovat pois päältä. Niitä ei haeta, ja pikkukuvat on poistettu.
+Kuvat ovat päällä. Pikkukuvat haetaan pakettiluetteloiden mukana.
+Kuvia ei ole: %s.
+Näet ne ikkunassa.
+Kuvat ovat päällä. Niitä on %u paketista.
+Kuvat ovat pois päältä.
+sen resepti haluaa kirjoittaa paikkaan %s, eikä reseptin versio salli sitä
+sen reseptissä on vaarallinen kohde (%s)
+se asentuu paikkaan %s, jota tässä Amigassa ei ole
+sen reseptissä on liian pitkä polku (%s)
+sen resepti on %s
+sen reseptissä on vaarallinen nimi (%s)
+arkistossa ei ole: %s
+se haluaa muuttaa tiedostoa %s, ja vain S:User-Startup on sallittu
+Kuvauksessa mainitaan käynnistyskomentoja, joita arkistossa ei ole.\n  Tiedostoon S:User-Startup on ehkä lisättävä rivi käsin; katso dokumentaatiota.
+sen reseptissä on vaihe, jota Crate ei tunne (%s)
+%s: nimi on liian pitkä
+Siinä on oma asennusohjelma, "%s", jota ei ole suoritettu. Jos jotain puuttuu,\n  asenna uudelleen sen avulla: crate install <package> FORCE INSTALLER
+%s: polku on liian pitkä
+sen arkistossa ei ole enää tiedostoa %s, josta sinun on peräisin
+paketti ei pane ohjelmaa paikkaan %s, joten se ei ole sama asia
+sen arkistossa ei ole siinä paikassa tiedostoa nimeltä %s, eikä yhtään samanlaista kuin sinun. Se voi olla toinen ohjelma
+#800
+mikään arkistossa ei vastaa tätä: %s
+Craten asennuspaikkaa ei voi päätellä.
+Tiedoston nimi on liian pitkä.
+Se ei ole sähköpostiosoite: %s
+Lähettäminen ei onnistunut: %s.
+Sivusto ei ottanut sitä vastaan. Yritä myöhemmin uudelleen.
+Vain se, minkä näet tässä, lähetetään osoitteeseen crateapp.xyz.
+Kukaan ei voi vastata, koska siinä ei kerrota, kuka olet.
+Se kulkee salaamatta, koska tässä Amigassa ei ole AmiSSL:ää.
+Lähetä
+Lähetetäänkö?
+Raportti on tiedostossa %s. Se on tavallista tekstiä, joten näet kaiken, mitä siinä on.
+Mitään ei ole lähetetty. Lähettääksesi sen kerro, mitä tapahtui: crate report <mitä tapahtui>
+Vain esikatselu; mitään ei ole lähetetty.
+Mitään ei ole lähetetty.
+Se on perillä. Kiitos! Jos on jotain sanottavaa, kirjoitamme sinulle.
+Se on perillä. Kiitos!
+Raportti on yhä tiedostossa %s. Voit liittää sen osoitteen crateapp.xyz/contact lomakkeeseen millä tahansa koneella.
+Kerro mikä: aminet:<polku>, GitHub-projektin osoite tai mikä tahansa muu osoite.
+Se ei ole GitHub-projektin osoite.
+Ehdota tätä Gear Seekersin lähteeseen, jossa paketit asentuvat itsestään:\n  %s
+Joku oli jo ehdottanut sitä, ja nyt se painaa enemmän. Kiitos!
+Lähetetty. Kiitos! Jokainen ehdotus katsotaan läpi ennen hyväksymistä.
+Muisti ei riitä (pyydettiin %u tavua).
+Shell-ikkunaa ei ole, joten kukaan ei voi vastata. Lisää YES jatkaaksesi.
+Laatikkoa %s ei voitu luoda.
+Cratea ei voitu kopioida paikkaan %s. Onko levy täynnä tai kirjoitussuojattu?
+Siellä jo olevaa Cratea ei voitu korvata. Onko se käynnissä?
+Cratea ei voitu panna paikalleen.
+Tällä Cratella on jo paketteja hoidossaan, joten se jää paikkaan %s.
+Laatikossa %s on jo Crate %s, uudempi kuin tämä. Käynnistä se.
+Tämä asentaa kaiken, mitä Crate tarvitsee:
+Crate jää paikkaan %s
+Crate menee paikkaan %s ja korvaa siellä olevan
+Crate menee paikkaan %s
+Shell-komento on jo tiedostossa S:User-Startup
+Komento crate toimii jokaisessa Shellissä (kaksi riviä tiedostoon S:User-Startup)
+Pakettiluettelot ja Aminetin luettelo haetaan (noin 3 Mt)
+Pakettiluettelot haetaan (noin 1 Mt)
+Verkko ei ole käynnissä, joten pakettiluettelot saavat odottaa
+AmiSSL on jo täällä, joten suojatut sivustot toimivat
+AmiSSL:ää, suojattujen sivustojen paketteja varten, tarjotaan lopuksi
+Suojattujen sivustojen paketit vaativat AmiSSL:n, jonka voit lisätä myöhemmin
+Siellä ei ole tarpeeksi tilaa (%u Kt vapaana).
+Mihin Crate pannaan?
+Mitään ei ole muutettu. Voit tehdä tämän milloin vain: Asenna Crate, Crate-valikossa.
+Muuta ei ole muutettu.
+Crate on paikassa %s.
+Komento crate on jokaisessa Shellissä uudelleenkäynnistyksen jälkeen.
+Tiedostoa S:User-Startup ei voitu muuttaa, joten komentoa crate ei asennettu.
+#850
+Laatikkoa, johon purit sen (%s), ei enää tarvita. Voit poistaa sen.
+Crate on asennettu, mutta kaikkia luetteloita ei saatu. Päivitä luettelo yrittää uudelleen.
+Crate on asennettu.
+Crate on asennettu. Kun verkkosi toimii, napsauta Päivitä luettelo.
+Vielä yksi asia: AmiSSL:n avulla Crate voi käyttää suojattujen sivustojen paketteja.
+tarvitaan suojattu yhteys (https), eikä AmiSSL ole asennettuna. Hanki se: crate install amissl
+tarvitaan suojattu yhteys (https), eikä AmiSSL:ssäsi ole laatikossa LIBS:AmiSSL kirjastoa tälle prosessorille
+AmiSSL ei käynnistynyt
+AmiSSL ei käynnistynyt (liian vähän muistia?)
+suojattua yhteyttä ei voitu valmistella (liian vähän muistia?)
+%s ei ole nimi, jonka varmenne voi taata
+%s ei voinut todistaa, kuka se on: %s%s
+väärä varmenne
+(onko Amigan kello oikeassa?)
+(onko AmiSSL:n varmenteet asennettu?)
+suojattua yhteyttä ei saatu: %s%s%s
+%s ei voinut todistaa, kuka se on

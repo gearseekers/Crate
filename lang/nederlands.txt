@@ -1,0 +1,885 @@
+#0
+Kantoor
+Internet, comms
+Demo's
+Ontwikkeling
+Schijfprogramma's
+Documenten
+Drivers
+Spellen
+Grafisch
+Tijdschriften
+Diversen
+Muziekmodules
+Muziekprogramma's
+Afbeeldingen
+Tekst
+Hulpprogramma's
+Over Crate
+Donkere weergave
+Afbeeldingen tonen
+Updates melden
+Mijn setup opslaan...
+Setup terugzetten...
+Een probleem melden...
+Crate installeren...
+Stoppen
+Plakken
+Openen
+Vasthouden of loslaten
+Een versie terug
+Repareren
+Wat het nodig heeft
+Laatste wijziging terugdraaien
+Restanten verwijderen...
+Lijst verversen
+Alles bijwerken
+Mijn programma's zoeken
+Geïnstalleerde bestanden controleren
+Pakketbronnen
+Zoeken op GitHub
+Dit pakket voorstellen...
+Lade voor programma's...
+Lade voor downloads...
+Bewerken
+Pakketten
+Adres
+Naam
+Sleutel
+Wat is er gebeurd?
+Wat deed je vlak daarvoor?
+Je e-mailadres
+#50
+http://example.org/packages, of een GitHub-project: github.com/maker/naam
+Alleen letters, cijfers en -. Een GitHub-project heeft geen naam nodig.
+Plak de sleutel die de eigenaar geeft. Is er geen, laat dit dan leeg.
+In elke taal. De regel schuift mee terwijl je typt.
+Hoe preciezer, hoe beter we het zelf kunnen proberen.
+Alleen als je antwoord wilt. Je mag dit leeg laten.
+Er is een nieuwere versie:
+Bijgewerkt:
+Nieuwer dan het pakket:
+Versie niet vast te stellen:
+Audio
+Datatypes
+Emulatie
+Invoer
+Bibliotheken
+Netwerk
+Systeem
+(j/N)
+Overig
+beschadigd
+in een nieuwer formaat dan Crate kent
+recept
+De lijst van Aminet sorteren
+%u%% gesorteerd
+aminet: de lijst van vandaag is er al.
+te weinig ruimte op de schijf van Crate (9 MB tijdens het werk, daarna 5 MB).
+de lijst kon niet worden opgehaald: %s.
+de oude lijst is in gebruik bij een ander programma.
+gestopt.
+de lijst is onderweg beschadigd, of de schijf is vol. De oude blijft.
+%u bestanden in %u laden.
+(Opgehaald zonder controle van het certificaat: %s.)
+het heeft AmigaOS %u.%u nodig
+het heeft AmigaOS %u.%u.%u of nieuwer nodig
+het heeft AmigaOS %u.%u of nieuwer nodig
+het is voor een ander systeem (%s)
+De lijst van Aminet is nog niet opgehaald%s
+. Typ: crate aminet get
+Aminet heeft geen bestand met de naam %s.
+Aminet was niet te bereiken: %s.
+De lijst van Aminet is nog niet opgehaald (2 MB downloaden, 5 MB op schijf). Typ: crate aminet get
+Aminet: %u bestanden in %u laden.\n\n  crate aminet <woorden>         zoeken\n  crate aminet new               wat er de laatste maand bijkwam\n  crate info aminet:<pad>        de readme lezen\n  crate install aminet:<pad>     installeren\n  crate aminet get               de lijst opnieuw ophalen
+Gestopt.
+%s%u gevonden. Om er een te installeren: crate install aminet:<pad>
+zijn id is niet geldig
+het heeft te veel andere pakketten nodig
+een van zijn afhankelijkheden is onleesbaar
+zijn vermelding is beschadigd
+het heeft geen downloadadres
+het heeft geen controlesom, dus de download zou niet te vertrouwen zijn
+#100
+het heeft een %s of beter nodig, en deze Amiga heeft een %d
+het heeft een %s nodig
+het heeft AmigaOS %s of nieuwer nodig
+alleen het programma Amiga Imager op een pc of Mac kan het installeren
+het heeft een functie nodig die deze versie van Crate niet heeft (%s)
+het indexbestand kon niet worden gemaakt
+de catalogus is beschadigd
+de catalogus heeft een nieuwer formaat dan Crate kent
+de schijf is vol of beveiligd
+de catalogus kon niet worden opgehaald: %s.
+de handtekening kon niet worden opgehaald: %s.
+de catalogus kon niet van schijf worden teruggelezen.
+handtekening controleren...
+GEWEIGERD: de handtekening past niet bij de sleutel van deze bron. De catalogus is\n  beschadigd, vervalst of met een andere sleutel ondertekend. De oude blijft.
+GEWEIGERD: deze catalogus (%u) is ouder dan de jouwe (%u).
+%u pakketten%s.
+, handtekening in orde
+%s. De oude blijft.
+de catalogus kon niet worden opgeslagen.
+de index kon niet worden opgeslagen.
+, niet ondertekend maar veilig van de juiste site gehaald
+(NIET ONDERTEKEND: niemand staat voor deze lijst in)
+de schijf is vol
+Dit schijfbestand kan niet worden geopend (%s) en blijft dus zoals het is.
+Deze diskette start vanzelf en heeft geen bestanden om te kopiëren. Het schijfbestand blijft zoals het is.
+het is een diskette die vanzelf start, zonder bestanden om te kopiëren
+%s... (Wat is er nieuw toont de rest)
+%s... (crate news %s toont de rest)
+Dit komt van Aminet. Wat er nieuw is staat in de readme, als de maker het heeft opgeschreven%s%s.
+Er is geen pakket met de naam %s.
+%s %s (jij hebt %s)
+De bron zegt niet wat er nieuw is in deze versie.
+Geef ON of OFF op.
+S:User-Startup kon niet worden gewijzigd.
+Als de Amiga start, hooguit een keer per dag, zoekt Crate naar nieuwere versies van wat je hebt geïnstalleerd. Je ziet alleen een bericht als ze er zijn.
+Crate zoekt niet uit zichzelf naar nieuwere versies.
+en nog %d
+Alles is bijgewerkt.
+Nieuwere versies: %d\n%s
+Er is een nieuwere versie voor je:
+Er zijn %d nieuwere versies voor je:
+Tonen|Niet nu
+Geef de naam van een bestand om het in op te slaan.
+Er is al een bestand met de naam %s.
+Vervangen?
+Er is niets opgeslagen.
+%s kan niet worden geschreven.
+Opslaan is niet gelukt. Is de schijf vol?
+Je setup is opgeslagen in %s. Pakketten: %d, bronnen: %d.
+Programma's die je zelf hebt geïnstalleerd staan er niet in: %d. Laat Crate er eerst voor zorgen, dan gaan ze mee.
+#150
+Er staat de lijst in, niet de programma's of hun instellingen. Bij het terugzetten worden ze opnieuw opgehaald.
+, het pakket is
+het pakket is
+ook zonder nummer
+(Aminet)
+Niets gevonden dat jouw bronnen of Aminet ook hebben.
+Programma's die je zelf hebt geïnstalleerd: %u. Met een nieuwere versie: %u.
+crate adopt <naam>     Crate ervoor laten zorgen en bijwerken\n  crate ignore <naam>    het is iets anders: niet meer tonen
+Ze staan onder Geïnstalleerd. Kies er daar een om Crate ervoor te laten zorgen of bij te werken. Er is niets gewijzigd.
+Je schijven doorzoeken: %u bestanden tot nu toe
+Er is nog geen pakketlijst, dus je programma's zijn nergens mee te vergelijken.%s
+Klik eerst op Lijst verversen.
+Typ: crate update
+%s is geen lade of schijf op deze Amiga.
+Zoeken naar programma's die je zelf hebt geïnstalleerd op
+Gestopt. Wat eerder gevonden was, blijft zoals het was.
+%u bestanden in %u laden bekeken.
+Er kan niet op de schijf van Crate worden geschreven.
+Nog %u programma's vergelijken met de lijst van Aminet...
+Vergelijken met de lijst van Aminet
+Aminet vragen naar %s
+Nog %u lijken op bestanden van Aminet, maar %s.
+dit is genoeg voor een keer
+er kon niet naar gevraagd worden. Probeer het opnieuw als de Amiga online is
+Met de lijst van Aminet zou Crate er meer kunnen herkennen%s.
+: haal hem op via het tabblad Aminet en zoek dan opnieuw
+Wat gevonden is, kon niet worden opgeslagen.
+%s wordt voortaan overgeslagen.
+Crate heeft niets gevonden met de naam %s.
+het adres is te lang
+het antwoord kon niet van schijf worden teruggelezen
+niet gevraagd, om dezelfde reden.
+GitHub stuurde een onzinnig antwoord.
+er is geen openbaar project %s op GitHub.
+%s heeft nog geen bestanden uitgebracht.
+geen van de uitgebrachte bestanden lijkt geschikt voor deze Amiga%s%s%s.\n  De nieuwste versie heeft: %s
+met "
+" in de naam
+%s op GitHub.
+er kan niet op de schijf worden geschreven.
+de schijf is vol.
+%s %s, als %s.
+De naam zegt niet dat het voor de Amiga is.
+Het heeft ook %s
+.\nOm een ander te volgen zet je # en een woord uit de naam achter het adres:\n  github.com/%s#woord
+GitHub beantwoordt niet meer dan 60 vragen per uur. Probeer het later opnieuw.
+GitHub kon niet gevraagd worden: %s.
+GitHub is een beveiligde site (https), en daar is AmiSSL voor nodig%s.
+, dat een 68020 of beter nodig heeft
+. Typ: crate setup
+#200
+GitHub is een beveiligde site (https). Daar is AmiSSL voor nodig, dus dat komt eerst.
+GitHub staat tien zoekopdrachten per minuut toe. Wacht even en probeer het dan opnieuw.
+GitHub kan daar niet naar zoeken. Probeer andere woorden.
+GitHub heeft niet zo'n Amiga-project.
+%u gevonden%s. Het getal zegt hoeveel mensen het goed vinden; * is er een die je volgt.\nOm er een te volgen: crate github <maker/naam>
+, de beste eerst
+Geef het adres van een project, zoals github.com/maker/naam.\nBiedt het meer programma's, voeg dan een woord uit de naam van het juiste bestand toe:\n  crate github github.com/maker/naam woord\nOm er een te zoeken: crate github search <woorden>
+Die heb je al. Hij heet %s.
+Er is geen plaats voor meer dan %u bronnen.
+Het is niet toegevoegd.
+De lijst kon niet worden opgeslagen.
+Er heet al iets anders %s, dus deze heet %s.
+Toegevoegd. Je vindt het onder Alle, in de categorie GitHub.
+Toegevoegd. Om het te installeren: crate install %s
+Alles
+Nieuw
+Sterren
+Grootte
+Versie
+Download
+Wat het is
+Lade
+Categorie
+Typ wat je zoekt en druk op Return.
+Probeer minder woorden, of andere.
+Typ je niets, dan zie je de bekendste AmigaOS-projecten.
+Er zijn geen pakketbronnen.
+Standaardbronnen zet de bronnen terug die bij Crate horen.
+Aminet is het grote archief met Amiga-bestanden: ruim 86.000.
+Om erin te bladeren en te zoeken bewaart Crate een kopie van de lijst.
+Dat is 2 MB downloaden, en 5 MB op je schijf.
+Zoeken...
+Niets in %s past bij wat je hebt getypt.
+Er is %u resultaat elders op Aminet.
+Er zijn %u resultaten elders op Aminet.
+Niets op Aminet past bij wat je hebt getypt.
+Druk op Esc om het te wissen.
+Er is nog geen pakketlijst.
+Klik op Lijst verversen om hem op te halen.
+Niets past bij wat je hebt getypt.
+Er is %u resultaat in een andere categorie.
+Er zijn %u resultaten in andere categorieën.
+Geen updates in %s.
+Niets geïnstalleerd in %s.
+Alles wat je hebt geïnstalleerd is bijgewerkt.
+Er is nog niets geïnstalleerd.
+Mijn programma's zoeken vindt wat je zelf hebt geïnstalleerd.
+%u pakketbron.
+%u bronnen. Hebben er twee hetzelfde pakket, dan telt de bron die hoger in de lijst staat.
+%u projecten, de eerste %u. Een ster: iemand op GitHub vindt het goed.
+#250
+%u projecten. Een ster: iemand op GitHub vindt het goed.
+%u gevonden tot nu toe...
+%u bestand past.
+%u bestanden passen.
+%u bestanden kwamen er de laatste maand bij. Typ om alle %u te doorzoeken.
+%u bestanden in deze lade. Typ om heel Aminet te doorzoeken.
+Deze lijst is %u dagen oud. Lijst verversen haalt die van vandaag op.
+%u pakket
+%u pakketten
+Nog niet opgehaald
+Een GitHub-project. Crate volgt de nieuwste versie, alleen via https.
+Ondertekend: de lijst wordt altijd met de sleutel van de eigenaar getest.
+Niet ondertekend. Wordt alleen via https opgehaald, met controle van het certificaat.
+Niet ondertekend: niets bewijst dat de pakketten echt zijn.
+%s ster
+%s sterren
+De eigenaar zegt niet wat het is.
+Deze volg je. Hij staat onder Alle, in de categorie GitHub.
+Volg je hem, dan kijkt Crate of er iets voor deze Amiga bij is.
+Meer dan 19 jaar geleden geplaatst.
+In de laatste week geplaatst.
+Deze week geplaatst.
+%u weken geleden geplaatst.
+%u maanden geleden geplaatst.
+%u jaar geleden geplaatst.
+Je hebt een oudere versie van dit bestand.
+Geïnstalleerd.
+%u pakket past.
+%u pakketten passen.
+Een vinkje: Crate zorgt ervoor. Een stip: zelf geïnstalleerd.
+Een vakje: Crate zorgt ervoor. Een stip: zelf geïnstalleerd.
+Kies er een om te zien wat het is, of werk alles in een keer bij.
+%u van %u pakketten. Typ om te zoeken, of kies er een uit de lijst.
+%u pakketten voor deze Amiga. Typ om te zoeken, of kies er een uit de lijst.
+Je hebt een exemplaar in %s%s. Het zegt niet welke versie het is.
+Je hebt dit al: %s, in %s
+Je hebt %s, in %s. Dat nummer is van een andere soort dan dat van het pakket.
+Die van jou is nieuwer: %s, in %s
+Je hebt %s, in %s
+Aminet heeft een nieuwere versie.
+Je hebt %s. Versie %s is er.
+Vastgehouden zoals het is. Aminet heeft een nieuwere versie.
+Vastgehouden op %s. Er is een nieuwere versie.
+Vastgehouden op %s, dus bijwerken slaat het over.
+Geïnstalleerd omdat een ander pakket het nodig heeft.
+Geïnstalleerd in %s.
+Je hebt dit al, met de hand geïnstalleerd: versie %s.
+Je hebt dit al, met de hand geïnstalleerd.
+Bronnen
+Alle
+#300
+Toevoegen
+Standaardbronnen
+Omhoog
+Verwijderen
+Volgen
+Terug naar bronnen
+Lijst ophalen
+Bijwerken
+Aan Crate overlaten
+Deze niet
+Installeren
+Readme
+Nieuw
+Terugdraaien
+Zoeken
+Mijn programma's zoeken
+Doorgaan
+Andere lade...
+Annuleren
+Stoppen
+Sluiten
+Volgende afbeelding
+Volgende
+Klaar
+Typ om te zoeken
+Zoeken
+Geïnstalleerd
+Updates
+Dit pakket staat niet meer in je bronnen.
+%s ophalen, %u%%
+Zoals de Amiga
+Taal
+Opslaan
+Terugzetten
+Deze lade gebruiken
+%s kan niet. Kies een lade op een van je schijven.
+Klaar, maar niet alles is gelukt
+Klaar
+Afbeelding ophalen
+Geen afbeelding
+%s (%d van %d)%s%s
+Een probleem melden
+Een pakketbron toevoegen
+Een GitHub-project toevoegen
+Wat %s nodig heeft
+Crate zorgt er nog niet voor
+Je hebt %s zelf geïnstalleerd. Laat Crate er eerst voor zorgen.
+Er is niets geselecteerd
+Kies iets dat je hebt geïnstalleerd en probeer het opnieuw.
+%s openen
+#350
+%s loslaten
+%s vasthouden
+Een versie terug met %s
+Restanten verwijderen
+%s repareren
+Crate installeren
+De lijst van Aminet ophalen
+Readme van %s
+Programma's zoeken die je zelf hebt geïnstalleerd
+Opslaan is niet gelukt
+Zoeken op GitHub
+Wat is er nieuw in %s
+Nieuwere versies
+Een pakket voorstellen
+Kies een bestand op het tabblad Aminet, of een project onder Zoeken op GitHub, en kies dit dan opnieuw.\nWe kijken ernaar en maken er, als het kan, een pakket van dat zichzelf installeert.
+Setup opslaan als
+Welke setup?
+Mijn setup opslaan
+Een setup terugzetten
+%s volgen
+%s bijwerken
+%s aan Crate overlaten
+%s installeren
+Waar moeten programma's heen?
+Waar moeten muziek, afbeeldingen en documenten heen?
+Lade voor programma's
+Lade voor downloads
+Standaardbronnen terugzetten
+%s verwijderen
+De nieuwste pakketlijsten ophalen
+Een pakketbeheerder voor AmigaOS 3.x.\nDoor Nicholas Cole / Gear Seekers\n \nProgramma's worden geïnstalleerd in %s.\n%u pakketten in de lijst; nog %u werken niet op deze Amiga.\n%u bestanden van Aminet in de lijst.\nAlles wat Crate hier doet, kan ook in een Shell.
+Het venster kon niet worden geopend.
+Starten
+Iets vraagt je aandacht
+%s kon niet worden gewist (is het in gebruik?).
+%s kon niet worden teruggezet. Er is een kopie: %s
+Het teruggaan is onderbroken. Het wordt nu afgemaakt...
+Een installatieprogramma is onderbroken. Alles wordt teruggezet zoals het was...
+Niet alles kon worden teruggezet. Los het probleem hierboven op en start crate opnieuw.
+Klaar.
+%s is sindsdien veranderd. Het gaat toch terug naar hoe het was.
+Niet alles kon worden teruggezet.
+Hier is de Installer voor nodig, en die staat niet op deze Amiga. Hij hoort in C: of SYS:Utilities, en staat op Aminet: util/misc/Installer-43_3
+Te weinig ruimte om het uit te pakken (%u KB nodig, %u KB vrij).
+Uitpakken...
+Uitpakken
+%s kon niet worden uitgepakt (beschadigd archief of volle schijf).
+Crate kan niet in zijn eigen lade schrijven.
+Het installatieprogramma heeft een eigen venster. Crate noteert wat het wijzigt.
+Het installatieprogramma kon niet worden gestart.
+#400
+De schijf is vol, dus er kon geen kopie worden bewaard van wat het wilde wijzigen.
+Het installatieprogramma stopte voordat het klaar was (%d).
+Het installatieprogramma is klaar. Het zette %u nieuwe bestanden op je schijf en wijzigde of verving er %u.\n  Heb je het halverwege gestopt, dan kan Crate alles terugzetten zoals het was.
+Houden
+Alles terugzetten
+Houden wat het heeft gedaan?
+Alles wordt teruggezet zoals het was...
+Niet alles kon worden teruggezet. Crate probeert het de volgende keer opnieuw.
+Noteren wat het heeft gedaan...
+Het verving %s, dat bij %s hoort. Verwijder je dit, dan komt dat terug.
+Het heeft niets gewijzigd, dus er is niets te noteren.
+De schijf is vol. Alles wordt teruggezet zoals het was...
+%s is geïnstalleerd. Nieuwe bestanden: %u, gewijzigd: %u.
+Het heeft regels toegevoegd aan S:User-Startup. Start de Amiga opnieuw om ze te gebruiken.
+%s is een bestand, maar daar is een lade nodig.
+De lade %s kon niet worden gemaakt.
+Een vervangen bestand is nog in gebruik. Crate wist het later (%s).
+(%s kon niet worden gewist; dat kan met de hand.)
+%s kon niet worden teruggezet; het origineel is %s
+De kopie van %s kon niet worden opgeborgen; hij staat nog op %s
+Het overzicht van wat geïnstalleerd is, kon niet worden opgeslagen.
+Het bestand %s is niet te lezen, dus een onderbroken installatie kan niet worden hersteld.
+De vorige keer is het onderbroken. %s
+Het wordt afgemaakt...
+Niet alles kon worden hersteld, dus er gebeurt nu verder niets.\nLos het probleem hierboven op en start crate opnieuw.
+%u van %u bestanden
+%s controleren
+De schijf is vol.
+Bestanden worden op hun plek gezet
+Bezig met verwijderen
+%s kon niet worden vervangen (in gebruik of beveiligd?).
+%s kon niet op zijn plaats worden gezet.
+De opdrachten (%s) konden niet worden voorbereid.
+Het gedownloade bestand kan niet worden geopend.
+%s kan niet worden uitgepakt: %s.
+%s heeft een eigen installatieprogramma (%s). Dat zet alles op zijn plaats, zoals\n  lettertypen, drivers en startregels, en stelt soms vragen. Crate noteert alles wat\n  het wijzigt, zodat Terugdraaien en Verwijderen alles kunnen herstellen.\n  Zonder dat gaan de bestanden gewoon in een lade.
+Installatie uitvoeren
+Alleen uitpakken
+Het installatieprogramma uitvoeren?
+%s is niet geïnstalleerd; alles is zoals het was.
+Zo gelaten: %s%s.
+%s kan niet worden geïnstalleerd: %s.
+Te weinig ruimte op %s (%u KB nodig, %u KB vrij).
+De eigen controle van %s zei nee, dus er is niets geïnstalleerd.
+Er kon geen kopie van deze versie worden bewaard, dus er is niets gewijzigd.
+Het pad %s kan op deze Amiga niet worden gebruikt.
+S:User-Startup kon niet worden voorbereid.
+%s is een lade, maar het pakket heeft een bestand met die naam.
+%s is niet te lezen.
+%s hoort bij %s en wordt niet overschreven.
+#450
+%s blijft zoals het is: het hoort bij %s.
+Jouw nieuwere %s blijft (%s; het pakket heeft %s).
+Je had %s gewijzigd; jouw exemplaar is backup/%s in de lade van Crate.
+Er is niets te installeren in dit pakket.
+%s blijft: je had het gewijzigd.
+%s kon niet worden hersteld.
+De opdrachten na de installatie meldden een probleem; de bestanden staan op hun plaats.
+%s%s%s is geïnstalleerd (%u bestand%s).
+%s%s%s is geïnstalleerd (%u bestanden%s).
+, vervangen bestanden bewaard
+Je vindt het in %s%s.
+%s en nog %d zijn in het systeem gezet, behalve waar je al nieuwere had.
+%s is in het systeem gezet, tenzij je al een nieuwere had.
+Sluit Crate en start het opnieuw om de nieuwe versie te gebruiken.
+Let op: %s
+Crate kan niet voor %s zorgen: %s.
+Vergelijken met het pakket...
+Bestanden worden gecontroleerd
+Het archief is beschadigd.
+Geen van de bestanden komt uit het pakket, dus er is niets om voor te zorgen.
+Het kon niet worden opgeslagen.
+Crate zorgt nu voor %s. Bestanden uit het pakket: %u.
+Andere bestanden, zoals iconen of instellingen: %u. Ze blijven zoals ze zijn.
+Bestanden van het pakket die hier ontbreken: %u. Ze blijven weg.
+Op je schijf is niets gewijzigd.
+%s is niet geïnstalleerd.
+De opdrachten bij het verwijderen meldden een probleem; het gaat toch door.
+%s blijft: het is sinds de installatie gewijzigd.
+Het bestand dat het verving is backup/%s in de lade van Crate.
+Het origineel van %s kon niet worden teruggezet.
+%s is verwijderd%s.
+, behalve de bestanden hierboven
+%s is niet verwijderd; alles is zoals het was.
+Crate spreekt nu %s. Het kent:
+Om te kiezen: crate language <naam>. AUTO volgt de instelling van de Amiga.
+De volgende keer volgt Crate de taal van de Locale-voorkeuren.
+Crate kent geen taal met de naam %s.
+De instelling kon niet worden opgeslagen.
+De volgende keer spreekt Crate %s.
+het archief is niet te lezen
+het bestand is leeg
+het bestand is te kort
+het is geen LHA-archief
+de kop van een bestand is afgekapt
+het archief is tussen twee bestanden beschadigd
+dit soort kop wordt niet ondersteund
+het gebruikt compressie %c%c%c, die niet wordt ondersteund
+een kop heeft een verkeerde controlesom
+de kop van een bestand is beschadigd
+het bevat links, die niet worden ondersteund
+#500
+het bevat bestanden van meer dan 4 GB
+de naam van een bestand is te lang
+het archief is afgekapt
+het bevat een onveilige bestandsnaam (%s)
+het bevat meer dan 20000 bestanden
+dit soort .zip wordt niet ondersteund
+het archief is beschadigd
+het is met een wachtwoord beveiligd
+het gebruikt compressie %u, die niet wordt ondersteund
+het archief is leeg
+het is niet te lezen
+het is geen DMS-bestand
+het bestand is beschadigd
+het is geen Amiga-diskette
+het bestand is afgekapt
+de sporen staan niet op volgorde
+gestopt
+er zit geen diskette in
+Er zijn geen bronnen. Om er een toe te voegen: crate repo add
+Er is nog geen pakketlijst. Typ: crate update
+(niet voor deze Amiga)
+(* = geïnstalleerd)
+Nog %u werken niet op deze Amiga; voeg ALL toe om ze te zien.
+Er is geen pakket met de naam %s. Probeer: crate search %s
+De lijst van Aminet is nog niet opgehaald. Typ: crate aminet get
+De readme kon niet worden opgehaald: %s.
+%s %s  (%s, van %s)
+Categorie  %s\n  Download   %s, %s
+geen
+Heeft nodig
+Gaat niet samen met
+Aanwezig   %s, %u bestand%s%s
+Aanwezig   %s, %u bestanden%s%s
+ja
+, in
+Aanwezig   met de hand%s%s
+, versie
+Het kan niet worden geïnstalleerd: %s.
+%s heeft te veel andere pakketten nodig.
+%s kan niet naast %s staan. Verwijder die eerst.
+%s heeft %s %s of nieuwer nodig, en je houdt het vast op %s. Om het los te laten: crate release %s
+%s heeft %s nodig: je hebt al %s%s%s, dat blijft zoals het is.
+%s heeft %s %s of nieuwer nodig, en die van jou (%s) is %s.\nWerk het zelf bij, of laat Crate het vervangen: crate install %s FORCE
+%s heeft %s nodig, en geen van je bronnen heeft dat.
+%s heeft %s %s of nieuwer nodig, maar er is alleen %s.
+(nodig voor %s)
+%s staat op een beveiligde site (https), en daar is AmiSSL voor nodig%s.
+. Het staat op Aminet, in util/libs
+%s staat op een beveiligde site (https). Daar is AmiSSL voor nodig, dus dat komt eerst.
+%s wordt uitgevoerd:
+#550
+%s kon niet worden gedownload: %s.
+Van de site van Aminet zelf gehaald (certificaat gecontroleerd).
+GEWEIGERD: het bestand van %s is niet dat uit de catalogus (verkeerde controlesom).
+%s kon niet worden gedownload.
+%s staat op %s, en die schijf is er niet. Er is niets gewijzigd.
+%s is geen lade die gebruikt kan worden.
+%s heeft %u,%u GB vrij
+%s heeft %u MB vrij
+%s heeft %u KB vrij
+Deze komen erbij:
+Zonder deze start het misschien niet. Om ze later toe te voegen kies je het onder Geïnstalleerd, en dan Wat het nodig heeft in het menu Pakketten.
+Zonder deze start het misschien niet. Om ze later toe te voegen: crate needs <pakket>
+Niets te doen.
+%s staat al in %s. Om het te verplaatsen verwijder je het en installeer je het opnieuw.
+%s is al geïnstalleerd. Om het te verplaatsen verwijder je het en installeer je het opnieuw.
+Opnieuw installeren
+(van %s)
+(die van jou is %s)
+(die van jou zegt geen versie)
+%s te downloaden, van %s. Iets anders hier heeft het nodig
+%s te downloaden, van %s
+Komt waar die van jou staat: %s\n    Wat wordt vervangen blijft bewaard, en Terugdraaien zet het terug.\n    Aan je iconen en instellingen wordt niet gekomen.
+Komt in %s
+Komt in SYS:Programs. De opdrachten verwachten het daar.
+Komt in de laden van het systeem
+%s heeft hier ook een pakket van (%s), dat zichzelf kan installeren.
+De maker zegt dat dit nodig is: %s
+Iedereen kan op Aminet iets plaatsen, en niets is er ondertekend. Installeer alleen wat je vertrouwt.
+Van %s, via https met gecontroleerd certificaat.\n    De inhoud bepaalt de maker. Installeer alleen wat je vertrouwt.
+NIET ONDERTEKENDE bron: niets bewijst dat dit is wat de maker heeft uitgebracht.
+Niet ondertekende bron: alleen het beveiligde adres (https) staat ervoor in.
+Het voegt regels toe aan S:User-Startup.
+Nieuw in deze versie:
+Voor het installeren
+Na het installeren
+Bij het verwijderen
+TO heeft hier geen zin: de plaats is niet te kiezen.
+%u pakket, %s te downloaden.%s%s%s
+%u pakketten, %s te downloaden.%s%s%s
+Alleen een voorbeeld; er is niets gewijzigd.
+Om een andere lade te kiezen: crate install <pakket> TO <lade>
+Doorgaan?
+Waar moet het heen?
+Er is niets gewijzigd.
+Gestopt. Wat al geïnstalleerd was, blijft geïnstalleerd.
+Overgeslagen, omdat iets wat het nodig heeft niet geïnstalleerd kon worden.
+Hier stopt het. Wat eerder geïnstalleerd was, blijft geïnstalleerd.
+%s is al geïnstalleerd. (FORCE installeert het opnieuw.)
+%s %s is al geïnstalleerd. (FORCE installeert het opnieuw.)
+Je hebt al %s%s%s, met de hand geïnstalleerd (%s).\nEroverheen installeren kan twee versies vermengen, dus er is niets gewijzigd.
+#600
+Je hebt al %s%s%s, met de hand geïnstalleerd (%s).\nEroverheen installeren kan twee versies vermengen. Voeg FORCE toe als je het toch wilt.
+Je hebt al %s%s%s, met de hand geïnstalleerd:\n  %s\n%s
+Kies het onder Geïnstalleerd om het bij te werken.
+Om het bij te werken: crate adopt <naam>. Voor een tweede exemplaar voeg je FORCE toe.
+%s wordt vastgehouden op jouw versie. Om het los te laten: crate release %s
+Programma's die je zelf hebt geïnstalleerd en die ook een nieuwere versie hebben: %u. Ze worden een voor een bijgewerkt%s.
+: crate adopt <naam>
+Er kon niets worden bijgewerkt.
+Alles is bijgewerkt, behalve wat je vasthoudt.
+%s is geen setup die Crate heeft opgeslagen.
+Een bron in dat bestand is niet geldig (%s) en blijft dus weg.
+geen echte naam
+Er is geen plaats voor meer bronnen, dus %s blijft weg.
+Deze setup heeft %d pakket.
+Deze setup heeft %d pakketten.
+Bronnen die je nog niet hebt: %d
+ondertekend
+een GitHub-project
+NIET ONDERTEKEND: niets bewijst dat de pakketten echt zijn
+niet ondertekend, het certificaat wordt gecontroleerd
+Voeg alleen bronnen toe die je vertrouwt.
+De lijst met bronnen kon niet worden opgeslagen.
+%s is er al, met de hand geïnstalleerd (%s).
+%s staat niet meer in zijn bron, of die is niet te bereiken.
+Al aanwezig: %d.
+Er is niets meer te installeren.
+%d konden niet worden teruggehaald.
+Je setup is terug.
+Niet alles is gelukt. Zet hetzelfde bestand nog eens terug om de rest te krijgen.
+%s is al door Crate geïnstalleerd.
+Crate heeft geen %s gevonden die je zelf hebt geïnstalleerd.%s
+Om programma's te zoeken: crate find
+Je hebt %s %s, en het pakket is %s. Die nummers zijn niet te vergelijken, dus Crate weet niet welke nieuwer is. Er is niets gewijzigd.\n%s
+zonder nummer
+Om toch die van het pakket ervoor in de plaats te zetten voeg je FORCE toe.
+Jouw %s is nieuwer dan het pakket: je hebt %s, en het pakket is %s. Er is niets gewijzigd.
+%s %s\n    Die van jou is %s\n    Dat is de versie van het pakket. Om ervoor te zorgen haalt Crate\n    het pakket op (%s) en vergelijkt de bestanden. Daarna meldt het\n    nieuwere versies. Je bestanden worden niet gewijzigd.
+Iedereen kan op Aminet iets plaatsen, en niets is er ondertekend. Vertrouw alleen wat je kent.
+Het wordt niet meer getoond.
+Die van jou zegt dezelfde versie te zijn, maar het is niet hetzelfde bestand. Misschien is het voor een andere processor, of gewijzigd.\n  Crate kan dat van het pakket ervoor in de plaats zetten.
+Voeg daarvoor FORCE toe. Er is niets gewijzigd.
+Er zijn geen restanten.
+Deze kwamen met iets anders mee, en niets wat Crate heeft geïnstalleerd heeft ze nog nodig:
+Niets wat Crate heeft geïnstalleerd heeft dit nog nodig:
+%s %s (%u bestand)
+%s %s (%u bestanden)
+Een programma dat je zelf hebt geïnstalleerd gebruikt ze misschien nog.
+Ze blijven. Om ze te verwijderen: crate tidy
+Deze ook verwijderen?
+Ze blijven.
+#650
+%s is niet geïnstalleerd, en er is geen bestand met die naam.
+Alles wat erin genoemd wordt, is er.
+Crate kan zichzelf niet verwijderen. Verwijder wat het heeft geïnstalleerd en wis dan zijn lade.
+%s is nodig voor %s. Verwijder dat eerst.
+%s is nodig voor %s. Verwijder dat eerst, of voeg FORCE toe.
+%s %s verwijderen (%u bestand)
+%s %s verwijderen (%u bestanden)
+De bestanden van vóór Crate komen terug.
+Je hebt het zelf geïnstalleerd. Het gaat toch helemaal weg. Om het te houden, maar zonder Crate: crate forget
+Eerst wordt uitgevoerd:
+-> nieuwere versie
+(nodig voor andere)
+(vastgehouden)
+%s bestaat niet.
+Geen pakket hier heeft %s geïnstalleerd.
+%s: %u van %u bestanden
+%s: %s ontbreekt
+%s: gewijzigd: %s
+%u probleem gevonden.
+%u problemen gevonden.
+Alle bestanden zijn zoals ze geïnstalleerd zijn.
+Gewiste bestanden: %u.
+Terugdraaien en een versie teruggaan beginnen opnieuw.
+%s is geen lade op deze Amiga.
+Programma's worden geïnstalleerd in %s\n(Tenzij je een andere lade kiest, of hun opdrachten ze in SYS:Programs verwachten.)
+Muziek, afbeeldingen en documenten van Aminet komen in %s
+GitHub-project
+NIET ONDERTEKEND
+niet ondertekend, certificaat gecontroleerd
+nog niet opgehaald
+Er zijn geen bronnen.
+Er is geen plaats voor meer dan %u bronnen.
+De naam moet 1 tot 20 tekens lang zijn.
+Gebruik alleen letters, cijfers en - in de naam.
+Die naam is bezet: aminet: is altijd Aminet zelf.
+Je hebt al een bron met de naam %s.
+Het adres moet beginnen met http:// of https://
+Die sleutel is niet geldig. Hij moet 44 tekens hebben en eindigen op =
+Zonder sleutel kan Crate niet zien of er onderweg met de pakketten van deze bron\nis geknoeid. In je eigen netwerk kan het, ergens anders is het een risico.
+Zonder sleutel vertrouwt Crate op het certificaat van de site, alleen via https.\nDaar is AmiSSL met zijn certificaten voor nodig, en een klok die goed staat.
+Toch toevoegen?
+%s is toegevoegd, als laatste. Typ crate update om de pakketten op te halen.
+%s is toegevoegd.
+De pakketten konden niet worden opgehaald. Is het adres verkeerd, verwijder hem dan onder Bronnen en voeg hem opnieuw toe.
+Die heb je al.
+Er is geen plaats voor nog een bron.
+Er is geen bron met de naam %s.
+%s en zijn pakketlijst verwijderen.\nWat je ervan hebt geïnstalleerd blijft, maar zonder updates.
+Verwijderen?
+%s is verwijderd. De pakketten die ervan komen blijven geïnstalleerd.
+#700
+Crate is al bezig, in zijn venster of in een andere Shell. Probeer het opnieuw als het klaar is.
+Crate kan %s niet maken. Is de schijf beveiligd of vol?
+Het venster kon niet worden gestart.
+%s bekijken
+%s gebruikt dit, en het ontbreekt op deze Amiga:
+%-22s %s, maar het kan zonder
+%-22s geen van je bronnen heeft het
+%-22s van %s
+%-22s (geïnstalleerd, maar zonder dit bestand)
+%s noemt %s, dat geen bron heeft. Start het niet, dan kan dat de reden zijn.
+Om op Aminet te zoeken: crate aminet <naam>
+%s is geïnstalleerd, maar %s staat nog niet waar programma's zoeken. Misschien staat er meer in de documentatie.
+%s reageert niet meer
+de verbinding met %s is verbroken
+mislukt
+de site ging over op een onbeveiligd adres (http)
+dat is geen webadres
+het adres bevat tekens die niet mogen
+het adres is niet geldig
+%s is niet gevonden (werkt het netwerk?)
+er kon geen netwerkverbinding worden geopend
+%s gaf geen antwoord
+%s stuurde een onzinnig antwoord
+%s stuurde een verkeerde doorverwijzing
+%s heeft dat bestand niet (404)
+%s antwoordde met fout %u
+%s stuurde het bestand in een vorm die Crate niet kan lezen
+het bestand op %s heeft de verkeerde grootte
+het bestand kon niet op schijf worden gemaakt
+de download is onderbroken
+te veel doorverwijzingen
+geen netwerk: start eerst je TCP/IP-software
+%s kan niet worden teruggehaald: %s.
+%s kan niet worden teruggehaald: het bestand is niet bewaard, en Aminet heeft alleen het nieuwste.
+%s kan niet worden teruggehaald: het stond op %s, en die schijf is er niet.
+%s terugzetten
+Er is niets om terug te draaien.
+%s is sindsdien veranderd, dus dit kan niet meer worden teruggedraaid.
+Niet meer voor %s zorgen. Het blijft waar het is, zoals het is
+Crate kan zichzelf niet verwijderen.
+De %s van vóór Crate terugzetten
+%s verwijderen, dat er eerst niet was
+Terug naar %s %s
+Weer naar %s %s
+%s kan niet worden teruggehaald: die versie is hier niet bewaard, en de bron heeft hem niet meer.
+%s %s terughalen
+Het blijft op die versie tot je het loslaat.
+Teruggedraaid.
+Niet alles kon worden teruggedraaid.
+Teruggedraaid. Bedenk je je, draai dan nog eens terug.
+#750
+Crate kan zichzelf niet vergeten.
+Niet meer voor %s zorgen. De bestanden blijven waar ze zijn.
+%u van de bestanden vervingen andere. De kopieën blijven in de lade backup van Crate, maar Crate zet ze niet meer terug.
+%s staat er nu alleen voor.
+Terug naar de %s van vóór het installatieprogramma
+Er is geen eerdere versie van %s. Crate bewaart er een bij het bijwerken.
+Terug naar de %s die je eerst had
+%s van %s naar %s brengen
+%s wordt al vastgehouden.
+%s wordt niet vastgehouden.
+%s blijft op jouw versie, en bijwerken slaat het over.
+%s wordt weer met de rest bijgewerkt.
+Alle bestanden zijn zoals ze geïnstalleerd zijn. Er is niets te repareren.
+Terug te zetten bestanden: %u. Heb je er zelf een gewijzigd, dan wordt jouw exemplaar eerst bewaard.
+%s kan niet worden gerepareerd: versie %s is hier niet bewaard, en de bron heeft hem niet meer. Bijwerken, of opnieuw installeren met FORCE, doet hetzelfde.
+%s is een Shell-opdracht. Typ: %s
+%s heeft zelf niets om te openen; andere programma's gebruiken het.
+Dit zou %s openen
+Workbench kon het niet openen. Je vindt het hier: %s
+De afbeelding kon niet worden opgehaald: %s.
+Het is niet de juiste afbeelding, dus hij wordt niet getoond.
+De afbeelding kon niet worden opgeslagen.
+De afbeelding is beschadigd.
+%s: afbeeldingen,
+niet opgehaald: %s.
+niet die welke de lijst belooft, dus ze blijven weg.
+%u KB aan miniaturen.
+konden niet worden opgeslagen.
+Afbeeldingen staan uit. Ze worden niet opgehaald, en de miniaturen zijn gewist.
+Afbeeldingen staan aan. De miniaturen worden met de pakketlijsten opgehaald.
+Er zijn geen afbeeldingen van %s.
+Je kunt ze in het venster zien.
+Afbeeldingen staan aan. Ze zijn er voor %u pakketten.
+Afbeeldingen staan uit.
+het recept wil in %s schrijven, en dat mag niet in deze versie van het recept
+het recept heeft een onveilige bestemming (%s)
+het wordt geïnstalleerd in %s, dat deze Amiga niet heeft
+het recept heeft een te lang pad (%s)
+het recept is %s
+het recept heeft een onveilige naam (%s)
+%s zit niet in het archief
+het wil %s wijzigen, en dat mag alleen bij S:User-Startup
+De beschrijving noemt startopdrachten die niet in het archief zitten.\n  Misschien moet er met de hand een regel in S:User-Startup; zie de documentatie.
+het recept heeft een stap die Crate niet kent (%s)
+%s heeft een te lange naam
+Het heeft een eigen installatieprogramma, "%s", dat niet is uitgevoerd. Ontbreekt er iets,\n  installeer het dan opnieuw daarmee: crate install <package> FORCE INSTALLER
+%s heeft een te lang pad
+het archief heeft geen %s meer, waar die van jou vandaan komt
+het pakket zet geen programma in %s, dus het is niet hetzelfde
+het archief heeft op die plaats geen bestand %s, en ook geen dat gelijk is aan het jouwe. Misschien is het een ander programma
+#800
+niets in het archief past bij de %s
+Het is niet vast te stellen waar Crate staat.
+De naam van een bestand is te lang.
+Dat is geen e-mailadres: %s
+Versturen is mislukt: %s.
+De site heeft het niet aangenomen. Probeer het later opnieuw.
+Alleen wat je hier ziet wordt verstuurd, naar crateapp.xyz.
+Niemand kan je antwoorden, want er staat niet bij wie je bent.
+Het gaat onversleuteld, omdat deze Amiga geen AmiSSL heeft.
+Versturen
+Versturen?
+Het verslag staat in %s. Het is gewone tekst, dus je ziet alles wat erin staat.
+Er is niets verstuurd. Om het te versturen, zeg wat er gebeurde: crate report <wat er gebeurde>
+Alleen een voorbeeld; er is niets verstuurd.
+Er is niets verstuurd.
+Het is aangekomen. Bedankt! Als er iets te melden is, schrijven we je.
+Het is aangekomen. Bedankt!
+Het verslag staat nog in %s. Je kunt het op elke computer in het formulier op crateapp.xyz/contact plakken.
+Zeg welke: aminet:<pad>, het adres van een GitHub-project, of elk ander adres.
+Dat is niet het adres van een GitHub-project.
+Dit voorstellen voor de bron van Gear Seekers, waar pakketten zichzelf installeren:\n  %s
+Iemand had dit al voorgesteld, en nu telt het zwaarder. Bedankt!
+Verstuurd. Bedankt! Elk voorstel wordt bekeken voordat het erin komt.
+Te weinig geheugen (%u bytes gevraagd).
+Er is geen Shell-venster, dus niemand kan antwoorden. Voeg YES toe om door te gaan.
+De lade %s kon niet worden gemaakt.
+Crate kon niet naar %s worden gekopieerd. Is de schijf vol of beveiligd?
+De Crate die er al staat, kon niet worden vervangen. Draait hij?
+Crate kon niet op zijn plaats worden gezet.
+Deze Crate zorgt al voor pakketten, dus hij blijft in %s.
+In %s staat al Crate %s, nieuwer dan deze. Start die.
+Dit installeert alles wat Crate nodig heeft:
+Crate blijft in %s
+Crate komt in %s en vervangt de Crate die er staat
+Crate komt in %s
+De Shell-opdracht staat al in S:User-Startup
+De opdracht crate werkt in elke Shell (twee regels in S:User-Startup)
+De pakketlijsten en die van Aminet worden opgehaald (ongeveer 3 MB)
+De pakketlijsten worden opgehaald (ongeveer 1 MB)
+Er draait geen netwerk, dus de pakketlijsten moeten wachten
+AmiSSL is er al, dus beveiligde sites werken
+AmiSSL, voor pakketten op beveiligde sites, wordt aan het eind aangeboden
+Pakketten op beveiligde sites hebben AmiSSL nodig; dat kan later
+Daar is niet genoeg ruimte (%u KB vrij).
+Waar moet Crate heen?
+Er is niets gewijzigd. Je kunt dit altijd doen: Crate installeren, in het menu Crate.
+Verder is er niets gewijzigd.
+Crate staat in %s.
+De opdracht crate is er in elke Shell na een herstart.
+S:User-Startup kon niet worden gewijzigd, dus de opdracht crate is niet ingesteld.
+#850
+De lade waarin je het hebt uitgepakt (%s) is niet meer nodig. Je mag hem wissen.
+Crate is geïnstalleerd, maar niet alle lijsten konden worden opgehaald. Lijst verversen probeert het opnieuw.
+Crate is geïnstalleerd.
+Crate is geïnstalleerd. Klik op Lijst verversen als je netwerk werkt.
+Nog iets: met AmiSSL kan Crate pakketten van beveiligde sites gebruiken.
+er is een beveiligde verbinding (https) nodig, en AmiSSL is niet geïnstalleerd. Zo krijg je het: crate install amissl
+er is een beveiligde verbinding (https) nodig, en jouw AmiSSL heeft in LIBS:AmiSSL geen bibliotheek voor deze processor
+AmiSSL wilde niet starten
+AmiSSL wilde niet starten (te weinig geheugen?)
+er kon geen beveiligde verbinding worden voorbereid (te weinig geheugen?)
+voor de naam %s kan een certificaat niet instaan
+%s kon niet bewijzen wie hij is: %s%s
+verkeerd certificaat
+(staat de klok van de Amiga goed?)
+(zijn de certificaten van AmiSSL geïnstalleerd?)
+er kon geen beveiligde verbinding met %s worden gemaakt%s%s
+%s kon niet bewijzen wie hij is
