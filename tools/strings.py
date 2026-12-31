@@ -3,7 +3,7 @@
 """Every text of Crate that a person gets to see, for the translations. strings.py [list] prints them; lang.py uses find()."""
 import re, sys, os, glob
 SRC = os.path.dirname(os.path.abspath(__file__)) + '/../src'
-SKIP = {'demo.h', 'stubs.h', 'rt_host.c', 'tlstab.h', 'crateimg.h'}
+SKIP = {'demo.h', 'stubs.h', 'rt_host.c', 'tlstab.h', 'pics.h'}
 # functions and macros whose texts are translated: which argument holds it (0 = first), -1 = any argument
 CALLS = {'out': 0, 'say_put': 0, 'err': 0, 'ask': 0, 'T': 0, 'FAILW': 0, 'BAD': 0, 'center': 0, 'no': 1, 'fail': 1, 'LEFT': 1, 'RIGHT': 1, 'bad': 1}
 D = {}

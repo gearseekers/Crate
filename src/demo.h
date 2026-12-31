@@ -1,6 +1,6 @@
 /* Copyright (C) 2026 Nicholas Cole / Gear Seekers. GNU General Public License, version 3: see LICENSE. */
 /* demo.h - test builds only: plays the file "demo" as if someone sat at the window, one line per step.
- * k<text> type | r<hex> raw key | b<label> click a button | l<n> click list line n | s<name> take a picture | z<w>x<h> - | q quit */
+ * k<text> type | r<hex> raw key | b<label> click a button | l<n> click list line n | s<name> take a picture | z<w>x<h> - | W<n> V<n> scroll the list, the categories | q quit */
 static char *g_demo; static int g_demo_off, g_demostop;     /* X<n>: Stop is clicked at the n-th look during what comes next */
 static void shot(const char *name)
 {
@@ -30,7 +30,7 @@ static int demo_step(void)
     else if (*l == 'r') { int c = 0; for (l++; *l; l++) c = c * 16 + (is_digit(*l) ? *l - '0' : lc(*l) - 'a' + 10); raw(c, 0); }
     else if (*l == 'b') { int w; for (w = 0; w < 2; w++) for (i = 0; i < g_nbtn; i++) if (w ? !strncmp(g_btn[i].label, l + 1, strlen(l + 1)) : !strcmp(g_btn[i].label, l + 1)) { int x = g_btn[i].x + 3, y = g_btn[i].y + 3; mouse(0x68, x, y); mouse(0xE8, x, y); return 1; } fs_save(home(p, "demo.err"), l, strlen(l)); }
     else if (*l == 'l') { i = (int)to_u32(l + 1); mouse(0x68, LX + 30, LY + 3 + HH + i * g_rowh); mouse(0xE8, LX + 30, LY + 3 + HH + i * g_rowh); }
-    else if (*l == 'c') { i = (int)to_u32(l + 1); mouse(0x68, CX + 10, LY + 3 + HH + i * g_rowh); mouse(0xE8, CX + 10, LY + 3 + HH + i * g_rowh); }
+    else if (*l == 'c') { i = (int)to_u32(l + 1); mouse(0x68, CX + 10, LY + 3 + HH + i * g_crowh); mouse(0xE8, CX + 10, LY + 3 + HH + i * g_crowh); }
     else if (*l == 'p') {                                 /* put text on a clipboard nobody uses, then paste it */
         long port = CreateMsgPort(), rq = CreateIORequest(port, 52); u32 n = strlen(l + 1), z = 20 + n + (n & 1); u8 b[300];
         g_unit = 9; if ((char)OpenDevice("clipboard.device", 9, rq, 0)) { fs_save(home(p, "demo.err"), "clip", 4); return 1; }
@@ -38,6 +38,8 @@ static int demo_step(void)
         *(u16 *)(rq + 28) = 3; *(u32 *)(rq + 36) = z; *(u8 **)(rq + 40) = b; *(u32 *)(rq + 44) = 0; *(u32 *)(rq + 48) = 0; DoIO(rq); *(u16 *)(rq + 28) = 4; DoIO(rq);
         CloseDevice(rq); DeleteIORequest(rq); DeleteMsgPort(port); paste();
     }
+    else if (*l == 'W') scroll_to((i32)g_top + (l[1] == '-' ? -(i32)to_u32(l + 2) : (i32)to_u32(l + 1)));      /* the wheel */
+    else if (*l == 'V') cat_scroll(g_ctop + (l[1] == '-' ? -(int)to_u32(l + 2) : (int)to_u32(l + 1)));
     else if (*l == 'D') scpy(g_pick, PATHN, l + 1);      /* what the drawer requester will answer */
     else if (*l == 's') shot(l + 1);
     else if (*l == 'X') g_demostop = (int)to_u32(l + 1);

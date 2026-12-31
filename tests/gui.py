@@ -7,7 +7,7 @@ os.makedirs(OUT, exist_ok=True)
 RICH = os.environ.get('GUI') == 'rich'
 def gui(script, cpu='68020'):
     open(f'{HOME}/demo', 'w', encoding='latin1').write(script); os.makedirs(f'{T}/snap', exist_ok=True); RICH and open(f'{HOME}/rich', 'w').write('x')      # GUI=rich: the look for 256 colours, on the emulator's 8
-    r = subprocess.run(['vamos', '-S', '-q', '-C', cpu, '-m', '8192', '-g', 'png', '--display-output', f'{T}/snap', '-V', f'snap:{T}/snap', '-V', f'sys:{SYS}', '-V', f'work:{HOME}', '-V', f'ram:{RAM}', '-a', 's:sys:S', '-a', 'libs:sys:Libs', '-a', 'c:sys:C', '-a', 'devs:sys:Devs', '-a', 'envarc:sys:Prefs/Env-Archive', 'work:crate-faults', 'window', 'HERE'], capture_output=True, stdin=subprocess.DEVNULL, timeout=120)
+    r = subprocess.run([*([sys.executable, HERE + '/bigvamos.py'] if os.environ.get('VAMOSX') else ['vamos']), '-S', '-q', '-C', cpu, '-m', '8192', '-g', 'png', '--display-output', f'{T}/snap', '-V', f'snap:{T}/snap', '-V', f'sys:{SYS}', '-V', f'work:{HOME}', '-V', f'ram:{RAM}', '-a', 's:sys:S', '-a', 'libs:sys:Libs', '-a', 'c:sys:C', '-a', 'devs:sys:Devs', '-a', 'envarc:sys:Prefs/Env-Archive', 'work:crate-faults', 'window', 'HERE'], capture_output=True, stdin=subprocess.DEVNULL, timeout=120)
     for f in os.listdir(HOME):
         if f.endswith('.png'): shutil.move(f'{HOME}/{f}', f'{OUT}/{f}')
     o = (r.stdout + r.stderr).decode('latin1'); check(r.returncode == 0 and not os.path.exists(f'{HOME}/demo.err'), 'window run', (r.returncode, o, open(f'{HOME}/demo.err').read() if os.path.exists(f'{HOME}/demo.err') else '')); os.path.exists(f'{HOME}/demo.err') and os.remove(f'{HOME}/demo.err'); return o
@@ -68,6 +68,14 @@ def more():
     gui('DRAM:mine.setup\nm20\nsg5-restore\nbGo\nsg6-ask\nbGo\nsg7-done\nbDone\nbInstalled\nsg8-back\nq\n'); check('evenmore' in run('list')[1], 'restored from the window', run('list')[1])
     open(f'{HOME}/small', 'w').write('x'); GH['search'] = [ghhit(f'coder{i}/demo-{i}', 40 - i, f'An Amiga demo, number {i}') for i in range(30)]; gui('m22\nsh0-small\nk|\nl2\nsh1-small\nbInstalled\nl0\nsh2-small\nq\n'); os.remove(f'{HOME}/small')
     open(f'{HOME}/dark', 'w').write('on\n'); gui('bSources\nbSearch GitHub\nk|\nl2\nsh3-dark\nq\n')
+def look():
+    """The whole look, on a big screen: whatever was scrolled or changed must be dot for dot what drawing it all again gives. Look at the pictures too"""
+    from PIL import Image, ImageChops; reset(); publish(pk); add(); run('update'); run('install', 'amichess', 'evenmore', 'yam', 'YES', cpu='68020'); ver('amichess', '9.9'); publish(pk); run('update')
+    S = ['r4D\n' * 24, 'r4C\n' * 3, 'W3\n' * 5 + 'W-3\n' * 2, 'W3\n' * 20, 'W-1\n' * 7, 'V2\nV1\nV-1\n', 'r4C\n' * 9, 'c5\nr4D\nr4D\n', 'c0\nW3\nl2\nW3\nW-3\n', 'bInstalled\nl1\nr4D\n', 'bSources\nl0\n', 'bAll\nW3\nkami\nr4D\nW3\n', 'k^\nW3\nr4D\n']
+    for m in ('1024x768x24', '1024x768x8', '640x300x8'):
+        os.environ['VAMOSX'] = m; gui(''.join(f'{x}sk{i:02d}-{m}\nm7\nm7\nskB{i:02d}-{m}\n' for i, x in enumerate(S)) + 'q\n')
+        for i in range(len(S)): a, b = (f'{OUT}/k{x}{i:02d}-{m}.png' for x in ('', 'B')); d = ImageChops.difference(Image.open(a), Image.open(b)).getbbox(); check(d is None, f'{m}, step {i}: the same when drawn again', d); os.remove(b)
+    del os.environ['VAMOSX']
 def lib016():
     """0.16: libraries that were not mentioned, and leftovers."""
     reset(); lib = lambda n, *m: HUNK + f'$VER: {n} 1.0 (1.1.94)\r\n\0'.encode() + b'\0'.join(x.encode() for x in m) + b'\0'; cp = lambda d: rcp({'op': 'copyGlob', 'src': 'x/*', 'dest': d})
@@ -77,7 +85,7 @@ def lib016():
     gui('kigame\nl0\nbInstall\nsi0-ask\nbGo\nsi1-uses\nbGo\nsi3-done\nbDone\nk^\nbInstalled\nkigame\nl0\nm23\nsi4-needs\nbDone\nbRemove\nbGo\nsi5-left\nbCancel\nsi6-stay\nm24\nsi7-tidy\nbGo\nsi8-tidied\nbDone\nq\n')
     check(not [k for k in tree() if k.startswith('Libs/') and not k.endswith('/')], 'tidied from the window', list(tree()))
 H_ = {'hippoplayer': ('HippoPlayer', '2.30', 'Tools/HippoPlayer'), 'sysinfo': ('SysInfo', '4.4', 'Utilities/SysInfo'), 'magicmenu': ('MagicMenu', '2.15', 'WB/MagicMenu'), 'snoopdos': ('SnoopDos', '3.0', 'Tools/SnoopDos'), 'yam': ('YAM', '2.8', 'Net/YAM'), 'virusz': ('VirusZ', '1.05.1234567', 'Tools/VirusZ')}
-if len(sys.argv) and ONLYHAND: stop() if 'STOP' in os.environ else langs() if 'LANGS' in os.environ else lib016() if 'LIBS' in os.environ else more() if 'NEW' in os.environ else github() if 'GHUB' in os.environ else shots() if 'PICS' in os.environ else hand(); print(f'{count} checks, {len(fails)} failed'); sys.exit(bool(fails))
+if len(sys.argv) and ONLYHAND: stop() if 'STOP' in os.environ else look() if 'LOOK' in os.environ else langs() if 'LANGS' in os.environ else lib016() if 'LIBS' in os.environ else more() if 'NEW' in os.environ else github() if 'GHUB' in os.environ else shots() if 'PICS' in os.environ else hand(); print(f'{count} checks, {len(fails)} failed'); sys.exit(bool(fails))
 publish(pk); run('repo', 'remove', 'amipkg'); gui('s00-empty\nq\n'); add()
 def older():
     global key

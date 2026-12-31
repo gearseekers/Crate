@@ -16,7 +16,7 @@ build/Crate.languages: $(wildcard lang/*.txt) tools/lang.py
 	python3 tools/lang.py $@
 src/stubs.h: tools/genstubs.py
 	python3 tools/genstubs.py $(FD) $@
-$(B)/%.o: src/%.c Makefile src/rt.h src/core.h src/app.h src/stubs.h src/tlstab.h src/demo.h src/crateimg.h
+$(B)/%.o: src/%.c Makefile src/rt.h src/core.h src/app.h src/stubs.h src/tlstab.h src/demo.h src/pics.h
 	@mkdir -p $(B)
 	$(CC) $(CF) -c $< -o $@
 # the number-crunching parts are worth a few more KB

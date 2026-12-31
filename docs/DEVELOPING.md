@@ -82,7 +82,7 @@ it out on such a machine.
 | `src/gui.c` | the window, drawn on Intuition with the user's own font and pens; it runs the same commands |
 | `src/demo.h` | test builds only: plays a script in the window and takes pictures |
 | `tools/mkicon.py` | draws the icon |
-| `tools/mkmark.py` | makes `src/crateimg.h`, the box in the window's header |
+| `tools/mkpics.py` | draws `src/pics.h`, the coloured pictures in the window |
 
 ## Building
 
@@ -102,6 +102,8 @@ and what it makes crashes on a plain 68000.
 - `tests/run.sh` tries the whole program in vamos, against a web server of its own. Some of it needs a clone of amiga-pkg, copies of
   Aminet's INDEX.gz and TREE, and a few packages, in `ref` and `packages` next to this drawer.
 - `tests/gui.py <drawer>` does the same for the window, and puts pictures of it in that drawer.
+- `LOOK=1 tests/gui.py <drawer> hand` tries it with 256 and with 16 million colours, in `tests/bigvamos.py`: whatever was scrolled has to be
+  what drawing it all again gives. `VAMOSX=1024x768x24` does that for the other tests of the window.
 - `tests/asm.py` checks the assembly against Python, and `tests/inflate.py` the unpacker against zlib.
 - `tests/test_core.py` is about signatures and LHA archives, `tests/fuzz.c` about damaged files.
 
