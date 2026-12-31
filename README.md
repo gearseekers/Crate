@@ -2,7 +2,7 @@
 <h1 align="center">Crate</h1>
 <p align="center">A package manager for your Amiga, by Nicholas Cole / Gear Seekers<br><a href="https://crateapp.xyz">crateapp.xyz</a></p>
 
-![Crate in dark mode, showing the graphics packages](docs/pictures/dark.png)
+![Crate, showing the graphics packages](docs/pictures/light.png)
 
 Find software, install it with a click and keep it up to date, from Workbench or the Shell. Crate brings together package sources, all of
 Aminet, and projects on GitHub. It needs no MUI and no LhA, and it runs on a plain 68000.
@@ -16,9 +16,9 @@ Aminet, and projects on GitHub. It needs no MUI and no LhA, and it runs on a pla
 | **Programs with their own installer**<br>Crate can run it, writes down every change, and can take all of it back. Disk images work too.<br>![Own installer](docs/pictures/installer.png) | **Projects on GitHub**<br>Search for one and follow it. Crate picks the file for your Amiga and tells you about new releases.<br>![GitHub search](docs/pictures/github.png) |
 | **See it before you install it**<br>Some programs have pictures, shown in as many colours as your screen has.<br>![A picture of VisualPrefs](docs/pictures/pictures.png) | **In twelve languages**<br>Dansk, Deutsch, English, Español, Français, Italiano, Nederlands, Norsk, Polski, Português, Suomi, Svenska.<br>![Crate in German](docs/pictures/german.png) |
 
-It has a light mode as well:
+It uses your Workbench's own colours and font. Click the moon for dark mode:
 
-![Crate in light mode](docs/pictures/light.png)
+![Crate in dark mode](docs/pictures/dark.png)
 
 If the power fails halfway through an install, Crate finishes the job or puts everything back the next time it starts. Its own sources are
 signed, and nothing from them is used unless the signature and the checksum are right.

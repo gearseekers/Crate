@@ -63,6 +63,9 @@ int screen_says(char *o, u32 n)                           /* for a problem repor
     return ok;
 }
 static u32 way(u32 c, int by) { return by < 0 ? mix(c, 0, (u32)-by) : mix(c, 0xffffff, (u32)by); }      /* so many per cent of the way to white, or to black */
+/* How well two colours can be told apart, in tenths, much as the web's guidelines measure it: 10 not at all, 45 fine for text, 210 black on white */
+static u32 bright(u32 c) { u32 k, v, o = 0; for (k = 0; k < 24; k += 8) { v = c >> k & 255; o += v * v * (v + 512) * (k == 16 ? 2 : k ? 7 : 1); } return o / 498742 + 50; }      /* 50 to 1050 */
+static u32 apart(u32 a, u32 b) { u32 x = bright(a), y = bright(b); return x > y ? x * 10 / y : y * 10 / x; }
 static void shades(void)
 {
     static const u32 NIGHT[NPEN] = {0, 0, 0xF0F4F8, 0x586C78, 0x081010, 0xF8B028, 0x201400, 0x202830, 0x98A8B8};
@@ -79,6 +82,7 @@ rich:
     g_cm = *(long *)(g_scr + 44 + 4); if (!g_cm) return;
     g_rich = 1; g_rgb = g_cyb && g_depth > 8 && g_cgx;
     blue = rgb_of(g_pen[P_FILL]); if (g_dark) { g_lent[P_BACK] = (u8)own(NIGHT[P_BACK], &g_pn[P_BACK]); for (i = 2; i <= P_DIM; i++) if (i != P_BACK) g_lent[i] = (u8)lend(NIGHT[i], &g_pn[i]); }
+    if (!g_dark && apart(rgb_of(g_pen[P_FILLTEXT]), blue) < 45) for (i = P_TEXT; i <= P_SHADOW; i++) if (apart(rgb_of(g_pen[PLAIN[i]]), blue) > apart(rgb_of(g_pn[P_FILLTEXT]), blue)) g_pn[P_FILLTEXT] = g_pen[PLAIN[i]];      /* on a dark blue of their own, Workbench's black is hard to read */
     bar_ = g_dark ? NIGHT[P_FILL] : blue; back = g_dark ? NIGHT[P_BACK] : rgb_of(g_pen[P_BACK]);
     for (i = 0; i < 6; i++) { g_lent[P_A1 + i] = (u8)lend(way(bar_, BY[i]), &g_pn[P_A1 + i]); g_lent[P_S1 + i] = (u8)lend(mix(back, blue, SKY[i]), &g_pn[P_S1 + i]); }
     for (i = 2; i < NPEN; i++) g_cu[i] = rgb_of(g_pn[i]);
@@ -674,7 +678,7 @@ again:
         else if (SRC ? g_nrepo > 0 : !AM || g_amok) RIGHT(B_REFRESH, "Refresh list", REFRESH);
         if (g_nupall && !AM && !SRC && !GHS && g_tab != B_INST) RIGHT(B_UPALL, "Upgrade all", UPGRADE);
         if (g_tab == B_INST) RIGHT(B_FIND, "Find programs", FIND);
-    } else if (g_state == S_ASK) { LEFT(B_GO, g_go ? g_go : "Go ahead", GO); if (g_movable) LEFT(B_WHERE, "Change drawer...", WHERE); LEFT(B_CANCEL, g_nogo ? g_nogo : "Cancel", CANCEL); }
+    } else if (g_state == S_ASK) { LEFT(B_GO, g_go ? g_go : "Go ahead", GO); if (g_movable) LEFT(B_WHERE, "Change drawer...", WHERE); if (g_nogo) LEFT(B_CANCEL, g_nogo, WHERE); else LEFT(B_CANCEL, "Cancel", CANCEL); }
     else if (g_state == S_BUSY) { if (!g_stopped && !g_held) LEFT(B_STOP, "Stop", STOP); }
     else if (g_state == S_PIC) { LEFT(B_CLOSE, "Close", CANCEL); if (g_ps.n > 1) LEFT(B_NEXT, "Next picture", NEXT); }
     else if (g_state == S_FORM) { if (g_fk) LEFT(B_SAVE, "Next", NEXT); else LEFT(B_SAVE, "Add source", ADD); LEFT(B_BACK, "Cancel", CANCEL); RIGHT(B_PASTE, "Paste", PASTE); }
