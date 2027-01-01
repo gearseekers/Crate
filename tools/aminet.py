@@ -10,7 +10,7 @@ assert r.startswith('Short:') and len(H['Short']) <= 40 and '\r' not in r and al
 assert H['Version'] == v and f'NEW IN {v}' in r, f'the readme is not about {v}'
 with tempfile.TemporaryDirectory() as t:
     os.mkdir(f'{t}/Crate')
-    for a, b in (('build/crate.bin', 'Crate/crate'), ('build/crate.info', 'Crate/crate.info'), ('ReadMe.txt', 'Crate/ReadMe'), ('aminet/ReadMe.info', 'Crate/ReadMe.info'), ('LICENSE', 'Crate/LICENSE'), ('build/Crate.languages', 'Crate/Crate.languages')): shutil.copyfile(f'{here}/{a}', f'{t}/{b}')
+    for a, b in (('build/crate.bin', 'Crate/crate'), ('aminet/crate.info', 'Crate/crate.info'), ('ReadMe.txt', 'Crate/ReadMe'), ('aminet/ReadMe.info', 'Crate/ReadMe.info'), ('LICENSE', 'Crate/LICENSE'), ('build/Crate.languages', 'Crate/Crate.languages')): shutil.copyfile(f'{here}/{a}', f'{t}/{b}')
     subprocess.run([sys.executable, '-W', 'ignore', f'{here}/tools/mkicon.py', f'{t}/Crate.info', 'DRAWER'], check=True)
     names = ['Crate.info'] + ['Crate/' + n for n in ('crate', 'crate.info', 'ReadMe', 'ReadMe.info', 'LICENSE', 'Crate.languages')]
     if os.path.exists(f'{out}/Crate.lha'): os.unlink(f'{out}/Crate.lha')

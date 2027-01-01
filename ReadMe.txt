@@ -1,4 +1,4 @@
-Crate 0.17 - a package manager for AmigaOS 3.x
+Crate 0.18 - a package manager for AmigaOS 3.x
 By Nicholas Cole / Gear Seekers
 http://crateapp.xyz
 

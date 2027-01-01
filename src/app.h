@@ -6,7 +6,7 @@
 #define APP "Crate"
 #define CMD "crate"
 #define AUTHOR "Nicholas Cole / Gear Seekers"
-#define VERSION "0.17"
+#define VERSION "0.18"
 #define VERDATE "30.12.2026"
 #define PATHN 320
 

@@ -2,7 +2,7 @@ Short:        Package manager with Aminet and GitHub
 Author:       Nicholas Cole / Gear Seekers
 Uploader:     @UPLOADER@ (Nicholas Cole / Gear Seekers)
 Type:         util/sys
-Version:      0.17
+Version:      0.18
 Architecture: m68k-amigaos >= 3.0.0
 
 Crate finds, installs, updates and removes Amiga software. It has a window of
@@ -39,7 +39,8 @@ WHAT IT DOES
 - Runs a program's own installer if you like, and writes down what it changes,
   so that this can be undone too.
 - Unpacks .lha, .lzh and .zip archives, and .adf and .dms disk images.
-- Shows pictures of some packages, and has a dark mode.
+- Uses your Workbench's own colours and font, shows pictures of some packages,
+  and has a dark mode.
 - Speaks English, German, French, Italian, Spanish, Portuguese, Dutch, Polish,
   Danish, Norwegian, Swedish and Finnish.
 
@@ -64,6 +65,12 @@ everything up. In a Shell: crate setup
 Once it is installed, Crate updates itself. New versions appear there first,
 and on Aminet now and then.
 
+
+NEW IN 0.18
+- A new look: your Workbench's own colours and font, and an icon for every
+  category, drawer and button. Click the moon for dark mode. Screens with few
+  colours keep the plain look.
+- Lists scroll about twice as fast on a plain 68000, and faster elsewhere too.
 
 NEW IN 0.17
 
